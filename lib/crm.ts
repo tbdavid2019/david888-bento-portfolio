@@ -214,10 +214,13 @@ export const sendConciergeMessage = async (
     const fallbackItems = Array.isArray(input.fallbackContextItems) && input.fallbackContextItems.length > 0
       ? [...input.fallbackContextItems, ...EMBEDDED_FALLBACK_CONTEXT.items]
       : EMBEDDED_FALLBACK_CONTEXT.items;
-    const conversationalKind = classifyConversationalQuery(input.messages);
-    const retrieved = conversationalKind
-      ? { items: [], references: [], hasMatch: false, primaryQuery: '', expandedQuery: '' }
-      : selectTopContextItems({ items: fallbackItems }, input.messages, { topK: 4 });
+    const classified = classifyConversationalQuery(input.messages);
+    const retrieved =
+      classified === 'greeting'
+        ? { items: [], references: [], hasMatch: false, primaryQuery: '', expandedQuery: '' }
+        : selectTopContextItems({ items: fallbackItems }, input.messages, { topK: 4 });
+    const conversationalKind =
+      classified === 'greeting' || !retrieved.hasMatch ? classified : null;
     const hasContactIntent = detectCommercialContactIntent(input.messages);
     const suggestedAction =
       hasContactIntent || (!retrieved.hasMatch && !conversationalKind)

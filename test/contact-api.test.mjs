@@ -1836,6 +1836,24 @@ test('concierge uses Workers AI primary and falls back to OpenAI-compatible LLM_
   assert.equal(gatewayCalls[0].body.model, 'group/talk');
   assert.ok(fallbackRes.body.reply.includes('備援通道'));
 
+  // 2b. Workers AI returns malformed/unusable JSON -> falls back to gateway instead of skipping it
+  const malformedPrimaryRes = await workerProcessConciergeChat(
+    { mode: 'qa', locale: 'zh', messages: [{ role: 'user', content: '你好' }] },
+    {
+      SITE_CONTEXT_URL: 'https://david888.com/site-context.json',
+      LLM_BASE_URL: 'https://llm.glsoft.ai/v1',
+      LLM_API_KEY: 'test-gateway-key-placeholder',
+      LLM_MODEL: 'group/talk',
+      fetchImpl: baseFetchMock,
+      AI: {
+        run: async () => ({ response: '{"reply": ' }),
+      },
+    },
+  );
+  assert.equal(malformedPrimaryRes.status, 200);
+  assert.equal(gatewayCalls.length, 2);
+  assert.ok(malformedPrimaryRes.body.reply.includes('備援通道'));
+
   // 3. Offline client fallback for "你好" also greets warmly without "尚未找到"
   const originalFetch = globalThis.fetch;
   globalThis.fetch = async () => {

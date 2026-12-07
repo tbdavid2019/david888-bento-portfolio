@@ -9,6 +9,10 @@
 - **修復 Workers AI 超時雙重重試延遲與新增 OpenAI 相容 Gateway 支援 (`lib/context-retrieval.ts`, `lib/contact-core.ts`, `workers/contact-worker/wrangler.jsonc`)**:
   - 抽離共用模型調用函式 `invokeConciergeModel`，統一 `qa` 與 `contact` 模式推論路徑並消除重複邏輯；當 `env.AI.run` 發生超時時不再浪費額外時間重複呼叫舊版參數格式（單次超時調整為 12 秒）。
   - 維持 Cloudflare Workers AI (`@cf/openai/gpt-oss-20b`) 作為主要推論引擎，並新增選填的 `LLM_BASE_URL`、`LLM_API_KEY`（透過環境變數/Secret 注入，嚴禁硬編碼）與 `LLM_MODEL`（預設 `group/talk`）作為備援 Gateway（於 `normalizeLlmBaseUrl` 自動將 `http://llm.glsoft.ai` 升級為 `https://llm.glsoft.ai` 以避免跨協定 301 轉址遺失 `Authorization` header）。
+- **OpenCode Code Review (P2) 強化 (`lib/context-retrieval.ts`, `lib/contact-core.ts`, `lib/crm.ts`)**:
+  - 嚴格錨定 `CONCIERGE_META_QUERY_RE` 與 `INTRO_OR_META_QUERY_RE` 並優先比對歷史檢索結果，避免「介紹一下 888a2a」或追問「這是什麼」被導離正常 RAG 檢索。
+  - 為 `invokeConciergeModel` 新增 `validateOutput` 驗證回呼，當 Workers AI 回傳損毀或不完整 JSON 時正確降級至備援 Gateway，不再直接跳過備援通道。
+  - 將 `sanitizeQaOutputText` 改為無回溯風險的語句檢查函式，補齊「我是江政達」攔截並確保 `I am David Chiang's digital Concierge` 不被誤改；強化 `normalizeLlmBaseUrl` 對非本機遠端位址強制使用 HTTPS，並為 `profile.headline` 補上型別防呆。
 - **測試覆蓋 (`test/context-retrieval.test.mjs`, `test/contact-api.test.mjs`)**:
   - 新增問候語/簡介對話、超範圍拒答維持、`llm.glsoft.ai` Gateway 調用與降級、以及離線問候降級測試。
 

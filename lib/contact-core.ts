@@ -957,6 +957,16 @@ Respond ONLY with a valid JSON object matching this schema:
         llmModel: env.LLM_MODEL,
         fetchImpl: typeof env.fetchImpl === 'function' ? env.fetchImpl : undefined,
         timeoutMs: 12000,
+        validateOutput: (raw) => {
+          const match = raw.match(/\{[\s\S]*\}/);
+          if (!match) return false;
+          try {
+            const parsed = JSON.parse(match[0]);
+            return Boolean(parsed && typeof parsed === 'object');
+          } catch {
+            return false;
+          }
+        },
       });
 
       const jsonMatch = rawContent.match(/\{[\s\S]*\}/);

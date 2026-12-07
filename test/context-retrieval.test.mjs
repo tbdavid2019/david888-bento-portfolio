@@ -171,16 +171,38 @@ test('greetings and intro queries converse warmly instead of triggering zero-mat
   assert.equal(classifyConversationalQuery([{ role: 'user', content: '你可以做什麼' }]), 'concierge_meta');
   assert.equal(classifyConversationalQuery([{ role: 'user', content: '你是誰' }]), 'concierge_meta');
   assert.equal(classifyConversationalQuery([{ role: 'user', content: '請問 David 是誰？' }]), 'intro');
+  assert.equal(classifyConversationalQuery([{ role: 'user', content: '介紹一下 888a2a' }]), null);
   assert.equal(classifyConversationalQuery([{ role: 'user', content: '今天台北信義區牛肉麵哪一家最好吃？' }]), null);
 
   // Pure stopword query must not match arbitrary items
   const stopOnlyMatch = selectTopContextItems(SAMPLE_CONTEXT, '你可以做什麼');
   assert.equal(stopOnlyMatch.hasMatch, false);
 
-  // Concierge persona guard prevents first-person David impersonation while preserving valid secretary phrasing
+  // Follow-up "這是什麼" after mentioning 888a2a retrieves 888a2a instead of diverting to concierge_meta
+  const followUpRes = await runQaModeChat({
+    messages: [
+      { role: 'user', content: '我有看到 888a2a' },
+      { role: 'assistant', content: '有的，那是 David 的多代理平台。' },
+      { role: 'user', content: '這是什麼' },
+    ],
+    locale: 'zh',
+    fetchImpl: async () => ({
+      ok: true,
+      status: 200,
+      text: async () => JSON.stringify(SAMPLE_CONTEXT),
+    }),
+  });
+  assert.equal(followUpRes.status, 200);
+  assert.ok(followUpRes.body.references.some((r) => r.url === 'https://github.com/tbdavid2019/888a2a'));
+
+  // Concierge persona guard prevents first-person David impersonation (English & Chinese) while preserving valid secretary phrasing
   assert.equal(
     sanitizeQaOutputText('您好！我是 David Chiang，主要從事跨系統整合。'),
     '您好！我是 David 的數位小秘書，為您介紹 David Chiang，主要從事跨系統整合。',
+  );
+  assert.equal(
+    sanitizeQaOutputText('您好！我是江政達，我的作品如下。'),
+    '您好！我是 David 的數位小秘書，為您介紹 David Chiang，我的作品如下。',
   );
   assert.equal(
     sanitizeQaOutputText('您好，我是 David 的小秘書，很高興為您服務。'),
@@ -190,8 +212,32 @@ test('greetings and intro queries converse warmly instead of triggering zero-mat
     sanitizeQaOutputText('您好，我是 David Chiang（David888）的數位小秘書。'),
     '您好，我是 David Chiang（David888）的數位小秘書。',
   );
+  assert.equal(
+    sanitizeQaOutputText("I am David Chiang's digital Concierge."),
+    "I am David Chiang's digital Concierge.",
+  );
+  assert.equal(
+    sanitizeQaOutputText('I am David Chiang, a CTO.'),
+    "I am David's digital Concierge (assisting on behalf of David Chiang), a CTO.",
+  );
 
+  // HTTPS enforcement for remote gateways while upgrading http://llm.glsoft.ai and allowing localhost
   assert.equal(normalizeLlmBaseUrl('http://llm.glsoft.ai/v1/'), 'https://llm.glsoft.ai/v1');
+  assert.equal(normalizeLlmBaseUrl('http://evil.example.com/v1'), '');
+  assert.equal(normalizeLlmBaseUrl('http://127.0.0.1:8787/v1'), 'http://127.0.0.1:8787/v1');
+
+  // Non-string profile.headline must never throw in fallback greeting
+  const malformedHeadlineRes = await runQaModeChat({
+    messages: [{ role: 'user', content: '請問 David 是誰？' }],
+    locale: 'zh',
+    fetchImpl: async () => ({
+      ok: true,
+      status: 200,
+      text: async () => JSON.stringify({ ...SAMPLE_CONTEXT, profile: { name: 'David', headline: 123 } }),
+    }),
+  });
+  assert.equal(malformedHeadlineRes.status, 200);
+  assert.ok(String(malformedHeadlineRes.body.reply).includes('David Chiang'));
 
   const fetchMock = async () => ({
     ok: true,

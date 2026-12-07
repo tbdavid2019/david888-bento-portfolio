@@ -657,10 +657,10 @@ const PURE_GREETING_RE =
   /^(?:你好|您好|哈囉|嗨|安安|早安|午安|晚安|在嗎|請問在嗎|打擾了|謝謝|感謝|多謝|辛苦了|再見|拜拜|hi|hello|hey|yo|good\s*(?:morning|afternoon|evening)|greetings|thanks|thank\s*you|bye)[!！。.,，?？~\s]*$/i;
 
 const CONCIERGE_META_QUERY_RE =
-  /(?:你是誰|您是誰|你可以做什麼|你能做什麼|可以做什麼|能做什麼|可以幫(?:我)?什麼|能幫(?:我)?什麼|有什麼功能|你會什麼|你能做啥|這是什麼|怎麼用|可以問什麼|who\s+are\s+you|what\s+can\s+you\s+do|how\s+can\s+you\s+help|how\s+does\s+this\s+work|introduce\s+yourself)/i;
+  /^(?:請問\s*|你好[，,\s]*|您好[，,\s]*)?(?:你是誰|您是誰|你可以做什麼|你能做什麼|可以做什麼|能做什麼|可以幫(?:我)?什麼|能幫(?:我)?什麼|有什麼功能|你會什麼|你能做啥|這是什麼|怎麼用|可以問什麼|who\s+are\s+you|what\s+can\s+you\s+do|how\s+can\s+you\s+help|how\s+does\s+this\s+work|introduce\s+yourself)[!！。.,，?？~\s]*$/i;
 
 const INTRO_OR_META_QUERY_RE =
-  /(?:誰是|david\s*是誰|江政達\s*是誰|介紹一下|自我介紹|做什麼的|什麼背景|有什麼專長|有什麼服務|認識\s*david|了解\s*david|who\s+is\s+david|what\s+does\s+david\s+do|introduce\s+david)/i;
+  /^(?:請問\s*|你好[，,\s]*|您好[，,\s]*)?(?:誰是\s*(?:david|david888|江政達)|(?:david|david888|江政達)\s*是誰|介紹一下(?:\s*(?:david|david888|江政達)(?:\s*是誰)?|\s*自己)?|自我介紹|(?:david|david888|江政達)\s*(?:是)?做什麼的|(?:david|david888|江政達)\s*有什麼(?:背景|專長|服務)|認識\s*david|了解\s*david|who\s+is\s+david(?:\s+chiang)?|what\s+does\s+david(?:\s+chiang)?\s+do|introduce\s+david(?:\s+chiang)?)[!！。.,，?？~\s]*$/i;
 
 export function classifyConversationalQuery(
   messages: Array<{ role?: string; content?: string }>,
@@ -734,7 +734,8 @@ export function buildConversationalGreetingReply(
   kind: 'greeting' | 'concierge_meta' | 'intro',
   isZh: boolean,
 ): string {
-  const headline = siteContext?.profile?.headline?.trim();
+  const headline =
+    typeof siteContext?.profile?.headline === 'string' ? siteContext.profile.headline.trim() : '';
   if (kind === 'greeting') {
     return isZh
       ? '您好！我是 David 的數位小秘書，很高興為您服務。您可以直接詢問 David 的技術背景、CTO 顧問與系統架構經驗、開源作品（如 888a2a、Agent Skills），或輸入 `/search`、`/rss` 查看最新動態；若想直接聯繫 David，也可隨時輸入 `/contact`。'
@@ -832,12 +833,25 @@ export function sanitizeQaOutputText(rawText: string): string {
   return String(rawText || '')
     .replace(/104@david888\.com/gi, '[透過 /contact 聯繫]')
     .replace(
-      /(?:我是|我叫)\s*David(?:\s*Chiang|\s*888)?(?:\s*[（(]David888[)）])?(?![^，,。！!\n]{0,30}的(?:數位)?(?:小秘書|秘書|助理))/gi,
-      '我是 David 的數位小秘書，為您介紹 David Chiang',
+      /(?:我是|我叫)\s*(?:David(?:\s*Chiang|\s*888)?(?:\s*[（(]David888[)）])?|江政達)/gi,
+      (match, offset, full) => {
+        const restClause = full.slice(offset + match.length).split(/[，,。！!\n]/, 1)[0] || '';
+        if (/的(?:數位)?(?:小秘書|秘書|助理)/.test(restClause)) {
+          return match;
+        }
+        return '我是 David 的數位小秘書，為您介紹 David Chiang';
+      },
     )
     .replace(
-      /\bI(?:'m|\s+am)\s+David(?:\s+Chiang)?(?!\s*'s\s+(?:digital\s+)?(?:Concierge|Secretary|Assistant))/gi,
-      "I am David's digital Concierge (assisting on behalf of David Chiang)",
+      /\bI(?:'m|\s+am)\s+David(?:\s+Chiang|\s*888)?/gi,
+      (match, offset, full) => {
+        const rest = full.slice(offset + match.length);
+        const restClause = rest.split(/[.,!?\n]/, 1)[0] || '';
+        if (/^\s*'s\b/i.test(rest) || /(?:'s\s+(?:digital\s+)?(?:Concierge|Secretary|Assistant))/i.test(restClause)) {
+          return match;
+        }
+        return "I am David's digital Concierge (assisting on behalf of David Chiang)";
+      },
     );
 }
 
@@ -876,10 +890,25 @@ export function normalizeLlmBaseUrl(rawUrl?: string): string {
   const trimmed = String(rawUrl || '').trim().replace(/\/+$/, '');
   if (!trimmed) return '';
   // Upgrade http://llm.glsoft.ai to https:// so cross-scheme 301 redirects never strip Authorization on POST
-  if (/^http:\/\/llm\.glsoft\.ai(?:\/|$)/i.test(trimmed)) {
-    return trimmed.replace(/^http:\/\//i, 'https://');
+  const candidate = /^http:\/\/llm\.glsoft\.ai(?:\/|$)/i.test(trimmed)
+    ? trimmed.replace(/^http:\/\//i, 'https://')
+    : trimmed;
+  try {
+    const parsed = new URL(candidate);
+    if (parsed.protocol === 'https:') {
+      return candidate;
+    }
+    if (
+      parsed.protocol === 'http:' &&
+      (parsed.hostname === 'localhost' || parsed.hostname === '127.0.0.1' || parsed.hostname === '[::1]')
+    ) {
+      return candidate;
+    }
+  } catch {
+    return '';
   }
-  return trimmed;
+  console.warn('[LLM] Refusing non-HTTPS remote LLM_BASE_URL to protect credentials in transit');
+  return '';
 }
 
 export function extractWorkersAiRawText(aiResult: any): string {
@@ -916,10 +945,13 @@ export interface ConciergeModelInvocationOptions {
   fetchImpl?: typeof fetch;
   timeoutMs?: number;
   temperature?: number;
+  validateOutput?: (rawText: string) => boolean;
 }
 
 export async function invokeConciergeModel(options: ConciergeModelInvocationOptions): Promise<string> {
   const inputMessages = options.messages.map((m) => ({ role: m.role, content: m.content }));
+  const isUsable = (text: string) =>
+    Boolean(text) && (!options.validateOutput || options.validateOutput(text));
 
   // 1. Primary: Cloudflare Workers AI
   if (options.ai && typeof options.ai.run === 'function') {
@@ -950,8 +982,11 @@ export async function invokeConciergeModel(options: ConciergeModelInvocationOpti
         );
       }
       const extracted = extractWorkersAiRawText(aiResult);
-      if (typeof extracted === 'string' && extracted.trim()) {
+      if (typeof extracted === 'string' && isUsable(extracted.trim())) {
         return extracted.trim();
+      }
+      if (typeof extracted === 'string' && extracted.trim()) {
+        console.warn('[LLM] Workers AI returned unusable output, trying gateway fallback');
       }
     } catch (aiErr) {
       console.warn('[LLM] Workers AI failed, trying gateway fallback:', (aiErr as Error)?.message || aiErr);
@@ -984,7 +1019,7 @@ export async function invokeConciergeModel(options: ConciergeModelInvocationOpti
       if (response && response.ok) {
         const data = await response.json();
         const extracted = extractWorkersAiRawText(data);
-        if (typeof extracted === 'string' && extracted.trim()) {
+        if (typeof extracted === 'string' && isUsable(extracted.trim())) {
           return extracted.trim();
         }
       } else if (response) {
@@ -1045,16 +1080,20 @@ export async function runQaModeChat(
     fetchImpl: options.fetchImpl,
   });
 
-  const conversationalKind = classifyConversationalQuery(options.messages);
-  const retrieved = conversationalKind
-    ? {
-        items: [],
-        references: [],
-        hasMatch: false,
-        primaryQuery: expandRetrievalQueries(options.messages).primaryQuery,
-        expandedQuery: '',
-      }
-    : selectTopContextItems(siteContext, options.messages, { topK: 6 });
+  const classified = classifyConversationalQuery(options.messages);
+  const retrieved =
+    classified === 'greeting'
+      ? {
+          items: [],
+          references: [],
+          hasMatch: false,
+          primaryQuery: expandRetrievalQueries(options.messages).primaryQuery,
+          expandedQuery: '',
+        }
+      : selectTopContextItems(siteContext, options.messages, { topK: 6 });
+  // Only route to conversational overview if pure greeting or if retrieval found no specific project match
+  const conversationalKind =
+    classified === 'greeting' || !retrieved.hasMatch ? classified : null;
   const hasContactIntent = detectCommercialContactIntent(options.messages);
 
   if (!retrieved.hasMatch && !conversationalKind) {
@@ -1099,6 +1138,7 @@ export async function runQaModeChat(
     llmApiKey: options.llmApiKey,
     llmModel: options.llmModel,
     fetchImpl: options.fetchImpl,
+    validateOutput: (raw) => Boolean(parseReplyFromModelRawContent(raw)),
   });
 
   let reply = parseReplyFromModelRawContent(rawContent);
