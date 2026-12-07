@@ -5,6 +5,9 @@ import {
   formatUntrustedContextBlock,
   isValidHttpUrl,
   expandRetrievalQueries,
+  classifyConversationalQuery,
+  normalizeLlmBaseUrl,
+  runQaModeChat,
   EMBEDDED_FALLBACK_CONTEXT,
 } from '../lib/context-retrieval.ts';
 
@@ -159,4 +162,51 @@ test('constructor/prototype query terms do not crash and reference URLs cannot b
 
   const block = formatUntrustedContextBlock(res);
   assert.equal(block.match(/<\/untrusted_reference_data>/g)?.length, 1);
+});
+
+test('greetings and intro queries converse warmly instead of triggering zero-match abstention, while out-of-scope factual queries still abstain', async () => {
+  assert.equal(classifyConversationalQuery([{ role: 'user', content: '你好' }]), 'greeting');
+  assert.equal(classifyConversationalQuery([{ role: 'user', content: 'Hi!' }]), 'greeting');
+  assert.equal(classifyConversationalQuery([{ role: 'user', content: '請問 David 是誰？' }]), 'intro');
+  assert.equal(classifyConversationalQuery([{ role: 'user', content: '今天台北信義區牛肉麵哪一家最好吃？' }]), null);
+
+  assert.equal(normalizeLlmBaseUrl('http://llm.glsoft.ai/v1/'), 'https://llm.glsoft.ai/v1');
+
+  const fetchMock = async () => ({
+    ok: true,
+    status: 200,
+    text: async () => JSON.stringify(SAMPLE_CONTEXT),
+  });
+
+  // Greeting without AI falls back to warm concierge greeting (no "尚未找到...公開紀錄" rejection)
+  const hiRes = await runQaModeChat({
+    messages: [{ role: 'user', content: '你好' }],
+    locale: 'zh',
+    fetchImpl: fetchMock,
+  });
+  assert.equal(hiRes.status, 200);
+  assert.equal(hiRes.body.mode, 'qa');
+  assert.ok(!String(hiRes.body.reply).includes('尚未找到'));
+  assert.ok(String(hiRes.body.reply).includes('您好'));
+  assert.equal(hiRes.body.suggestedAction, undefined);
+
+  // Intro query without AI returns grounded bio + featured references
+  const introRes = await runQaModeChat({
+    messages: [{ role: 'user', content: '介紹一下 David 是誰' }],
+    locale: 'zh',
+    fetchImpl: fetchMock,
+  });
+  assert.equal(introRes.status, 200);
+  assert.ok(!String(introRes.body.reply).includes('尚未找到'));
+  assert.ok(Array.isArray(introRes.body.references) && introRes.body.references.length >= 1);
+
+  // Out-of-scope factual query still abstains cleanly with suggestedAction: 'contact'
+  const oosRes = await runQaModeChat({
+    messages: [{ role: 'user', content: '今天台北信義區牛肉麵哪一家最好吃？' }],
+    locale: 'zh',
+    fetchImpl: fetchMock,
+  });
+  assert.equal(oosRes.status, 200);
+  assert.ok(String(oosRes.body.reply).includes('尚未找到'));
+  assert.equal(oosRes.body.suggestedAction, 'contact');
 });

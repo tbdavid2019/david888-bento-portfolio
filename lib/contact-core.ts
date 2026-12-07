@@ -6,6 +6,7 @@ import {
 } from './clef-guard.ts';
 import { sendEmailWithFallback } from './mailer.ts';
 import {
+  invokeConciergeModel,
   runQaModeChat,
   validateChatPayloadLimits,
 } from './context-retrieval.ts';
@@ -29,6 +30,9 @@ export interface ContactEnv {
   ADMIN_EMAIL?: string;
   RESEND_FROM?: string;
   CF_MODEL?: string;
+  LLM_BASE_URL?: string;
+  LLM_API_KEY?: string;
+  LLM_MODEL?: string;
   SITE_CONTEXT_URL?: string;
   ORIGIN?: string;
   DEFAULT_BASE_URL?: string;
@@ -753,6 +757,9 @@ export const processConciergeChat = async (
       siteContextUrl: env.SITE_CONTEXT_URL,
       ai: env.AI,
       model: env.CF_MODEL,
+      llmBaseUrl: env.LLM_BASE_URL,
+      llmApiKey: env.LLM_API_KEY,
+      llmModel: env.LLM_MODEL,
       fetchImpl: typeof env.fetchImpl === 'function' ? env.fetchImpl : undefined,
     });
   }
@@ -886,8 +893,8 @@ export const processConciergeChat = async (
     };
   }
 
-  if (env.AI && typeof env.AI.run === 'function') {
-    const model = env.CF_MODEL || '@cf/openai/gpt-oss-20b';
+  const hasGateway = Boolean(env.LLM_BASE_URL && env.LLM_API_KEY);
+  if (hasGateway || (env.AI && typeof env.AI.run === 'function')) {
     const systemPrompt = `You are "David 的小秘書" (in English: "David's Concierge"), the warm, professional, executive personal secretary and ambassador for David Chiang (江政達 / David888).
 
 [INTERNAL ADVISORY INTENT REFERENCE]:
@@ -939,37 +946,18 @@ Respond ONLY with a valid JSON object matching this schema:
   "readyToConfirm": boolean
 }`;
 
-    const aiMessages = [
-      { role: 'system', content: systemPrompt },
-      ...messages.map((m) => ({ role: m.role, content: m.content })),
-    ];
-
     try {
-      let aiResult: any = null;
-      try {
-        aiResult = await env.AI.run(model, {
-          instructions: systemPrompt,
-          input: messages.map((m) => ({ role: m.role, content: m.content })),
-          reasoning: { effort: 'low' },
-        });
-      } catch {
-        aiResult = await env.AI.run(model, {
-          messages: aiMessages,
-        });
-      }
-
-      const outputMsgItem = Array.isArray(aiResult?.output)
-        ? aiResult.output.find((item: any) => item?.type === 'message' && Array.isArray(item?.content))
-        : null;
-      const outputTextFromResponsesApi =
-        outputMsgItem?.content?.find((c: any) => c?.type === 'output_text' || typeof c?.text === 'string')?.text || '';
-
-      const rawContent =
-        outputTextFromResponsesApi ||
-        aiResult?.choices?.[0]?.message?.content ||
-        aiResult?.response ||
-        aiResult?.output_text ||
-        '';
+      const rawContent = await invokeConciergeModel({
+        systemPrompt,
+        messages,
+        ai: env.AI,
+        cfModel: env.CF_MODEL,
+        llmBaseUrl: env.LLM_BASE_URL,
+        llmApiKey: env.LLM_API_KEY,
+        llmModel: env.LLM_MODEL,
+        fetchImpl: typeof env.fetchImpl === 'function' ? env.fetchImpl : undefined,
+        timeoutMs: 12000,
+      });
 
       const jsonMatch = rawContent.match(/\{[\s\S]*\}/);
       if (jsonMatch) {

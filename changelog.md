@@ -1,5 +1,17 @@
 # Changelog
 
+## [2026-12-07] - Conversational Q&A Greeting/Intro Fix & OpenAI-Compatible LLM Gateway Support (小秘書自然對話修復與 LLM Gateway 支援)
+
+### Conversational Q&A & Gateway Integration (`lib/context-retrieval.ts`, `lib/contact-core.ts`, `lib/crm.ts`, `workers/contact-worker/wrangler.jsonc`, `.env.example`)
+- **修復「你好」與身分詢問無法正常對話的問題 (`lib/context-retrieval.ts`, `lib/crm.ts`)**:
+  - 新增 `classifyConversationalQuery`、`selectFeaturedOverviewResult` 與 `buildConversationalGreetingReply`：針對問候語（如「你好」、「hi」、「早安」、「謝謝」）與自我介紹/背景查詢（如「你是誰」、「David 是誰」、「介紹一下」），不再直接觸發「尚未找到公開紀錄」的硬性拒絕，改為引用站內 profile 與精選作品進行自然親切的對話引導。
+  - 保留對真實超出範圍之事實性提問的誠實拒答（zero-match abstention + `suggestedAction: 'contact'`），確保零幻覺且完全相容既有 OpenSpec 規格。
+- **修復 Workers AI 超時雙重重試延遲與新增 OpenAI 相容 Gateway 支援 (`lib/context-retrieval.ts`, `lib/contact-core.ts`, `workers/contact-worker/wrangler.jsonc`)**:
+  - 抽離共用模型調用函式 `invokeConciergeModel`，統一 `qa` 與 `contact` 模式推論路徑並消除重複邏輯；當 `env.AI.run` 發生超時時不再浪費額外時間重複呼叫舊版參數格式（單次超時調整為 12 秒）。
+  - 維持 Cloudflare Workers AI (`@cf/openai/gpt-oss-20b`) 作為主要推論引擎，並新增選填的 `LLM_BASE_URL`、`LLM_API_KEY`（透過環境變數/Secret 注入，嚴禁硬編碼）與 `LLM_MODEL`（預設 `group/talk`）作為備援 Gateway（於 `normalizeLlmBaseUrl` 自動將 `http://llm.glsoft.ai` 升級為 `https://llm.glsoft.ai` 以避免跨協定 301 轉址遺失 `Authorization` header）。
+- **測試覆蓋 (`test/context-retrieval.test.mjs`, `test/contact-api.test.mjs`)**:
+  - 新增問候語/簡介對話、超範圍拒答維持、`llm.glsoft.ai` Gateway 調用與降級、以及離線問候降級測試。
+
 ## [2026-11-20] - EGM Architecture & UX Convergence, Route A Discovery & Shared Contact Core (架構整併、RAG 配額調優、問答轉接 CTA 與 Canonical 路由完善)
 
 ### Conversational Commerce Handoff & UX Convergence (`lib/context-retrieval.ts`, `lib/concierge-session.ts`, `lib/useConciergeSession.ts`, `components/BottomConciergeDock.tsx`, `components/Navbar.tsx`, `App.tsx`, `components/ExecutiveBriefing.tsx`, `components/NextCategoryGuide.tsx`, `components/BentoGrid.tsx`)

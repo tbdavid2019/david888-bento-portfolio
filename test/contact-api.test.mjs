@@ -1745,3 +1745,112 @@ test('api/contact handler and Worker handler share 32 KB limit and unified behav
   );
   assert.equal(workerRes.status, 413);
 });
+
+test('concierge uses Workers AI primary and falls back to OpenAI-compatible LLM_BASE_URL (upgrading glsoft http->https), plus warm offline greeting', async () => {
+  const gatewayCalls = [];
+  let workersAiCalled = 0;
+
+  const baseFetchMock = async (url, init) => {
+    const urlStr = String(url);
+    if (urlStr.includes('site-context.json')) {
+      return {
+        ok: true,
+        status: 200,
+        text: async () =>
+          JSON.stringify({
+            profile: { name: 'David Chiang', headline: 'CTO & 技術顧問' },
+            items: [
+              {
+                id: 'github:888a2a',
+                source: 'github',
+                featured: true,
+                title: '888a2a',
+                summary: 'Multi-Agent platform',
+                url: 'https://github.com/tbdavid2019/888a2a',
+                tags: ['a2a'],
+              },
+            ],
+          }),
+      };
+    }
+    gatewayCalls.push({ url: urlStr, headers: init?.headers, body: JSON.parse(init?.body || '{}') });
+    return {
+      ok: true,
+      status: 200,
+      json: async () => ({
+        choices: [
+          {
+            message: {
+              content: JSON.stringify({
+                reply: '您好！我是 David 的小秘書（備援通道），歡迎詢問 888a2a 或 CTO 顧問服務。',
+              }),
+            },
+          },
+        ],
+      }),
+    };
+  };
+
+  // 1. Workers AI healthy -> primary Workers AI is used without calling gateway
+  const primaryRes = await workerProcessConciergeChat(
+    { mode: 'qa', locale: 'zh', messages: [{ role: 'user', content: '你好' }] },
+    {
+      SITE_CONTEXT_URL: 'https://david888.com/site-context.json',
+      LLM_BASE_URL: 'http://llm.glsoft.ai/v1',
+      LLM_API_KEY: 'test-gateway-key-placeholder',
+      LLM_MODEL: 'group/talk',
+      fetchImpl: baseFetchMock,
+      AI: {
+        run: async () => {
+          workersAiCalled += 1;
+          return { response: JSON.stringify({ reply: 'primary workers ai reply' }) };
+        },
+      },
+    },
+  );
+  assert.equal(primaryRes.status, 200);
+  assert.equal(workersAiCalled, 1);
+  assert.equal(gatewayCalls.length, 0);
+  assert.equal(primaryRes.body.reply, 'primary workers ai reply');
+
+  // 2. Workers AI fails -> falls back to OpenAI-compatible gateway (upgrading http://llm.glsoft.ai -> https://)
+  const fallbackRes = await workerProcessConciergeChat(
+    { mode: 'qa', locale: 'zh', messages: [{ role: 'user', content: '你好' }] },
+    {
+      SITE_CONTEXT_URL: 'https://david888.com/site-context.json',
+      LLM_BASE_URL: 'http://llm.glsoft.ai/v1',
+      LLM_API_KEY: 'test-gateway-key-placeholder',
+      LLM_MODEL: 'group/talk',
+      fetchImpl: baseFetchMock,
+      AI: {
+        run: async () => {
+          throw new Error('Workers AI unavailable');
+        },
+      },
+    },
+  );
+  assert.equal(fallbackRes.status, 200);
+  assert.equal(gatewayCalls.length, 1);
+  assert.equal(gatewayCalls[0].url, 'https://llm.glsoft.ai/v1/chat/completions');
+  assert.equal(gatewayCalls[0].headers.Authorization, 'Bearer test-gateway-key-placeholder');
+  assert.equal(gatewayCalls[0].body.model, 'group/talk');
+  assert.ok(fallbackRes.body.reply.includes('備援通道'));
+
+  // 3. Offline client fallback for "你好" also greets warmly without "尚未找到"
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async () => {
+    throw new Error('Offline');
+  };
+  try {
+    const offlineGreeting = await sendConciergeMessage({
+      mode: 'qa',
+      locale: 'zh',
+      messages: [{ role: 'user', content: '你好' }],
+    });
+    assert.equal(offlineGreeting.mode, 'qa');
+    assert.ok(!offlineGreeting.reply.includes('尚未找到'));
+    assert.ok(offlineGreeting.reply.includes('您好'));
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});

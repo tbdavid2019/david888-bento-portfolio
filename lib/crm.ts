@@ -2,6 +2,8 @@ import type { Timestamp } from 'firebase/firestore';
 import {
   selectTopContextItems,
   buildDeterministicQaReply,
+  buildConversationalGreetingReply,
+  classifyConversationalQuery,
   detectCommercialContactIntent,
   EMBEDDED_FALLBACK_CONTEXT,
   isValidHttpUrl,
@@ -212,17 +214,21 @@ export const sendConciergeMessage = async (
     const fallbackItems = Array.isArray(input.fallbackContextItems) && input.fallbackContextItems.length > 0
       ? [...input.fallbackContextItems, ...EMBEDDED_FALLBACK_CONTEXT.items]
       : EMBEDDED_FALLBACK_CONTEXT.items;
-    const retrieved = selectTopContextItems(
-      { items: fallbackItems },
-      input.messages,
-      { topK: 4 },
-    );
+    const conversationalKind = classifyConversationalQuery(input.messages);
+    const retrieved = conversationalKind
+      ? { items: [], references: [], hasMatch: false, primaryQuery: '', expandedQuery: '' }
+      : selectTopContextItems({ items: fallbackItems }, input.messages, { topK: 4 });
+    const hasContactIntent = detectCommercialContactIntent(input.messages);
     const suggestedAction =
-      !retrieved.hasMatch || detectCommercialContactIntent(input.messages)
+      hasContactIntent || (!retrieved.hasMatch && !conversationalKind)
         ? ('contact' as const)
         : undefined;
+    const reply =
+      conversationalKind
+        ? buildConversationalGreetingReply(EMBEDDED_FALLBACK_CONTEXT, conversationalKind, isZh)
+        : buildDeterministicQaReply(retrieved, isZh);
     return {
-      reply: buildDeterministicQaReply(retrieved, isZh),
+      reply,
       revealEmail: false,
       autoDispatched: false,
       readyToConfirm: false,
