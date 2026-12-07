@@ -7,6 +7,7 @@ import {
   expandRetrievalQueries,
   classifyConversationalQuery,
   normalizeLlmBaseUrl,
+  sanitizeQaOutputText,
   runQaModeChat,
   EMBEDDED_FALLBACK_CONTEXT,
 } from '../lib/context-retrieval.ts';
@@ -167,8 +168,24 @@ test('constructor/prototype query terms do not crash and reference URLs cannot b
 test('greetings and intro queries converse warmly instead of triggering zero-match abstention, while out-of-scope factual queries still abstain', async () => {
   assert.equal(classifyConversationalQuery([{ role: 'user', content: '你好' }]), 'greeting');
   assert.equal(classifyConversationalQuery([{ role: 'user', content: 'Hi!' }]), 'greeting');
+  assert.equal(classifyConversationalQuery([{ role: 'user', content: '你可以做什麼' }]), 'concierge_meta');
+  assert.equal(classifyConversationalQuery([{ role: 'user', content: '你是誰' }]), 'concierge_meta');
   assert.equal(classifyConversationalQuery([{ role: 'user', content: '請問 David 是誰？' }]), 'intro');
   assert.equal(classifyConversationalQuery([{ role: 'user', content: '今天台北信義區牛肉麵哪一家最好吃？' }]), null);
+
+  // Pure stopword query must not match arbitrary items
+  const stopOnlyMatch = selectTopContextItems(SAMPLE_CONTEXT, '你可以做什麼');
+  assert.equal(stopOnlyMatch.hasMatch, false);
+
+  // Concierge persona guard prevents first-person David impersonation while preserving valid secretary phrasing
+  assert.equal(
+    sanitizeQaOutputText('您好！我是 David Chiang，主要從事跨系統整合。'),
+    '您好！我是 David 的數位小秘書，為您介紹 David Chiang，主要從事跨系統整合。',
+  );
+  assert.equal(
+    sanitizeQaOutputText('您好，我是 David 的小秘書，很高興為您服務。'),
+    '您好，我是 David 的小秘書，很高興為您服務。',
+  );
 
   assert.equal(normalizeLlmBaseUrl('http://llm.glsoft.ai/v1/'), 'https://llm.glsoft.ai/v1');
 
@@ -199,6 +216,16 @@ test('greetings and intro queries converse warmly instead of triggering zero-mat
   assert.equal(introRes.status, 200);
   assert.ok(!String(introRes.body.reply).includes('尚未找到'));
   assert.ok(Array.isArray(introRes.body.references) && introRes.body.references.length >= 1);
+
+  // Concierge meta query ("你可以做什麼") answers as digital secretary without impersonating David
+  const metaRes = await runQaModeChat({
+    messages: [{ role: 'user', content: '你可以做什麼' }],
+    locale: 'zh',
+    fetchImpl: fetchMock,
+  });
+  assert.equal(metaRes.status, 200);
+  assert.ok(String(metaRes.body.reply).includes('小秘書'));
+  assert.ok(!/我是\s*David\s*Chiang/.test(String(metaRes.body.reply)));
 
   // Out-of-scope factual query still abstains cleanly with suggestedAction: 'contact'
   const oosRes = await runQaModeChat({
