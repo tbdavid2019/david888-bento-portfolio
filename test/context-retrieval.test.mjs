@@ -186,6 +186,10 @@ test('greetings and intro queries converse warmly instead of triggering zero-mat
     sanitizeQaOutputText('您好，我是 David 的小秘書，很高興為您服務。'),
     '您好，我是 David 的小秘書，很高興為您服務。',
   );
+  assert.equal(
+    sanitizeQaOutputText('您好，我是 David Chiang（David888）的數位小秘書。'),
+    '您好，我是 David Chiang（David888）的數位小秘書。',
+  );
 
   assert.equal(normalizeLlmBaseUrl('http://llm.glsoft.ai/v1/'), 'https://llm.glsoft.ai/v1');
 

@@ -743,7 +743,7 @@ export function buildConversationalGreetingReply(
 
   if (kind === 'concierge_meta') {
     return isZh
-      ? '您好！我是 David Chiang（David888）的數位小秘書，專門協助訪客快速了解與聯繫 David：\n\n1. **站內問答**：解答關於 David 的技術長／架構顧問背景、代表作品、GitHub 開源專案、Blog、Podcast 與 Threads 近期動態。\n2. **快速指令**：輸入 `/search 關鍵字` 即時搜尋全站內容，或 `/rss` 查看最新更新。\n3. **聯繫轉達**：輸入 `/contact` 或 `/form`，由我為您整理需求並寄出確認信轉達給 David 本人。'
+      ? '您好！我是 David 的數位小秘書，專門協助訪客快速了解與聯繫 David Chiang（David888）：\n\n1. **站內問答**：解答關於 David 的技術長／架構顧問背景、代表作品、GitHub 開源專案、Blog、Podcast 與 Threads 近期動態。\n2. **快速指令**：輸入 `/search 關鍵字` 即時搜尋全站內容，或 `/rss` 查看最新更新。\n3. **聯繫轉達**：輸入 `/contact` 或 `/form`，由我為您整理需求並寄出確認信轉達給 David 本人。'
       : "Hello! I am David Chiang's (David888) digital Concierge. Here is how I can help you:\n\n1. **Portfolio & Activity Q&A**: Answer questions about David's CTO/architecture advisory work, products, GitHub repos, Blog, Podcast, and Threads notes.\n2. **Quick Commands**: Use `/search <keyword>` to search the site or `/rss` for the latest updates.\n3. **Direct Outreach**: Use `/contact` or `/form` and I will organize and forward your verified inquiry directly to David.";
   }
 
@@ -832,7 +832,7 @@ export function sanitizeQaOutputText(rawText: string): string {
   return String(rawText || '')
     .replace(/104@david888\.com/gi, '[透過 /contact 聯繫]')
     .replace(
-      /(?:我是|我叫)\s*David(?:\s*Chiang|\s*\(?David888\)?)?(?!\s*的(?:數位)?(?:小秘書|秘書|助理))/gi,
+      /(?:我是|我叫)\s*David(?:\s*Chiang|\s*888)?(?:\s*[（(]David888[)）])?(?![^，,。！!\n]{0,30}的(?:數位)?(?:小秘書|秘書|助理))/gi,
       '我是 David 的數位小秘書，為您介紹 David Chiang',
     )
     .replace(
