@@ -1,7 +1,7 @@
 {
   "username": "tbdavid2019",
   "syncStatus": "ok",
-  "lastSyncedAt": "2026-12-16T08:59:00.480Z",
+  "lastSyncedAt": "2026-12-16T12:27:31.443Z",
   "repos": [
     {
       "id": "github-repo:david888-bento-portfolio",
@@ -15,7 +15,7 @@
       "stars": 0,
       "fork": false,
       "featured": true,
-      "pushedAt": "2026-12-16T08:57:28Z"
+      "pushedAt": "2026-12-16T08:59:05Z"
     },
     {
       "id": "github-repo:paper-daily",
@@ -82,6 +82,62 @@
       "pushedAt": "2026-12-11T13:07:18Z"
     },
     {
+      "id": "github-repo:8882fa",
+      "name": "8882fa",
+      "fullName": "tbdavid2019/8882fa",
+      "description": "888 2FA - Two Factor Authenticator using Cloudflare Workers (繁體中文 / 簡體中文 / English)",
+      "url": "https://github.com/tbdavid2019/8882fa",
+      "homepage": "",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-16T12:22:08Z"
+    },
+    {
+      "id": "github-repo:telegram-Channel-web",
+      "name": "telegram-Channel-web",
+      "fullName": "tbdavid2019/telegram-Channel-web",
+      "description": "把 tg 頻道轉成 Website , https://telegram.david888.com",
+      "url": "https://github.com/tbdavid2019/telegram-Channel-web",
+      "homepage": "https://telegram.david888.com",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-16T10:45:46Z"
+    },
+    {
+      "id": "github-repo:tw_road_fix_map",
+      "name": "tw_road_fix_map",
+      "fullName": "tbdavid2019/tw_road_fix_map",
+      "description": "台灣施工地圖",
+      "url": "https://github.com/tbdavid2019/tw_road_fix_map",
+      "homepage": "https://tbdavid2019.github.io/tw_road_fix_map/",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-16T10:03:30Z"
+    },
+    {
+      "id": "github-repo:stock-index-api",
+      "name": "stock-index-api",
+      "fullName": "tbdavid2019/stock-index-api",
+      "description": "股票指數的成分股 . 0050 SP500 等. 自動更新",
+      "url": "https://github.com/tbdavid2019/stock-index-api",
+      "homepage": "http://answerbook.david888.com/SP500",
+      "language": "Python",
+      "topics": [],
+      "stars": 2,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-16T09:16:48Z"
+    },
+    {
       "id": "github-repo:qimen",
       "name": "qimen",
       "fullName": "tbdavid2019/qimen",
@@ -122,62 +178,6 @@
       "fork": false,
       "featured": false,
       "pushedAt": "2026-12-16T08:35:20Z"
-    },
-    {
-      "id": "github-repo:telegram-Channel-web",
-      "name": "telegram-Channel-web",
-      "fullName": "tbdavid2019/telegram-Channel-web",
-      "description": "把 tg 頻道轉成 Website , https://telegram.david888.com",
-      "url": "https://github.com/tbdavid2019/telegram-Channel-web",
-      "homepage": "https://telegram.david888.com",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-16T08:29:29Z"
-    },
-    {
-      "id": "github-repo:8882fa",
-      "name": "8882fa",
-      "fullName": "tbdavid2019/8882fa",
-      "description": "888 2FA - Two Factor Authenticator using Cloudflare Workers (繁體中文 / 簡體中文 / English)",
-      "url": "https://github.com/tbdavid2019/8882fa",
-      "homepage": "",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-15T20:18:39Z"
-    },
-    {
-      "id": "github-repo:tw_road_fix_map",
-      "name": "tw_road_fix_map",
-      "fullName": "tbdavid2019/tw_road_fix_map",
-      "description": "台灣施工地圖",
-      "url": "https://github.com/tbdavid2019/tw_road_fix_map",
-      "homepage": "https://tbdavid2019.github.io/tw_road_fix_map/",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-15T16:21:40Z"
-    },
-    {
-      "id": "github-repo:stock-index-api",
-      "name": "stock-index-api",
-      "fullName": "tbdavid2019/stock-index-api",
-      "description": "股票指數的成分股 . 0050 SP500 等. 自動更新",
-      "url": "https://github.com/tbdavid2019/stock-index-api",
-      "homepage": "http://answerbook.david888.com/SP500",
-      "language": "Python",
-      "topics": [],
-      "stars": 2,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-15T15:01:33Z"
     },
     {
       "id": "github-repo:stock-underdog-ml",

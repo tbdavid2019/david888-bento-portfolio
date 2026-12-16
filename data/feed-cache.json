@@ -1,7 +1,43 @@
 {
   "syncStatus": "ok",
-  "lastSyncedAt": "2026-12-16T08:59:00.480Z",
+  "lastSyncedAt": "2026-12-16T12:27:31.443Z",
   "blog": [
+    {
+      "id": "blog:https://blog.david888.com/ying-wen-bei-xiao-que-fa-zao-ci-luo-ji-cong-pu-tao-shen-shi-jie-kai-yu-yan-jie-ci-bei-hou-de-jie-ji-mi-mi/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "英文被笑缺乏造詞邏輯？從葡萄身世揭開語言借詞背後的階級祕密",
+      "summary": "📌 英文被笑缺乏造詞邏輯？從葡萄身世揭開語言借詞背後的階級祕密 ⓵ 【容易懂 Easy Know】 你有沒有想過，為什麼中文的「葡萄」、「葡萄乾」和「葡萄酒」都有「葡萄」兩個字，但英文的 grape、raisin 和 wine 卻長得完全不一樣？難道真的是英文比較沒邏輯嗎？ 其實這就像我們有時會把「櫻桃」改叫「車厘子」，覺得聽起來比較高級一樣！很久以前的英國人非常崇拜法國貴族文化，為了讓自己說話聽起來優雅有品味，他們特地借用法文單字來替換原本的詞。所以這並不是英文「不聰明」，而是歷史上各國文化交流留下的有趣足跡喔！ ⓶ 【總結 Overall Sum…",
+      "url": "https://blog.david888.com/ying-wen-bei-xiao-que-fa-zao-ci-luo-ji-cong-pu-tao-shen-shi-jie-kai-yu-yan-jie-ci-bei-hou-de-jie-ji-mi-mi/",
+      "publishedAt": "2026-12-16T12:15:54.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/mei-nian-shi-wan-ren-qu-nan-ji-que-xia-bu-liao-chuan-jie-mi-bi-deng-yue-huan-nan-di-da-de-ji-di-jin-qu/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "每年十萬人去南極卻下不了船？揭密比登月還難抵達的極地禁區",
+      "summary": "📌 每年十萬人去南極卻下不了船？揭密比登月還難抵達的極地禁區 ⓵ 【容易懂 Easy Know】 想像南極就像地球上一座超嚴格的「冰雪無菌遊樂園」。雖然每年有超過十萬名遊客搭船去看企鵝，但只要搭乘的船太大，連踩在雪地上的機會都沒有，只能遠遠拍照！就算能下船，工作人員還會拿吸塵器把你全身上下吸得乾乾淨淨，連一顆口袋裡的小種子都不准帶進去，避免破壞生態。如果想去更深處的「南極點」，花費甚至能買一輛高級進口車；一旦到了冬天，這裡冷到連飛機汽油都會結冰，醫療資源極度匱乏，簡直就像被困在真正的外太空一樣孤立無援！ ⓶ 【總結 Overall Summary】…",
+      "url": "https://blog.david888.com/mei-nian-shi-wan-ren-qu-nan-ji-que-xia-bu-liao-chuan-jie-mi-bi-deng-yue-huan-nan-di-da-de-ji-di-jin-qu/",
+      "publishedAt": "2026-12-16T12:10:54.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/zui-qiang-aiju-jue-ti-mei-jun-kai-qiang-zao-feng-sha-jie-mi-xi-gu-lun-li-yu-jun-shi-ba-quan-de-zhi-ming-jiao-feng/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "最強AI拒絕替美軍開槍遭封殺？揭密矽谷倫理與軍事霸權的致命交鋒",
+      "summary": "📌 最強AI拒絕替美軍開槍遭封殺？揭密矽谷倫理與軍事霸權的致命交鋒 ⓵ 【容易懂 Easy Know】 想像你借給軍隊一把超級聰明的魔法弓箭，但你堅持在弓箭上裝一個安全開關：「如果發現目標是無辜百姓，或者沒有人類親自下命令，弓箭就會自動卡住拒絕射擊」。 這時軍隊長官卻非常生氣，認為戰場分秒必爭，武器如果在關鍵時刻「擅自抗命」，會害整支部隊吃敗仗。這正是頂尖人工智慧模型 Claude 與美軍發生的真實衝突：AI 公司想要守住道德底線、不讓機器自己殺人；軍方卻認為「會擅自猶豫的武器是巨大威脅」，最後雙方撕破臉，把這場科技與權力的拉鋸戰鬧上了法庭。 ⓶ 【…",
+      "url": "https://blog.david888.com/zui-qiang-aiju-jue-ti-mei-jun-kai-qiang-zao-feng-sha-jie-mi-xi-gu-lun-li-yu-jun-shi-ba-quan-de-zhi-ming-jiao-feng/",
+      "publishedAt": "2026-12-16T10:35:21.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
     {
       "id": "blog:https://blog.david888.com/pao-bu-ji-yi-ge-yue-da-sheng-zhong-xun-jie-kai-ban-nian-hou-kuang-fu-pang-yu-dai-xie-beng-ta-de-can-ku-zhen-xiang/",
       "source": "blog",
@@ -82,42 +118,6 @@
       "summary": "📌 石油自給率不到兩成！希特勒當年究竟如何打響二戰閃電戰？ ⓵ 【容易懂 Easy Know】 想像你要參加一場橫跨全國的賽車大賽，賽車必須吃汽油才能跑，但你家裡幾乎沒有油，只有堆積如山的煤炭。這就是二戰時德國面臨的絕境：坦克、飛機和卡車每天都要喝掉大量石油，但德國本土產的油連軍隊兩成的需求都滿足不了！ 那該怎麼打仗？德國人運用厲害的化工黑科技，硬生生把地底下的「煤炭」轉化成液體汽油；希特勒還偽裝成巧克力工廠偷偷蓋地下油庫存油、拿繳獲的武器去跟鄰國換油，最後甚至派出大軍去搶蘇聯的油田。德國就是靠著「自己造、偷偷買、動手搶」這三招，把龐大的戰爭機器給撐…",
       "url": "https://blog.david888.com/shi-you-zi-gei-lu-bu-dao-liang-cheng-xi-te-le-dang-nian-jiu-jing-ru-he-da-xiang-er-zhan-shan-dian-zhan/",
       "publishedAt": "2026-12-15T09:49:02.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/ri-ben-shi-luo-san-shi-nian-ta-que-bao-zhuan-80bei-tang-ji-he-de-yong-za-luan-ni-xi-de-shang-ye-di-ceng-luo-ji/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "日本失落三十年它卻暴賺80倍？唐吉訶德用「雜亂」逆襲的商業底層邏輯",
-      "summary": "📌 日本失落三十年它卻暴賺80倍？唐吉訶德用「雜亂」逆襲的商業底層邏輯 ⓵ 【容易懂 Easy Know】 想像一下，一般的超商就像整齊乾淨的圖書館，進去三分鐘找到鉛筆就結帳離開；但「唐吉訶德」（Don Don Donki）卻是一座塞滿驚喜的玩具迷宮！它把走道弄得窄窄的，東西堆到天花板，還貼滿紅紅黃黃的手寫標籤，耳邊放著洗腦神曲。你本來只想買瓶水，卻在轉角發現酷炫的玩具和超便宜的零食，不知不覺逛了一個小時、籃子塞得滿滿的。創辦人把買東西變成了像「尋寶遊戲」一樣的夜間遊樂場，讓人們就算錢包變薄，也能花小錢買到滿滿的快樂！ ⓶ 【總結 Overall S…",
-      "url": "https://blog.david888.com/ri-ben-shi-luo-san-shi-nian-ta-que-bao-zhuan-80bei-tang-ji-he-de-yong-za-luan-ni-xi-de-shang-ye-di-ceng-luo-ji/",
-      "publishedAt": "2026-12-15T08:28:05.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/ma-si-ke-feng-kuang-liang-chan-bi-feng-dai-er-jie-kai-ren-xing-ji-qi-ren-bei-hou-zui-can-ku-de-lao-dong-li-ge-ming/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "馬斯克瘋狂量產逼瘋戴爾？揭開人形機器人背後最殘酷的勞動力革命",
-      "summary": "📌 馬斯克瘋狂量產逼瘋戴爾？揭開人形機器人背後最殘酷的勞動力革命 ⓵ 【容易懂 Easy Know】 想像一下，以前我們想多一個工人幫忙做家事或蓋房子，必須等一個小嬰兒出生、長大、上學，花上整整二十年。特斯拉創辦人馬斯克現在想做的，就是把「工人」直接放到工廠流水線上生產——他想每年製造出幾百萬台像人類一樣能工作的人形機器人（Optimus）！ 但這就像組裝世界上最複雜的樂高積木一樣困難。困住他的不是電腦大腦（AI晶片），而是那些最不起眼、需要超高精度的微小機械關節（例如齒輪）。同時，電腦大廠戴爾（Dell）也在做相反的事：用 AI 技術把公司裡重複冗…",
-      "url": "https://blog.david888.com/ma-si-ke-feng-kuang-liang-chan-bi-feng-dai-er-jie-kai-ren-xing-ji-qi-ren-bei-hou-zui-can-ku-de-lao-dong-li-ge-ming/",
-      "publishedAt": "2026-12-15T07:33:48.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/pu-lin-si-dun-nu-bo-shi-ji-chang-tu-zao-icedai-bu-tian-cai-xue-ba-ren-she-beng-ta-bei-hou-de-zha-pian-tao-wang-nei-mu/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "普林斯頓女博士機場突遭ICE逮捕？天才學霸人設崩塌背後的詐騙逃亡內幕",
-      "summary": "📌 普林斯頓女博士機場突遭ICE逮捕？天才學霸人設崩塌背後的詐騙逃亡內幕 ⓵ 【容易懂 Easy Know】 想像一下，有個非常聰明的小女孩，讀了頂尖的名校麻省理工和普林斯頓，大家都覺得她是超級天才。可是有一天，她在機場突然被警察抓走，說她沒有合法身分留在美國。這時候大家才驚訝地發現，原來她的爸爸媽媽十年前在國內涉嫌騙了別人好幾千萬的血汗錢，然後帶著她偷偷跑到美國躲起來，用「假裝受迫害」的方式申請居留。她靠著鑽制度漏洞讀名校、過好生活，但背後卻是許多被騙家庭的痛苦。 ⓶ 【總結 Overall Summary】 普林斯頓大學神經科學三年級博士生謝易（…",
-      "url": "https://blog.david888.com/pu-lin-si-dun-nu-bo-shi-ji-chang-tu-zao-icedai-bu-tian-cai-xue-ba-ren-she-beng-ta-bei-hou-de-zha-pian-tao-wang-nei-mu/",
-      "publishedAt": "2026-12-15T07:19:51.000Z",
       "tags": [
         "blog"
       ]
