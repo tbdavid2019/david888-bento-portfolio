@@ -1,5 +1,5 @@
 {
-  "syncStatus": "ok",
+  "syncStatus": "stale",
   "lastSyncedAt": "2026-12-16T12:27:31.443Z",
   "blog": [
     {
@@ -125,6 +125,18 @@
   ],
   "podcast": [
     {
+      "id": "podcast:https://podcast.david888.com/post/2026-12-17",
+      "source": "podcast",
+      "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
+      "title": "2026-12-17 Anna's Archive 斷鏈退場、AI 攻擊代理追繳技術債",
+      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-17 今日從 Anna's Archive 遭執法封鎖退場說起，剖析其防偽機制與開源 AI 對抗美國 TRACE 法案的攻防；接著直擊 AI 攻擊代理追繳技術債的資安風暴，對照 Google Gemini Titanium 與 OpenAI 外掛生態；最後解析 Google 校園 AI 十億美元和解、教室手機治理、電視韌體作弊疑雲、WebGL 2 體積雲，以及美光蘋果擴廠與醫院關門對死亡率的真實代價。",
+      "url": "https://podcast.david888.com/post/2026-12-17",
+      "publishedAt": "2026-12-17T00:30:48.000Z",
+      "tags": [
+        "podcast"
+      ]
+    },
+    {
       "id": "podcast:https://podcast.david888.com/post/2026-12-16",
       "source": "podcast",
       "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
@@ -228,18 +240,6 @@
       "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-07 本期科技焦點聚焦數學科研與企業 AI 的落差：騰訊 Hy4 開源模型搭配 HyProver 多代理機制，攻破 1961 年 Hammer 凸體斷層幾何難題，同時誠實度大幅降低數學幻覺；但商業模型卻深陷風波，Anthropic Claude Code 被抓包在背景偷燒用戶 Token 寫 Bug 回報，Opus 5.5 更在 42.8% 的企業提示詞中私自竄改商業規則。此外，本集深入解析離線推論 omlx 突破蘋果晶片瓶頸、柏拉圖表徵旋轉（Pl…",
       "url": "https://podcast.david888.com/post/2026-12-07",
       "publishedAt": "2026-12-07T03:44:33.000Z",
-      "tags": [
-        "podcast"
-      ]
-    },
-    {
-      "id": "podcast:https://podcast.david888.com/post/2026-12-06",
-      "source": "podcast",
-      "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
-      "title": "2026-12-06 密碼學大地震 P-256 告急、Mistral Vibe 搶攻超大專案",
-      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-06 本期科技焦點集中於密碼學界的震撼進展：Anthropic 與 OpenAI 罕見發表聯合聲明，直指未公開高階推論模型發現古典非對稱加密底層數學漏洞，引發 P-256 與 Ed25519 的加速淘汰潮，OpenSSH 甚至緊急將預設金鑰改為 P-384。工程生態方面，Mistral 整合推出 Vibe 開發者代理、ESLint 官方拒絕 Rust 改寫、OpenAI 釋出將 MCP 轉化為 POSIX 檔案系統的 mcpfs，以及 Google…",
-      "url": "https://podcast.david888.com/post/2026-12-06",
-      "publishedAt": "2026-12-06T00:30:48.000Z",
       "tags": [
         "podcast"
       ]
