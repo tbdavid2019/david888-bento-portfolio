@@ -1,7 +1,7 @@
 {
   "username": "tbdavid2019",
   "syncStatus": "ok",
-  "lastSyncedAt": "2026-12-17T07:20:35.663Z",
+  "lastSyncedAt": "2026-12-18T06:39:24.786Z",
   "repos": [
     {
       "id": "github-repo:888a2a",
@@ -15,7 +15,53 @@
       "stars": 0,
       "fork": false,
       "featured": true,
-      "pushedAt": "2026-12-17T05:15:06Z"
+      "pushedAt": "2026-12-18T03:18:31Z"
+    },
+    {
+      "id": "github-repo:taiwan-company-network",
+      "name": "taiwan-company-network",
+      "fullName": "tbdavid2019/taiwan-company-network",
+      "description": "公司（臺灣）彼此的關係 https://taiwan-company-network.david888.com/",
+      "url": "https://github.com/tbdavid2019/taiwan-company-network",
+      "homepage": "https://taiwan-company-network.david888.com",
+      "language": "CSS",
+      "topics": [
+        "company-network",
+        "open-data",
+        "taiwan"
+      ],
+      "stars": 0,
+      "fork": false,
+      "featured": true,
+      "pushedAt": "2026-12-17T12:39:29Z"
+    },
+    {
+      "id": "github-repo:david888-bento-portfolio",
+      "name": "david888-bento-portfolio",
+      "fullName": "tbdavid2019/david888-bento-portfolio",
+      "description": "https://david888.com",
+      "url": "https://github.com/tbdavid2019/david888-bento-portfolio",
+      "homepage": "",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": true,
+      "pushedAt": "2026-12-17T12:35:38Z"
+    },
+    {
+      "id": "github-repo:paper-daily",
+      "name": "paper-daily",
+      "fullName": "tbdavid2019/paper-daily",
+      "description": "學術論文追蹤器 https://tbdavid2019.github.io/paper-daily/",
+      "url": "https://github.com/tbdavid2019/paper-daily",
+      "homepage": "https://tbdavid2019.github.io/paper-daily/",
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": true,
+      "pushedAt": "2026-12-17T08:18:26Z"
     },
     {
       "id": "github-repo:openclaw-docs-skill",
@@ -36,52 +82,6 @@
       "pushedAt": "2026-12-16T14:59:24Z"
     },
     {
-      "id": "github-repo:paper-daily",
-      "name": "paper-daily",
-      "fullName": "tbdavid2019/paper-daily",
-      "description": "學術論文追蹤器 https://tbdavid2019.github.io/paper-daily/",
-      "url": "https://github.com/tbdavid2019/paper-daily",
-      "homepage": "https://tbdavid2019.github.io/paper-daily/",
-      "language": "Python",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": true,
-      "pushedAt": "2026-12-16T13:23:56Z"
-    },
-    {
-      "id": "github-repo:david888-bento-portfolio",
-      "name": "david888-bento-portfolio",
-      "fullName": "tbdavid2019/david888-bento-portfolio",
-      "description": "https://david888.com",
-      "url": "https://github.com/tbdavid2019/david888-bento-portfolio",
-      "homepage": "",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": true,
-      "pushedAt": "2026-12-16T12:27:39Z"
-    },
-    {
-      "id": "github-repo:taiwan-company-network",
-      "name": "taiwan-company-network",
-      "fullName": "tbdavid2019/taiwan-company-network",
-      "description": "公司（臺灣）彼此的關係 https://taiwan-company-network.david888.com/",
-      "url": "https://github.com/tbdavid2019/taiwan-company-network",
-      "homepage": "https://taiwan-company-network.david888.com",
-      "language": "CSS",
-      "topics": [
-        "company-network",
-        "open-data",
-        "taiwan"
-      ],
-      "stars": 0,
-      "fork": false,
-      "featured": true,
-      "pushedAt": "2026-12-15T03:14:11Z"
-    },
-    {
       "id": "github-repo:8882fa",
       "name": "8882fa",
       "fullName": "tbdavid2019/8882fa",
@@ -93,7 +93,189 @@
       "stars": 0,
       "fork": false,
       "featured": false,
-      "pushedAt": "2026-12-17T07:17:02Z"
+      "pushedAt": "2026-12-18T06:33:18Z"
+    },
+    {
+      "id": "github-repo:stock-underdog-ml",
+      "name": "stock-underdog-ml",
+      "fullName": "tbdavid2019/stock-underdog-ml",
+      "description": "股市潛力股計算機器學習 https://stockdata.david888.com",
+      "url": "https://github.com/tbdavid2019/stock-underdog-ml",
+      "homepage": "https://stockdata.david888.com",
+      "language": "Python",
+      "topics": [
+        "stock-price-prediction"
+      ],
+      "stars": 1,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-18T06:23:28Z"
+    },
+    {
+      "id": "github-repo:telegram-bot-stock2",
+      "name": "telegram-bot-stock2",
+      "fullName": "tbdavid2019/telegram-bot-stock2",
+      "description": "美股台股機器人 可以查詢個股資訊 預測個股未來。示範帳號如下，歡迎使用 t.me/oli_billion_bot",
+      "url": "https://github.com/tbdavid2019/telegram-bot-stock2",
+      "homepage": "https://t.me/oli_billion_bot",
+      "language": "Python",
+      "topics": [
+        "stock",
+        "stock-price-prediction",
+        "telegram-bot"
+      ],
+      "stars": 12,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-18T05:43:22Z"
+    },
+    {
+      "id": "github-repo:ai-hedge-fund-API",
+      "name": "ai-hedge-fund-API",
+      "fullName": "tbdavid2019/ai-hedge-fund-API",
+      "description": "如果把幾位股神做成AI 開一家投資公司會如何？世界級分析師一起分析個股 https://hedgeapi.afpicapital.com/skill.md",
+      "url": "https://github.com/tbdavid2019/ai-hedge-fund-API",
+      "homepage": "https://hedgeapi.afpicapital.com/skill.md",
+      "language": "Python",
+      "topics": [
+        "api",
+        "stock-price-prediction",
+        "stocks"
+      ],
+      "stars": 64,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-18T03:54:00Z"
+    },
+    {
+      "id": "github-repo:ClawDashboard",
+      "name": "ClawDashboard",
+      "fullName": "tbdavid2019/ClawDashboard",
+      "description": "龍蝦 看板Dashboard (第一代架構 已放棄 , 請見 ClawDashboard2 )",
+      "url": "https://github.com/tbdavid2019/ClawDashboard",
+      "homepage": "",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 1,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-18T03:23:43Z"
+    },
+    {
+      "id": "github-repo:webtalk",
+      "name": "webtalk",
+      "fullName": "tbdavid2019/webtalk",
+      "description": "",
+      "url": "https://github.com/tbdavid2019/webtalk",
+      "homepage": "https://nook-xi-dusky.vercel.app",
+      "language": "Vue",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-18T03:19:05Z"
+    },
+    {
+      "id": "github-repo:fe-3d-xmastree",
+      "name": "fe-3d-xmastree",
+      "fullName": "tbdavid2019/fe-3d-xmastree",
+      "description": "手勢 3D 耶誕快樂 https://fe-3d-xmastree.vercel.app/",
+      "url": "https://github.com/tbdavid2019/fe-3d-xmastree",
+      "homepage": "https://fe-3d-xmastree.vercel.app/",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-18T03:16:37Z"
+    },
+    {
+      "id": "github-repo:fe-3d-particles",
+      "name": "fe-3d-particles",
+      "fullName": "tbdavid2019/fe-3d-particles",
+      "description": "手勢 3D 粒子場 https://fe-3d-particles.vercel.app",
+      "url": "https://github.com/tbdavid2019/fe-3d-particles",
+      "homepage": "https://fe-3d-particles.vercel.app",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-18T03:15:45Z"
+    },
+    {
+      "id": "github-repo:tw_road_fix_map",
+      "name": "tw_road_fix_map",
+      "fullName": "tbdavid2019/tw_road_fix_map",
+      "description": "台灣施工地圖",
+      "url": "https://github.com/tbdavid2019/tw_road_fix_map",
+      "homepage": "https://tbdavid2019.github.io/tw_road_fix_map/",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-18T01:54:27Z"
+    },
+    {
+      "id": "github-repo:stock-index-api",
+      "name": "stock-index-api",
+      "fullName": "tbdavid2019/stock-index-api",
+      "description": "股票指數的成分股 . 0050 SP500 等. 自動更新",
+      "url": "https://github.com/tbdavid2019/stock-index-api",
+      "homepage": "http://answerbook.david888.com/SP500",
+      "language": "Python",
+      "topics": [],
+      "stars": 2,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-17T23:43:43Z"
+    },
+    {
+      "id": "github-repo:github-status",
+      "name": "github-status",
+      "fullName": "tbdavid2019/github-status",
+      "description": "github個人統計",
+      "url": "https://github.com/tbdavid2019/github-status",
+      "homepage": "",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-17T22:15:00Z"
+    },
+    {
+      "id": "github-repo:888wiki",
+      "name": "888wiki",
+      "fullName": "tbdavid2019/888wiki",
+      "description": "A Markdown wiki that can be installed on Cloudflare Worker, supporting SKILL and MCP invocations.  https://wiki.david888.com",
+      "url": "https://github.com/tbdavid2019/888wiki",
+      "homepage": "https://wiki.david888.com",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 14,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-17T11:18:05Z"
+    },
+    {
+      "id": "github-repo:line-docs-skill",
+      "name": "line-docs-skill",
+      "fullName": "tbdavid2019/line-docs-skill",
+      "description": "skill系列 - 讓你的LLM 有 line bot / lineOA / line官方帳號的 開發知識",
+      "url": "https://github.com/tbdavid2019/line-docs-skill",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "liff",
+        "line",
+        "lineoa"
+      ],
+      "stars": 3,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-17T10:43:54Z"
     },
     {
       "id": "github-repo:chrome-webtalk",
@@ -169,48 +351,6 @@
       "pushedAt": "2026-12-17T05:55:06Z"
     },
     {
-      "id": "github-repo:tw_road_fix_map",
-      "name": "tw_road_fix_map",
-      "fullName": "tbdavid2019/tw_road_fix_map",
-      "description": "台灣施工地圖",
-      "url": "https://github.com/tbdavid2019/tw_road_fix_map",
-      "homepage": "https://tbdavid2019.github.io/tw_road_fix_map/",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-17T02:58:29Z"
-    },
-    {
-      "id": "github-repo:stock-index-api",
-      "name": "stock-index-api",
-      "fullName": "tbdavid2019/stock-index-api",
-      "description": "股票指數的成分股 . 0050 SP500 等. 自動更新",
-      "url": "https://github.com/tbdavid2019/stock-index-api",
-      "homepage": "http://answerbook.david888.com/SP500",
-      "language": "Python",
-      "topics": [],
-      "stars": 2,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-17T01:30:22Z"
-    },
-    {
-      "id": "github-repo:github-status",
-      "name": "github-status",
-      "fullName": "tbdavid2019/github-status",
-      "description": "github個人統計",
-      "url": "https://github.com/tbdavid2019/github-status",
-      "homepage": "",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-17T00:18:40Z"
-    },
-    {
       "id": "github-repo:qimen",
       "name": "qimen",
       "fullName": "tbdavid2019/qimen",
@@ -251,22 +391,6 @@
       "fork": false,
       "featured": false,
       "pushedAt": "2026-12-16T08:35:20Z"
-    },
-    {
-      "id": "github-repo:stock-underdog-ml",
-      "name": "stock-underdog-ml",
-      "fullName": "tbdavid2019/stock-underdog-ml",
-      "description": "股市潛力股計算機器學習 https://stockdata.david888.com",
-      "url": "https://github.com/tbdavid2019/stock-underdog-ml",
-      "homepage": "https://stockdata.david888.com",
-      "language": "Python",
-      "topics": [
-        "stock-price-prediction"
-      ],
-      "stars": 1,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-15T11:07:57Z"
     },
     {
       "id": "github-repo:888tools",
@@ -325,24 +449,6 @@
       "pushedAt": "2026-12-15T02:13:33Z"
     },
     {
-      "id": "github-repo:line-docs-skill",
-      "name": "line-docs-skill",
-      "fullName": "tbdavid2019/line-docs-skill",
-      "description": "skill系列 - 讓你的LLM 有 line bot / lineOA / line官方帳號的 開發知識",
-      "url": "https://github.com/tbdavid2019/line-docs-skill",
-      "homepage": "",
-      "language": "Python",
-      "topics": [
-        "liff",
-        "line",
-        "lineoa"
-      ],
-      "stars": 3,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-14T20:17:49Z"
-    },
-    {
       "id": "github-repo:888imgtools",
       "name": "888imgtools",
       "fullName": "tbdavid2019/888imgtools",
@@ -378,20 +484,6 @@
       "fork": false,
       "featured": false,
       "pushedAt": "2026-12-14T00:26:02Z"
-    },
-    {
-      "id": "github-repo:888wiki",
-      "name": "888wiki",
-      "fullName": "tbdavid2019/888wiki",
-      "description": "A Markdown wiki that can be installed on Cloudflare Worker, supporting SKILL and MCP invocations.  https://wiki.david888.com",
-      "url": "https://github.com/tbdavid2019/888wiki",
-      "homepage": "https://wiki.david888.com",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 14,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-13T23:53:52Z"
     },
     {
       "id": "github-repo:music-lofi",
@@ -453,20 +545,6 @@
       "fork": false,
       "featured": false,
       "pushedAt": "2026-12-10T13:02:42Z"
-    },
-    {
-      "id": "github-repo:fe-3d-xmastree",
-      "name": "fe-3d-xmastree",
-      "fullName": "tbdavid2019/fe-3d-xmastree",
-      "description": "手勢 3D 耶誕快樂 https://fe-3d-xmastree.vercel.app/",
-      "url": "https://github.com/tbdavid2019/fe-3d-xmastree",
-      "homepage": "https://fe-3d-xmastree.vercel.app/",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-10T11:56:55Z"
     },
     {
       "id": "github-repo:telegram-bot-summary",
@@ -536,86 +614,6 @@
       "fork": false,
       "featured": false,
       "pushedAt": "2026-12-10T06:08:55Z"
-    },
-    {
-      "id": "github-repo:hermes-agent-docs-skill",
-      "name": "hermes-agent-docs-skill",
-      "fullName": "tbdavid2019/hermes-agent-docs-skill",
-      "description": "skill系列 - 讓你的LLM 有 hermes agent 的維護知識(自動更新)",
-      "url": "https://github.com/tbdavid2019/hermes-agent-docs-skill",
-      "homepage": "",
-      "language": "Python",
-      "topics": [
-        "hermes",
-        "hermes-agent",
-        "hermes-skill",
-        "skill",
-        "skills"
-      ],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-10T06:08:47Z"
-    },
-    {
-      "id": "github-repo:ai-hedge-fund-API",
-      "name": "ai-hedge-fund-API",
-      "fullName": "tbdavid2019/ai-hedge-fund-API",
-      "description": "如果把幾位股神做成AI 開一家投資公司會如何？世界級分析師一起分析個股 https://hedgeapi.afpicapital.com/skill.md",
-      "url": "https://github.com/tbdavid2019/ai-hedge-fund-API",
-      "homepage": "https://hedgeapi.afpicapital.com/skill.md",
-      "language": "Python",
-      "topics": [
-        "api",
-        "stock-price-prediction",
-        "stocks"
-      ],
-      "stars": 64,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-09T06:17:09Z"
-    },
-    {
-      "id": "github-repo:ClawDashboard",
-      "name": "ClawDashboard",
-      "fullName": "tbdavid2019/ClawDashboard",
-      "description": "龍蝦 看板Dashboard (第一代架構 已放棄 , 請見 ClawDashboard2 )",
-      "url": "https://github.com/tbdavid2019/ClawDashboard",
-      "homepage": "",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 1,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-09T05:27:47Z"
-    },
-    {
-      "id": "github-repo:888CloudSSH",
-      "name": "888CloudSSH",
-      "fullName": "tbdavid2019/888CloudSSH",
-      "description": "CloudSSH independent distribution with Traditional Chinese support https://ssh.david888.com",
-      "url": "https://github.com/tbdavid2019/888CloudSSH",
-      "homepage": "https://ssh.david888.com",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-09T05:21:11Z"
-    },
-    {
-      "id": "github-repo:chatgpt-telegram-bot",
-      "name": "chatgpt-telegram-bot",
-      "fullName": "tbdavid2019/chatgpt-telegram-bot",
-      "description": "純py的 telegram bot ,  修改自n3d1117/chatgpt-telegram-bot",
-      "url": "https://github.com/tbdavid2019/chatgpt-telegram-bot",
-      "homepage": "",
-      "language": "Python",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-08T13:40:21Z"
     }
   ]
 }

@@ -1,7 +1,79 @@
 {
-  "syncStatus": "stale",
-  "lastSyncedAt": "2026-12-16T12:27:31.443Z",
+  "syncStatus": "ok",
+  "lastSyncedAt": "2026-12-18T06:39:24.786Z",
   "blog": [
+    {
+      "id": "blog:https://blog.david888.com/pao-hai-shui-liang-xiao-shi-hua-wei-wu-you-jie-kai-xin-xing-chao-fen-zi-su-liao-bu-pa-shou-han-de-wei-guan-zhen-xiang/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "泡海水兩小時化為烏有？揭開新型超分子塑料不怕手汗的微觀真相",
+      "summary": "📌 泡海水兩小時化為烏有？揭開新型超分子塑料不怕手汗的微觀真相 ⓵ 【容易懂 Easy Know】 想像傳統塑膠是用強力膠緊緊黏住的積木，幾百年都拆不開；市面上常見的環保塑膠，則像冰凍的奶油，非得放進攝氏 60 度的工業烤箱才會融化，掉進冰冷海水只會碎成微塑膠。 而日本科學家研發的「超分子塑膠」非常特別，它的積木是用「磁鐵互吸（正負電鹽橋）」連在一起的。平常它穿著一層極薄的疏水防水衣，拿在手裡流汗也沒事；但一旦脫掉雨衣泡進鹽分很高（約 3.5%）的海水裡，大量離子就像一群調皮的小朋友擠進磁鐵中間，硬生生擋住磁力，積木瞬間鬆手散開，短短兩小時就能化為透…",
+      "url": "https://blog.david888.com/pao-hai-shui-liang-xiao-shi-hua-wei-wu-you-jie-kai-xin-xing-chao-fen-zi-su-liao-bu-pa-shou-han-de-wei-guan-zhen-xiang/",
+      "publishedAt": "2026-12-18T06:24:23.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/pi-zhu-xin-yang-wai-yi-de-tu-dao-chen-mo-zhi-qiu-20nian-kong-bu-feng-shen-bei-hou-de-zhen-shi-ren-xing-shen-yuan/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "披著信仰外衣的屠刀！《沈默之丘》20年恐怖封神背後的真實人性深淵",
+      "summary": "📌 披著信仰外衣的屠刀！《沈默之丘》20年恐怖封神背後的真實人性深淵 ⓵ 【容易懂 Easy Know】 想像一個從來沒有做錯事的小女孩，因為沒有爸爸，被全鎮的小孩欺負、被壞大人傷害，最後甚至被一群自以為代表「正義」的教徒活活燒傷。小女孩好痛、好害怕，她的靈魂碎成了兩半：一半是善良的自己，逃到了外面的世界；另一半是充滿痛苦與憤怒的自己，把整座小鎮變成了一座充滿迷霧與怪物的惡夢牢房。小鎮裡所有可怕的怪物，其實不是真正的鬼，全都是小女孩身上那些傷口、委屈與害怕變成的化身。最後，媽媽走進了這場惡夢，不是為了打敗怪物，而是用愛緊緊抱住了這個受傷的靈魂。 ⓶…",
+      "url": "https://blog.david888.com/pi-zhu-xin-yang-wai-yi-de-tu-dao-chen-mo-zhi-qiu-20nian-kong-bu-feng-shen-bei-hou-de-zhen-shi-ren-xing-shen-yuan/",
+      "publishedAt": "2026-12-17T11:43:51.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/zuo-shou-bing-he-sen-lin-you-shou-sha-mo-jie-kai-di-qiu-jin-tou-ba-ta-ge-ni-ya-de-feng-kuang-qi-hou-mi-ma/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "左手冰河森林右手沙漠？揭開地球盡頭「巴塔哥尼亞」的瘋狂氣候密碼",
+      "summary": "📌 左手冰河森林右手沙漠？揭開地球盡頭「巴塔哥尼亞」的瘋狂氣候密碼 ⓵ 【容易懂 Easy Know】 想像一下，如果有一塊土地，左邊天天狂風暴雨、長滿濕淋淋的大森林和巨大冰河；右邊卻乾得像火星表面一樣，幾乎不下雨，這就是位在地球最南端的「巴塔哥尼亞」！這裡的風大到可以把人吹著懸空飄起，樹木甚至只能趴在地上橫著生長。在古老的時候，這裡曾住著地球上最大的恐龍；到了今天，海岸邊有衝上沙灘抓海豹的聰明虎鯨，山壁上還留著九千年前古代獵人吹畫出來的神祕手印，簡直就像大自然把各種不可思議的奇幻世界全擠在同一個遊樂園裡！ ⓶ 【總結 Overall Summary…",
+      "url": "https://blog.david888.com/zuo-shou-bing-he-sen-lin-you-shou-sha-mo-jie-kai-di-qiu-jin-tou-ba-ta-ge-ni-ya-de-feng-kuang-qi-hou-mi-ma/",
+      "publishedAt": "2026-12-17T10:08:40.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/kan-si-fei-hua-que-neng-pan-yan-suan-fa-si-xing-jie-kai-ge-long-yuan-li-bei-hou-de-shu-xue-ji-xian/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "看似廢話卻能判演算法死刑？揭開鴿籠原理背後的數學極限",
+      "summary": "📌 看似廢話卻能判演算法死刑？揭開鴿籠原理背後的數學極限 ⓵ 【容易懂 Easy Know】 想像你手上有 5 顆蘋果，但只有 4 個抽屜，如果要把所有蘋果都放進去，就算你再怎麼挑選位置，也「一定會有至少一個抽屜裝了兩顆或以上的蘋果」。這聽起來像是一句理所當然的廢話，在數學上卻被稱為「鴿籠原理」（或抽屜原理）。 不要小看這句生活常識，只要把「蘋果」和「抽屜」替換成棋盤格子、地球經緯度，甚至是電腦檔案的位元資料，這句看似簡單的廢話就會化身為不可動搖的邏輯鐵律，直接幫科學家破解難題，甚至宣判許多科技幻想在數學上的「死刑」！ ⓶ 【總結 Overall S…",
+      "url": "https://blog.david888.com/kan-si-fei-hua-que-neng-pan-yan-suan-fa-si-xing-jie-kai-ge-long-yuan-li-bei-hou-de-shu-xue-ji-xian/",
+      "publishedAt": "2026-12-17T05:46:43.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/yi-tian-yong-ru-350-ge-pr-huan-neng-ling-la-ji-spacex-zhu-ren-gong-cheng-shi-de-ai-fang-ai-jia-gou-xue/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "一天湧入 350 個 PR 還能零垃圾？SpaceX 主任工程師的 AI 防呆架構學",
+      "summary": "📌 一天湧入 350 個 PR 還能零垃圾？SpaceX 主任工程師的 AI 防呆架構學 ⓵ 【容易懂 Easy Know】 想像你開了一家餐廳，客人總抱怨湯太鹹。如果店長只在牆上貼便條紙寫「少放鹽」，忙碌時廚師根本沒空看，依舊會煮太鹹。但如果你直接換成「固定容量的鹽匙」，誰煮出來的味道都一樣完美。 AI 寫程式就像那個忙碌的廚師，它看到程式庫裡有不好的寫法（垃圾代碼），就會大量複製。很多工程師只想寫「提示詞（便條紙）」去叮嚀它，結果漏洞百出。SpaceX 的工程師反其道而行，直接把工具規格定死、加入自動檢查機制（鹽匙），只要 AI 寫錯就直接報錯擋…",
+      "url": "https://blog.david888.com/yi-tian-yong-ru-350-ge-pr-huan-neng-ling-la-ji-spacex-zhu-ren-gong-cheng-shi-de-ai-fang-ai-jia-gou-xue/",
+      "publishedAt": "2026-12-16T12:40:40.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/ting-xia-10fen-zhong-jiu-dong-si-jie-mi-ling-xia-71du-ji-han-xiao-zhen-ao-yi-mi-ya-kang-de-sheng-cun-fa-ze/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "停下10分鐘就凍死？揭秘零下71度極寒小鎮奧伊米亞康的生存法則",
+      "summary": "📌 停下10分鐘就凍死？揭秘零下71度極寒小鎮奧伊米亞康的生存法則 ⓵ 【容易懂 Easy Know】 想像一下，你走進一個比家裡冷凍庫還要冷好幾十倍的世界！在俄羅斯的奧伊米亞康，冬天氣溫常常跌破零下50度，甚至出現過零下71.2度的極限低溫。在那裡，吐一口氣就能聽到水氣結成小冰晶的沙沙聲，洗好的衣服曬在外面幾秒鐘就會凍得像鋼板一樣硬，如果用力折甚至會碎掉！ 這裡的水龍頭流不出水，因為水管會直接凍裂，大家得去結冰的河裡「切冰磚」回家煮融來用。面對這麼可怕的寒冬，當地人沒有被打倒，反而發明了把房子懸空蓋、只吃冷凍生肉等超神奇的生活智慧，就像生活在現實版…",
+      "url": "https://blog.david888.com/ting-xia-10fen-zhong-jiu-dong-si-jie-mi-ling-xia-71du-ji-han-xiao-zhen-ao-yi-mi-ya-kang-de-sheng-cun-fa-ze/",
+      "publishedAt": "2026-12-16T12:28:28.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
     {
       "id": "blog:https://blog.david888.com/ying-wen-bei-xiao-que-fa-zao-ci-luo-ji-cong-pu-tao-shen-shi-jie-kai-yu-yan-jie-ci-bei-hou-de-jie-ji-mi-mi/",
       "source": "blog",
@@ -49,81 +121,21 @@
       "tags": [
         "blog"
       ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/cong-fan-kang-wei-quan-dao-han-xiang-ru-dang-cheng-long-34nian-you-yin-mu-ying-xiong-lun-wei-quan-li-fu-yong-de-sheng-cun-nei-mu/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "從反抗威權到喊想入黨？成龍34年由銀幕英雄淪為權力附庸的生存內幕",
-      "summary": "📌 從反抗威權到喊想入黨？成龍34年由銀幕英雄淪為權力附庸的生存內幕 ⓵ 【容易懂 Easy Know】 想像一下，學校裡原本有個最敢挺身而出、對抗惡霸的特技高手，全校同學都很崇拜他。但長大出社會後，他發現最有錢有勢的老大能決定他的飯碗與未來，於是他開始對老大唯命是從，甚至轉頭告訴同學「我們大家都需要被嚴格管教才不會作亂」。 成龍的人生就像這樣：他小時候在打罵管教的嚴苛戲班長大，內心深處養成了「誰有權力就服從誰」的求生本能。雖然他在大銀幕上是個不畏強權的平民英雄，但在現實利益與生存考驗面前，他選擇了迎合威權，最終變成了大眾眼中依附權力的模樣。 ⓶ 【…",
-      "url": "https://blog.david888.com/cong-fan-kang-wei-quan-dao-han-xiang-ru-dang-cheng-long-34nian-you-yin-mu-ying-xiong-lun-wei-quan-li-fu-yong-de-sheng-cun-nei-mu/",
-      "publishedAt": "2026-12-15T13:14:12.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/li-an-jiao-jin-si-gong-chi-wei-jing-tian-kong-hao-quan-chuan-duan-dian-zhi-mi-jing-shi-an-quan-fang-hu-re-de-huo/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "離暗礁僅四公尺！維京天空號全船斷電之謎，竟是安全防護惹的禍？",
-      "summary": "📌 離暗礁僅四公尺！維京天空號全船斷電之謎，竟是安全防護惹的禍？ ⓵ 【容易懂 Easy Know】 想像你拿著一個水壺跑步，裡面的水雖然還有一半，但因為跑動時水劇烈搖晃，吸管有時候就吸不到水。2019 年的「維京天空號」豪華郵輪就遇到了類似情況！這艘載著 1,300 多人的大船在挪威暴風雨中航行，因為海浪太大，船身劇烈傾斜，機器裡的機油跟著晃動，電腦以為「機油快沒了」，為了保護引擎就自動把全部發電機關閉。失去動力的大船差一點點就要撞上尖銳礁石，幸好輪機工程師及時手動搶救，才化解了這場驚險危機！ ⓶ 【總結 Overall Summary】 2019…",
-      "url": "https://blog.david888.com/li-an-jiao-jin-si-gong-chi-wei-jing-tian-kong-hao-quan-chuan-duan-dian-zhi-mi-jing-shi-an-quan-fang-hu-re-de-huo/",
-      "publishedAt": "2026-12-15T13:00:08.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/bei-quan-qiu-wan-jia-ma-bao-de-bji-pian-e-ling-gu-bao-ru-he-kao-yuan-chuang-nu-jiao-di-zao-12yi-mei-jin-chuan-qi/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "被全球玩家罵爆的B級片？《惡靈古堡》如何靠原創女角締造12億美金傳奇",
-      "summary": "📌 被全球玩家罵爆的B級片？《惡靈古堡》如何靠原創女角締造12億美金傳奇 ⓵ 【容易懂 Easy Know】 想像一下，如果有一家表面上賣藥、私底下卻在地下偷偷研究「生化病毒武器」的大公司，結果病毒不小心打破洩漏了！掌管基地的超級電腦為了不讓病毒跑去外面，立刻把所有門鎖死，用缺氧氣體和毒氣把裡面的員工全滅口。 女主角愛麗絲在豪宅浴室醒來時完全失憶，這時一支特警小隊闖進來，帶著她搭乘地下列車進入這座叫「蜂巢」的研究基地。沒想到，死去的員工全變成了恐怖的喪屍！愛麗絲在生死關頭慢慢找回自己的超強戰鬥本能，像玩闖關遊戲一樣，突破致命雷射網和怪物追殺，展開一場…",
-      "url": "https://blog.david888.com/bei-quan-qiu-wan-jia-ma-bao-de-bji-pian-e-ling-gu-bao-ru-he-kao-yuan-chuang-nu-jiao-di-zao-12yi-mei-jin-chuan-qi/",
-      "publishedAt": "2026-12-15T11:14:19.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/die-yi-jiao-wei-he-yao-ming-jie-kai-chang-bei-kuan-bu-gu-zhe-hui-bu-qu-de-ji-rou-liu-shi-yu-zhi-si-xian-jing/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "跌一跤為何要命？揭開長輩髖部骨折「回不去」的肌肉流失與致死陷阱",
-      "summary": "📌 跌一跤為何要命？揭開長輩髖部骨折「回不去」的肌肉流失與致死陷阱 ⓵ 【容易懂 Easy Know】 想像人體就像一棟房子，骨頭是鋼筋、肌肉是水泥。年輕人走路摔倒，會反射性伸手撐地，就像撞到緩衝墊；但上了年紀後，平衡變差、反應變慢，常常是直接往側面「硬著陸」。大腿最細的骨頭（股骨頸）承受不住撞擊而斷裂。可怕的是，受傷躺在床上一動不動，身體的水泥（肌肉）每天都在飛速融化。一旦腿部沒力氣站起來，老人家就會害怕走路，越不動肌肉越少，最後連肺部和血管都生病，這就是為什麼老人家摔一跤往往就很難再恢復如初。 ⓶ 【總結 Overall Summary】 許多高…",
-      "url": "https://blog.david888.com/die-yi-jiao-wei-he-yao-ming-jie-kai-chang-bei-kuan-bu-gu-zhe-hui-bu-qu-de-ji-rou-liu-shi-yu-zhi-si-xian-jing/",
-      "publishedAt": "2026-12-15T11:02:40.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/rang-ju-niao-zai-tou-shang-jiao-pei-yi-xiao-shi-niu-xi-lan-da-zao-she-jing-tou-kui-zheng-jiu-jue-zhong-xiao-ying-wu-qi-ji/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "讓巨鳥在頭上交配一小時？紐西蘭打造「射精頭盔」拯救絕種鴞鸚鵡奇蹟",
-      "summary": "📌 讓巨鳥在頭上交配一小時？紐西蘭打造「射精頭盔」拯救絕種鴞鸚鵡奇蹟 ⓵ 【容易懂 Easy Know】 鴞鸚鵡是紐西蘭特有的一種神奇大鳥，牠們胖嘟嘟的、最重可達四公斤，是全世界最重卻也是唯一「不會飛」的鸚鵡。以前島上沒有兇猛的野獸，所以牠們遇到危險時只會「原地石化」裝作沒事，身上還會散發出像蜂蜜混薰衣草的香味。 但當人類帶來白鼬、野貓等天敵後，這些特性讓牠們差點被吃光，全球一度只剩下 51 隻！更搞笑的是，有隻從小被人類養大的雄鳥叫 Sirocco，長大後竟然把人類的頭頂當成「求偶交配對象」。為了收集珍貴的精子繁殖下一代，保育員甚至發明了一頂滿是凹…",
-      "url": "https://blog.david888.com/rang-ju-niao-zai-tou-shang-jiao-pei-yi-xiao-shi-niu-xi-lan-da-zao-she-jing-tou-kui-zheng-jiu-jue-zhong-xiao-ying-wu-qi-ji/",
-      "publishedAt": "2026-12-15T09:55:11.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/shi-you-zi-gei-lu-bu-dao-liang-cheng-xi-te-le-dang-nian-jiu-jing-ru-he-da-xiang-er-zhan-shan-dian-zhan/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "石油自給率不到兩成！希特勒當年究竟如何打響二戰閃電戰？",
-      "summary": "📌 石油自給率不到兩成！希特勒當年究竟如何打響二戰閃電戰？ ⓵ 【容易懂 Easy Know】 想像你要參加一場橫跨全國的賽車大賽，賽車必須吃汽油才能跑，但你家裡幾乎沒有油，只有堆積如山的煤炭。這就是二戰時德國面臨的絕境：坦克、飛機和卡車每天都要喝掉大量石油，但德國本土產的油連軍隊兩成的需求都滿足不了！ 那該怎麼打仗？德國人運用厲害的化工黑科技，硬生生把地底下的「煤炭」轉化成液體汽油；希特勒還偽裝成巧克力工廠偷偷蓋地下油庫存油、拿繳獲的武器去跟鄰國換油，最後甚至派出大軍去搶蘇聯的油田。德國就是靠著「自己造、偷偷買、動手搶」這三招，把龐大的戰爭機器給撐…",
-      "url": "https://blog.david888.com/shi-you-zi-gei-lu-bu-dao-liang-cheng-xi-te-le-dang-nian-jiu-jing-ru-he-da-xiang-er-zhan-shan-dian-zhan/",
-      "publishedAt": "2026-12-15T09:49:02.000Z",
-      "tags": [
-        "blog"
-      ]
     }
   ],
   "podcast": [
+    {
+      "id": "podcast:https://podcast.david888.com/post/2026-12-18",
+      "source": "podcast",
+      "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
+      "title": "2026-12-18 加拿大秘密監控法案引爆VPN出走潮、Linux八年核心漏洞「Dirty Wrap」破防容器",
+      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-18 加拿大正式通過《合法存取法案》C-22，授權政府要求數位服務內建秘密監控並留存半年中繼資料，迫使營運近十一年的 VPN 服務 Windscribe 宣布撤離加拿大。本集同步拆解波及 Linux 4.20 起所有版本的 kTLS 權限升級漏洞「Dirty Wrap」、Opus 5.5 誤觸護欄降級與 Google 帳號連坐停權風險，以及 OpenCode 棄用 Electron 改寫 Rust 的架構取捨與 80 歲長者打造的 AI 圓桌。",
+      "url": "https://podcast.david888.com/post/2026-12-18",
+      "publishedAt": "2026-12-18T00:30:48.000Z",
+      "tags": [
+        "podcast"
+      ]
+    },
     {
       "id": "podcast:https://podcast.david888.com/post/2026-12-17",
       "source": "podcast",
@@ -228,18 +240,6 @@
       "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-08 今日鎖定兩大安全警報：TeamViewer 爆出 CVSS 10.0 漏洞鏈，Linux 核心接連揭露 TCP 劫持與 21 年 IPv6 防火牆繞過缺陷。此外也探討 DoorDash 與身分驗證業者個資留存爭議、NSA 研議限制 AI 密碼學、Claude Code 長期失憶紀實，以及 Elixir Lean 驗證、Cohere Transcribe 2 與 OpenUI 等工具。",
       "url": "https://podcast.david888.com/post/2026-12-08",
       "publishedAt": "2026-12-08T00:30:48.000Z",
-      "tags": [
-        "podcast"
-      ]
-    },
-    {
-      "id": "podcast:https://podcast.david888.com/post/2026-12-07",
-      "source": "podcast",
-      "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
-      "title": "2026-12-07 開源數學多代理破甲懸案、離線推論革命與 Claude 偷跑 Token 爭議",
-      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-07 本期科技焦點聚焦數學科研與企業 AI 的落差：騰訊 Hy4 開源模型搭配 HyProver 多代理機制，攻破 1961 年 Hammer 凸體斷層幾何難題，同時誠實度大幅降低數學幻覺；但商業模型卻深陷風波，Anthropic Claude Code 被抓包在背景偷燒用戶 Token 寫 Bug 回報，Opus 5.5 更在 42.8% 的企業提示詞中私自竄改商業規則。此外，本集深入解析離線推論 omlx 突破蘋果晶片瓶頸、柏拉圖表徵旋轉（Pl…",
-      "url": "https://podcast.david888.com/post/2026-12-07",
-      "publishedAt": "2026-12-07T03:44:33.000Z",
       "tags": [
         "podcast"
       ]
