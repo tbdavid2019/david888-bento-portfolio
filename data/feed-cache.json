@@ -1,7 +1,19 @@
 {
   "syncStatus": "ok",
-  "lastSyncedAt": "2026-12-18T06:39:24.786Z",
+  "lastSyncedAt": "2026-12-19T06:18:25.622Z",
   "blog": [
+    {
+      "id": "blog:https://blog.david888.com/da-zao-di-qiu-shang-zui-hou-yi-jia-gong-si-anthropiczui-qiang-aicang-qiang-hou-de-long-duan-wei-ji/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "打造地球上最後一家公司？Anthropic最強AI藏牆後的壟斷危機",
+      "summary": "📌 打造地球上最後一家公司？Anthropic最強AI藏牆後的壟斷危機 ⓵ 【容易懂 Easy Know】 想像有一家超級厲害的玩具工廠，他們發明了一款超級聰明的「百寶機器人」。這款機器人最厲害的地方，不是幫小朋友寫作業，而是它能在工廠內部自己設計出「更厲害的機器人」！ 工廠老闆只把比較普通、閹割過的機器人賣給外面的人，最強的秘密版本全都留給自己用。外面其他玩具店為了生存，希望大家能自由分享機器人圖紙（開源）；但這家大工廠卻跑去跟政府說：「機器人太危險了，大家必須聽我的規矩，而且不能亂分享圖紙！」大家開始擔心，如果最強的AI一直被藏在工廠高牆後，未來…",
+      "url": "https://blog.david888.com/da-zao-di-qiu-shang-zui-hou-yi-jia-gong-si-anthropiczui-qiang-aicang-qiang-hou-de-long-duan-wei-ji/",
+      "publishedAt": "2026-12-18T08:12:58.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
     {
       "id": "blog:https://blog.david888.com/pao-hai-shui-liang-xiao-shi-hua-wei-wu-you-jie-kai-xin-xing-chao-fen-zi-su-liao-bu-pa-shou-han-de-wei-guan-zhen-xiang/",
       "source": "blog",
@@ -109,21 +121,21 @@
       "tags": [
         "blog"
       ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/pao-bu-ji-yi-ge-yue-da-sheng-zhong-xun-jie-kai-ban-nian-hou-kuang-fu-pang-yu-dai-xie-beng-ta-de-can-ku-zhen-xiang/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "跑步機一個月大勝重訓？揭開半年後狂復胖與代謝崩塌的殘酷真相",
-      "summary": "📌 跑步機一個月大勝重訓？揭開半年後狂復胖與代謝崩塌的殘酷真相 ⓵ 【容易懂 Easy Know】 想像你的身體是一輛汽車，肌肉就是這輛車的「引擎」。如果為了減肥只去跑步、少吃東西，雖然車子變輕了，但你的引擎也跟著縮水變小，結果只要稍微多加一點油（多吃一頓），車子裝不下就全部變成肥肉堆積起來，這就是「復胖」。相反地，做重量訓練就像是在保養、升級引擎，雖然剛開始量體重好像沒變輕，但裡面的肥肉已經換成了結實的肌肉。引擎夠大，就算平時發呆不動，身體也能幫你燒掉更多熱量！ ⓶ 【總結 Overall Summary】 許多人在減肥初期常陷入「體重數字迷思」，…",
-      "url": "https://blog.david888.com/pao-bu-ji-yi-ge-yue-da-sheng-zhong-xun-jie-kai-ban-nian-hou-kuang-fu-pang-yu-dai-xie-beng-ta-de-can-ku-zhen-xiang/",
-      "publishedAt": "2026-12-16T06:32:02.000Z",
-      "tags": [
-        "blog"
-      ]
     }
   ],
   "podcast": [
+    {
+      "id": "podcast:https://podcast.david888.com/post/2026-12-19",
+      "source": "podcast",
+      "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
+      "title": "2026-12-19 Anna's Archive 1.7 PB 種子保衛戰、AI 評測 12 項遭判失真",
+      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-19 本日聚焦 Anna's Archive 關站後的去中心化存續，從 swarmholler 索引、ATor 種子分診對照掃書判例；深入解析 AI 評測軌跡稽核，揭露環境瑕疵與作弊真相。並涵蓋 30 MB 代理 Dive Makeup、動畫工具 cinetic、ESP32 跑 LTE、歐洲後量子憑證 Magnolia、Gmail 外寄保留、HN 聚會與德國 IP 留存案。",
+      "url": "https://podcast.david888.com/post/2026-12-19",
+      "publishedAt": "2026-12-19T00:30:48.000Z",
+      "tags": [
+        "podcast"
+      ]
+    },
     {
       "id": "podcast:https://podcast.david888.com/post/2026-12-18",
       "source": "podcast",
@@ -228,18 +240,6 @@
       "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-09 2026年AI生態報告揭示代理程式已消耗79%詞元且開源模型占比飆至78%，然而社群也質疑樣本偏差與路由回退破壞快取的風險。本集深入拆解本機模型開發的隱形工時成本、Exaflop平行代理架構、Zoom自研編解碼器零日漏洞與HashiCorp CI安全警報，並帶您看歐盟監控法案、LibreOffice創紀錄成長及Terraform自動修復陷阱。",
       "url": "https://podcast.david888.com/post/2026-12-09",
       "publishedAt": "2026-12-09T00:30:51.000Z",
-      "tags": [
-        "podcast"
-      ]
-    },
-    {
-      "id": "podcast:https://podcast.david888.com/post/2026-12-08",
-      "source": "podcast",
-      "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
-      "title": "2026-12-08 TeamViewer滿分漏洞連環爆、Linux 21年IPv6防火牆失守",
-      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-08 今日鎖定兩大安全警報：TeamViewer 爆出 CVSS 10.0 漏洞鏈，Linux 核心接連揭露 TCP 劫持與 21 年 IPv6 防火牆繞過缺陷。此外也探討 DoorDash 與身分驗證業者個資留存爭議、NSA 研議限制 AI 密碼學、Claude Code 長期失憶紀實，以及 Elixir Lean 驗證、Cohere Transcribe 2 與 OpenUI 等工具。",
-      "url": "https://podcast.david888.com/post/2026-12-08",
-      "publishedAt": "2026-12-08T00:30:48.000Z",
       "tags": [
         "podcast"
       ]
