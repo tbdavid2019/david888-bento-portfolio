@@ -119,7 +119,7 @@ export const NextCategoryGuide: React.FC<NextCategoryGuideProps> = ({
             <p className="max-w-2xl text-sm leading-relaxed text-text-muted">
               {isEn
                 ? 'Send an inquiry directly or initiate a confidential advisory conversation. Verified inquiries reach David directly.'
-                : '百人團隊帶得動，複雜系統搞得定。歡迎直接聯繫洽談，完成信箱驗證後訊息將直達 David 信箱。'}
+                : '團隊大小都能帶，不限領域與合作週期。歡迎直接聊聊，完成信箱驗證後訊息就會寄到 David 信箱。'}
             </p>
           </div>
         </div>

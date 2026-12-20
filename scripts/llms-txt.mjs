@@ -45,9 +45,9 @@ export function buildLlmsTxt({ profile, links, content, siteOrigin, categories }
     '',
     '## Core Expertise & Advisory Services',
     '',
-    '- Technical Due Diligence & Architecture Audits: Independent technical evaluation for investors, boards, and founders, diagnosing tangled information flows, multi-channel integrations (banking, promos, logistics), single points of failure (SPOF), and compute waste.',
-    '- Untangling Complex Architectures & Open-Source Thrift: Auditing sprawling legacy systems, untangling spaghetti business logic without downtime, eliminating SPOF with resilient fallbacks, and diagnosing bottlenecks with methodical ablation analysis.',
-    '- AI Applications & Workflow Automation: Building customized LLM tools, agentic systems, Chrome extensions, and bot workflows.',
+    '- Flexible Technical Advisory: One-off reviews, monthly/quarterly retainers, project accompaniment, or long-term partnerships—domain-agnostic (enterprise systems, AI, embodied AI, and emerging technologies).',
+    '- CTO / VP of Engineering (Any Team Size): Building engineering workflows from 0 to 1 for lean teams, backed by hands-on experience leading up to 100+ people across regions.',
+    '- System Health Check & Tech Assessment (incl. Tech DD): Plain-language review of architecture, code quality, security settings, bottlenecks, and SPOF.',
     '',
   ];
 
@@ -83,11 +83,11 @@ export function buildLlmsTxt({ profile, links, content, siteOrigin, categories }
       executiveAdded = true;
       lines.push('## Ways to Work & Executive Advisory');
       lines.push('');
-      lines.push(`- [Executive Advisory & CTO Dossier / 合作方式與高階技術顧問完整實績](${siteOrigin}/executive): 讓技術投資產生商業回報，讓研發組織支撐企業成長。百人團隊帶得動，複雜系統搞得定，商業問題講得清；管得住成本、控制得了風險，兼具大型研發組織管理經驗與技術深度，能在企業面臨重大技術決策時做出判斷並負責落地。`);
-      lines.push(`- [Annual Technical Advisor / 年度企業技術顧問 (12-Month Retainer)](${siteOrigin}/executive): 適合需要系統重構、跨系統整合、整理技術債或擴編團隊的企業。依約定頻率參與架構檢視與技術決策、規劃電商與 CRM/ERP 串接、檢討雲端成本並培訓技術主管。`);
-      lines.push(`- [CTO & VP of Engineering / 技術長與研發管理](${siteOrigin}/executive): 跨國企業、上市櫃公司、零售電商或科技公司全職技術管理職缺。負責技術戰略、100+ 人工程團隊管理、核心商務平台改版與交付穩定度。`);
-      lines.push(`- [Technical Due Diligence & System Review / 技術盡職調查與系統診斷](${siteOrigin}/executive): 為投資人與企業提供投資併購前第三方技術評估（架構、程式碼品質、資安規範）；或針對疊床架屋的毛線團資訊流、多方渠道串接摩擦（銀行/金流/優惠/物流）與單點故障風險進行全面盤查，提供精準消融診斷與開源節流方案。`);
-      lines.push(`- [A CTO's 5 Commitments / 一個 CTO 的 5 大承諾](${siteOrigin}/commitments): 戰略判斷（商業導向拒絕盲目追新）、商業回報（算清 ROI 嚴控成本與冗餘浪費）、組織領導（百人團隊與跨國 Vendor 帶得動）、風險承擔（關鍵時刻敢負全責掌控大局消除 SPOF）、執行落地（穿透底層負責把決策做出來）。`);
+      lines.push(`- [Executive Advisory & CTO Dossier / 合作方式與經歷](${siteOrigin}/executive): 不限團隊規模、合作週期或技術領域（軟體系統、AI 到具身智能皆可談）；小團隊可從 0 到 1 建流程，也帶過最高 100+ 人跨區團隊。`);
+      lines.push(`- [Flexible Technical Advisory / 彈性技術顧問合作](${siteOrigin}/executive): 單次諮詢、按月／按季或專案配合皆可，協助架構檢視、技術選型、雲端成本控管與招募。`);
+      lines.push(`- [CTO & VP of Engineering / 技術長與研發主管](${siteOrigin}/executive): 不限團隊規模與領域，協助從 0 到 1 建流程或帶領跨區研發團隊，關鍵問題直接進場解掉。`);
+      lines.push(`- [System Health Check & Tech Assessment / 系統體檢與技術風險評估](${siteOrigin}/executive): 約 1–2 週交付白話報告，看清架構、程式碼品質、資安風險、技術債與單點故障（亦適用投資前 Tech DD）。`);
+      lines.push(`- [5 Working Principles / 5 個做事原則](${siteOrigin}/commitments): 選對方向不盲目追新、算清成本、團隊大小都能帶、遇到問題直接進場不甩鍋、講完要能做出來。`);
       lines.push('');
     }
   }
@@ -95,11 +95,11 @@ export function buildLlmsTxt({ profile, links, content, siteOrigin, categories }
   if (!executiveAdded) {
     lines.push('## Ways to Work & Executive Advisory');
     lines.push('');
-    lines.push(`- [Executive Advisory & CTO Dossier / 合作方式與高階技術顧問完整實績](${siteOrigin}/executive): 讓技術投資產生商業回報，讓研發組織支撐企業成長。百人團隊帶得動，複雜系統搞得定，商業問題講得清；管得住成本、控制得了風險，兼具大型研發組織管理經驗與技術深度，能在企業面臨重大技術決策時做出判斷並負責落地。`);
-    lines.push(`- [Annual Technical Advisor / 年度企業技術顧問 (12-Month Retainer)](${siteOrigin}/executive): 適合需要系統重構、跨系統整合、整理技術債或擴編團隊的企業。依約定頻率參與架構檢視與技術決策、規劃電商與 CRM/ERP 串接、檢討雲端成本並培訓技術主管。`);
-    lines.push(`- [CTO & VP of Engineering / 技術長與研發管理](${siteOrigin}/executive): 跨國企業、上市櫃公司、零售電商或科技公司全職技術管理職缺。負責技術戰略、100+ 人工程團隊管理、核心商務平台改版與交付穩定度。`);
-    lines.push(`- [Technical Due Diligence & System Review / 技術盡職調查與系統診斷](${siteOrigin}/executive): 為投資人與企業提供投資併購前第三方技術評估（架構、程式碼品質、資安規範）；或針對疊床架屋的毛線團資訊流、多方渠道串接摩擦（銀行/金流/優惠/物流）與單點故障風險進行全面盤查，提供精準消融診斷與開源節流方案。`);
-    lines.push(`- [A CTO's 5 Commitments / 一個 CTO 的 5 大承諾](${siteOrigin}/commitments): 戰略判斷（商業導向拒絕盲目追新）、商業回報（算清 ROI 嚴控成本與冗餘浪費）、組織領導（百人團隊與跨國 Vendor 帶得動）、風險承擔（關鍵時刻敢負全責掌控大局消除 SPOF）、執行落地（穿透底層負責把決策做出來）。`);
+    lines.push(`- [Executive Advisory & CTO Dossier / 合作方式與經歷](${siteOrigin}/executive): 不限團隊規模、合作週期或技術領域（軟體系統、AI 到具身智能皆可談）；小團隊可從 0 到 1 建流程，也帶過最高 100+ 人跨區團隊。`);
+    lines.push(`- [Flexible Technical Advisory / 彈性技術顧問合作](${siteOrigin}/executive): 單次諮詢、按月／按季或專案配合皆可，協助架構檢視、技術選型、雲端成本控管與招募。`);
+    lines.push(`- [CTO & VP of Engineering / 技術長與研發主管](${siteOrigin}/executive): 不限團隊規模與領域，協助從 0 到 1 建流程或帶領跨區研發團隊，關鍵問題直接進場解掉。`);
+    lines.push(`- [System Health Check & Tech Assessment / 系統體檢與技術風險評估](${siteOrigin}/executive): 約 1–2 週交付白話報告，看清架構、程式碼品質、資安風險、技術債與單點故障（亦適用投資前 Tech DD）。`);
+    lines.push(`- [5 Working Principles / 5 個做事原則](${siteOrigin}/commitments): 選對方向不盲目追新、算清成本、團隊大小都能帶、遇到問題直接進場不甩鍋、講完要能做出來。`);
     lines.push('');
   }
 

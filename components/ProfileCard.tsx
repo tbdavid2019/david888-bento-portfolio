@@ -47,10 +47,10 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({
   const isEn = locale === 'en';
   const metrics = [
     {
-      value: isEn ? '100+ Engineers' : '100+ 人',
+      value: isEn ? '0→1 to 100+' : '0→1 ～ 100+ 人',
       label: isEn
-        ? '100+ Team Scale · Strategic Judgment, Technical Depth & Execution'
-        : '百人研發組織領導 · 兼具戰略決策、技術深度與落地執行力',
+        ? 'Lean teams to 100+ cross-regional R&D experience'
+        : '小團隊到最高 100+ 人跨區研發團隊都帶過',
     },
     {
       value: '180+ Repos',
@@ -148,19 +148,19 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({
               <div className="mt-1 flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-xs font-bold text-text-muted sm:text-sm">
                 {isEn ? (
                   <>
-                    <span className="whitespace-nowrap">Enterprise Architecture</span>
+                    <span className="whitespace-nowrap">System Architecture</span>
                     <span aria-hidden="true">·</span>
-                    <span className="whitespace-nowrap">Systems Integration</span>
+                    <span className="whitespace-nowrap">Integration</span>
                     <span aria-hidden="true">·</span>
-                    <span className="whitespace-nowrap">100+ Team Scale</span>
+                    <span className="whitespace-nowrap">AI &amp; New Tech</span>
                   </>
                 ) : (
                   <>
-                    <span className="whitespace-nowrap">大型系統架構</span>
+                    <span className="whitespace-nowrap">系統架構</span>
                     <span aria-hidden="true">｜</span>
                     <span className="whitespace-nowrap">跨系統整合</span>
                     <span aria-hidden="true">｜</span>
-                    <span className="whitespace-nowrap">百人研發管理</span>
+                    <span className="whitespace-nowrap">AI 與新興技術</span>
                   </>
                 )}
               </div>

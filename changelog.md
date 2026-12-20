@@ -13,6 +13,8 @@
 
 - **重寫 `data/profile-content.{zh,en}.md`（5 大原則與簡介）**：全面改為短句直白口語，移除「親手建立技術基準」「隻身掌控大局」「拒絕簡報技術長」等企管套話與限制，並同步更新 `ProfileIntroduction.tsx` 卡片樣式比對前綴。
 
+- **全站文案統一去套話與去設限**：同步清理 `index.html`（meta / OG / Twitter）、`ProfileCard.tsx`、`ProfileIntroduction.tsx`、`NextCategoryGuide.tsx`、`ContactDialog.tsx`、`lib/contact-core.ts`、`lib/concierge-session.ts`、`lib/crm.ts`、`lib/context-retrieval.ts`、`scripts/llms-txt.mjs` 與 `scripts/prerender.mjs` 中殘留的「年度顧問約／100+ 人門檻／電商標籤／盡職調查／消融試驗／企管腔套話」，全站統一為白話、跨領域（含 AI／具身智能）、規模與週期不限的口徑。
+
 ## [2026-12-20] - Impeccable & EGM Full Audit Remediation (安全性強化、無障礙/對比度修復、文件與規格對齊)
 
 ### Security & Backend Integrity (`vite.config.ts`, `api/contact.ts`, `lib/contact-core.ts`, `lib/crm.ts`, `lib/mailer.ts`, `functions/index.js`, `lib/webmcp.ts`, `scripts/*.mjs`)

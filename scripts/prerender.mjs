@@ -87,11 +87,11 @@ async function run() {
     let html = await fs.readFile(indexPath, 'utf8');
 
     // 1. Generate SEO Description & Keywords
-    const description = `${content.zh.headline}。我是具備跨國企業實戰經驗的 CTO 與技術顧問，專注解決複雜技術債、重整破碎的資料流與系統架構，讓技術真正成為商業的加速器。`;
+    const description = `${content.zh.headline}。小團隊 0 到 1 與百人跨區團隊都帶過，不限規模、合作週期或技術領域（軟體系統、AI 應用到具身智能等皆可談）。`;
     const descriptionEn = `${content.en.headline}. A CTO & Technical Advisor specializing in transforming complexity into execution and business value.`;
     const combinedDesc = `${description} ${descriptionEn}`;
     const metaDescription = `${description} ${descriptionEn}`;
-    const keywords = "David Chiang, David888, CTO, Technical Advisor, 技術顧問, 系統架構, 軟體開發, 電商架構, 跨系統整合, AI 應用, 瀏覽器外掛, Telegram Bots";
+    const keywords = "David Chiang, David888, CTO, Technical Advisor, 技術顧問, 系統架構, 軟體開發, 跨系統整合, AI 應用, 具身智能, 瀏覽器外掛, Telegram Bots";
 
     // 2. Extract Social Links for Structured Data
     const socialUrls = links
@@ -246,20 +246,20 @@ ${safeJsonLd(schemaJson)}
         description: 'Submit an executive technical advisory, CTO hiring, or collaboration inquiry directly to David Chiang.',
       },
       commitments: {
-        title: `一個 CTO 的 5 大承諾 (A CTO's 5 Commitments) | ${profile.name}`,
-        description: '戰略判斷、商業回報、百人工程團隊組織領導、風險承擔與底層執行落地——高階技術領導五大承諾。',
+        title: `5 個做事原則 (5 Working Principles) | ${profile.name}`,
+        description: '選對方向、算清成本、團隊大小都能帶、遇到問題直接進場不甩鍋、講完要能做出來。',
       },
       promises: {
-        title: `一個 CTO 的 5 大承諾 (A CTO's 5 Commitments) | ${profile.name}`,
-        description: '戰略判斷、商業回報、百人工程團隊組織領導、風險承擔與底層執行落地——高階技術領導五大承諾。',
+        title: `5 個做事原則 (5 Working Principles) | ${profile.name}`,
+        description: '選對方向、算清成本、團隊大小都能帶、遇到問題直接進場不甩鍋、講完要能做出來。',
       },
       executive: {
-        title: `Executive Advisory & CTO Dossier | ${profile.name}`,
-        description: '年度技術顧問約、全職 CTO / VP of Engineering 與投資前技術盡職調查 (Due Diligence) 合作總覽。',
+        title: `合作方式與經歷 | ${profile.name}`,
+        description: '彈性技術顧問合作、CTO / 研發主管（團隊規模與領域不限）、系統體檢與技術風險評估（含投資前 Tech DD）。',
       },
       advisory: {
-        title: `Executive Advisory & CTO Dossier | ${profile.name}`,
-        description: '年度技術顧問約、全職 CTO / VP of Engineering 與投資前技術盡職調查 (Due Diligence) 合作總覽。',
+        title: `合作方式與經歷 | ${profile.name}`,
+        description: '彈性技術顧問合作、CTO / 研發主管（團隊規模與領域不限）、系統體檢與技術風險評估（含投資前 Tech DD）。',
       },
       flagships: {
         title: `7 Flagship Production Systems | ${profile.name}`,

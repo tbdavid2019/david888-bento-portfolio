@@ -294,12 +294,12 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
                   <Sparkles size={12} className="shrink-0" />
                   <span>
                     {locale === 'en'
-                      ? 'FOR EXECUTIVES & BOARDS · ZERO JARGON'
-                      : '經營層與董事會必看 · 零技術黑話'}
+                      ? 'PLAIN TALK · NO JARGON'
+                      : '白話版 · 直接看重點'}
                   </span>
                 </span>
                 <span className="text-xs font-bold text-[#8a6b10] dark:text-[#fcd34d]">
-                  {locale === 'en' ? "A CTO's 5 Commitments" : '直球對齊經營層 5 大核心命題'}
+                  {locale === 'en' ? '5 Working Principles' : '5 個做事原則'}
                 </span>
                 <span className="rounded-md border border-[#17324d]/20 bg-[#17324d]/10 px-1.5 py-0.5 font-mono text-[10px] font-extrabold text-[#17324d] dark:border-[#ffb010]/30 dark:bg-[#ffb010]/15 dark:text-[#fcd34d]">
                   /commitments
@@ -308,36 +308,36 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
 
               <h3 className="mt-1.5 text-lg font-black tracking-tight text-[#17324d] sm:text-2xl dark:text-[#fff9e8]">
                 {locale === 'en'
-                  ? "A CTO's 5 Commitments (Addressing the 5 Imperatives of Boards & CEOs)"
-                  : '一個 CTO 的 5 大承諾（經營層與董事會最關心的 5 大命題）'}
+                  ? '5 Working Principles (How I Help Teams)'
+                  : '我的 5 個做事原則（怎麼幫團隊解決問題）'}
               </h3>
 
               <p className="mt-1 text-xs font-semibold leading-relaxed text-[#5c4a30] sm:text-sm dark:text-[#d3e3f5]">
                 {locale === 'en'
                   ? expanded
-                    ? 'Strategic judgment, business ROI, organizational leadership, risk ownership, and grounded delivery. Click to collapse ➔'
-                    : 'Strategic judgment, business ROI, organizational leadership, risk ownership, and grounded delivery. Click to expand ➔'
+                    ? 'Right direction, cost control, any team size, ownership, and shipping. Click to collapse ➔'
+                    : 'Right direction, cost control, any team size, ownership, and shipping. Click to expand ➔'
                   : expanded
-                    ? '戰略判斷、商業回報、組織領導、風險承擔與執行落地。點擊收起 ➔'
-                    : '戰略判斷、商業回報、組織領導、風險承擔與執行落地。點擊展開完整承諾 ➔'}
+                    ? '選對方向、算清成本、帶動團隊、敢扛風險、把事做完。點擊收起 ➔'
+                    : '選對方向、算清成本、帶動團隊、敢扛風險、把事做完。點擊展開 ➔'}
               </p>
 
               {/* 5 Quick Feature Chips */}
               <div className="mt-2.5 flex flex-wrap gap-1.5 text-[11px] font-extrabold sm:text-xs">
                 <span className="rounded-md border border-[#f59e0b]/40 bg-[#fffdfa]/95 px-2 py-0.5 text-[#854d0e] dark:border-[#ffb010]/30 dark:bg-[#0b1a29]/80 dark:text-[#fcd34d]">
-                  {locale === 'en' ? '✓ 1. Strategic Judgment' : '✓ 1. 戰略判斷不走偏'}
+                  {locale === 'en' ? '✓ 1. No Hype' : '✓ 1. 不盲目追新'}
                 </span>
                 <span className="rounded-md border border-[#f59e0b]/40 bg-[#fffdfa]/95 px-2 py-0.5 text-[#854d0e] dark:border-[#ffb010]/30 dark:bg-[#0b1a29]/80 dark:text-[#fcd34d]">
-                  {locale === 'en' ? '✓ 2. Business ROI' : '✓ 2. 嚴控成本算清 ROI'}
+                  {locale === 'en' ? '✓ 2. Cost Control' : '✓ 2. 算清成本'}
                 </span>
                 <span className="rounded-md border border-[#f59e0b]/40 bg-[#fffdfa]/95 px-2 py-0.5 text-[#854d0e] dark:border-[#ffb010]/30 dark:bg-[#0b1a29]/80 dark:text-[#fcd34d]">
-                  {locale === 'en' ? '✓ 3. 100+ Team Leadership' : '✓ 3. 百人團隊帶得動'}
+                  {locale === 'en' ? '✓ 3. Any Team Size' : '✓ 3. 團隊大小都能帶'}
                 </span>
                 <span className="rounded-md border border-[#f59e0b]/40 bg-[#fffdfa]/95 px-2 py-0.5 text-[#854d0e] dark:border-[#ffb010]/30 dark:bg-[#0b1a29]/80 dark:text-[#fcd34d]">
-                  {locale === 'en' ? '✓ 4. Risk Ownership' : '✓ 4. 系統危機敢扛大局'}
+                  {locale === 'en' ? '✓ 4. Direct Ownership' : '✓ 4. 出事不甩鍋'}
                 </span>
                 <span className="rounded-md border border-[#f59e0b]/40 bg-[#fffdfa]/95 px-2 py-0.5 text-[#854d0e] dark:border-[#ffb010]/30 dark:bg-[#0b1a29]/80 dark:text-[#fcd34d]">
-                  {locale === 'en' ? '✓ 5. Grounded Execution' : '✓ 5. 戰略穿透底層落地'}
+                  {locale === 'en' ? '✓ 5. Ship It' : '✓ 5. 講完要能做出來'}
                 </span>
               </div>
             </div>
@@ -392,10 +392,10 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
                   {expanded
                     ? locale === 'en'
                       ? 'Collapse'
-                      : '收起 5 大承諾'
+                      : '收起'
                     : locale === 'en'
-                      ? 'Reveal 5 Commitments'
-                      : '展開 5 大承諾'}
+                      ? 'Read 5 Principles'
+                      : '展開 5 個原則'}
                 </span>
                 <ChevronDown
                   size={16}
@@ -563,11 +563,11 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
                           <CheckCircle2 size={18} strokeWidth={2.5} />
                         </span>
                         <span className="text-xs font-black uppercase tracking-wider text-emerald-800 dark:text-emerald-300">
-                          {locale === 'en' ? 'CTO Commitment & Delivery' : 'CTO 決策與落地承諾'}
+                          {locale === 'en' ? 'How I Work' : '實務做法'}
                         </span>
                       </div>
                       <span className="rounded-full border border-emerald-600/30 bg-white/90 px-2.5 py-0.5 text-[11px] font-extrabold text-emerald-800 shadow-2xs dark:border-emerald-500/30 dark:bg-emerald-900/50 dark:text-emerald-200">
-                        {locale === 'en' ? 'Core Deliverable' : '核心實戰交付'}
+                        {locale === 'en' ? 'Practical' : '直接做'}
                       </span>
                     </div>
 

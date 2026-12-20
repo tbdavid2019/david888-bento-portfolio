@@ -211,8 +211,8 @@ export const ContactDialog: React.FC<ContactDialogProps> = ({
   }, [onClose]);
 
   const initialGreeting = isZh
-    ? '您好！我是 David 的小秘書，很高興為您服務！David 具備百人工程研發組織管理實戰經驗，專長於技術戰略判斷、跨系統整合、雲端成本與 ROI 控管，以及架構落地。請問今天想了解 David 哪方面的合作事宜？或是希望我如何為您協助轉達呢？'
-    : "Hello! I am David's Concierge. David brings extensive experience leading 100+ engineer R&D organizations as a CTO, specializing in technology strategy, cross-system integration, cloud cost & ROI optimization, and architecture delivery. How may I assist you today?";
+    ? '您好！我是 David 的小秘書。David 不限團隊規模、合作週期或技術領域（軟體系統、AI 應用到具身智能等皆可談），也有帶過最高 100+ 人跨區團隊的經驗。請問想了解哪方面的合作，或要我幫您轉達什麼訊息？'
+    : "Hello! I am David's Concierge. David works with any team size, schedule, or technical domain (from software systems and AI to embodied AI), with experience leading up to 100+ people across regions. What would you like to discuss or pass along to David?";
 
   const [messages, setMessages] = useState<ConciergeChatMessage[]>(() => {
     // Only carry prior contact-mode messages; never mix casual Q&A history or emails into contact dispatch

@@ -751,13 +751,13 @@ export function buildConversationalGreetingReply(
   if (isZh) {
     const bioLine = headline
       ? `您好！我是 David 的數位小秘書，為您介紹：David Chiang（David888）是${headline}。`
-      : '您好！我是 David 的數位小秘書，為您介紹：David Chiang（David888）為獨立全端架構師與技術顧問，專注於百人工程研發管理、大型系統架構、零信任資安與 AI Agent 落地實踐。';
+      : '您好！我是 David 的數位小秘書，為您介紹：David Chiang（David888）是技術顧問與系統架構師，不限團隊規模、合作週期與技術領域（軟體系統、資安、AI Agent 到具身智能等皆可談），也帶過最高 100+ 人跨區研發團隊。';
     return `${bioLine}\n\n您可以直接問我他的作品與近期動態（例如「888a2a 是什麼？」、「最近在 Threads 分享了什麼？」），或使用 \`/search\`、\`/rss\` 探索站內內容；若有顧問或合作邀約，可點擊下方「聯絡 David」或輸入 \`/contact\`。`;
   }
 
   const bioLineEn = headline
     ? `Hello! I am David's digital Concierge. David Chiang (David888): ${headline}.`
-    : "Hello! I am David's digital Concierge. David Chiang (David888) is a fractional CTO, enterprise systems architect, and security/AI agent practitioner with experience leading 100+ engineer R&D organizations.";
+    : "Hello! I am David's digital Concierge. David Chiang (David888) is a technical advisor and systems architect open to any team size, schedule, or domain (software, security, AI agents, embodied AI, and more), with experience leading up to 100+ people across regions.";
   return `${bioLineEn}\n\nYou can ask about his projects, GitHub repos, Blog, Podcast, or Threads updates, use \`/search\` or \`/rss\`, or type \`/contact\` to reach David directly.`;
 }
 
