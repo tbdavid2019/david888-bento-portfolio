@@ -5,6 +5,10 @@
 ### Copy & UX Conversion (`components/ExecutiveBriefing.tsx`, `data/profile-content.zh.md`, `data/profile-content.en.md`)
 - 將「技術長 / 研發部門負責人 (CTO / VP of Engineering)」卡片與對應個人簡介、合作方式導言及經歷指標由「帶領 100+ 人跨區工程...」調整為「**團隊規模不限**」（小團隊可從 0 到 1 建立工程制度與交付節奏，並保留「最高具備帶領 100+ 人跨區組織的實戰經驗」作為能力上限背書），避免中小企業與新創誤以為門檻過高而不敢洽詢。
 
+- **合作週期彈性化**：將「一年期企業技術顧問約／Annual Retainer／12-Month Retainer」調整為「**彈性技術顧問合作**」，明示單次諮詢、按月、按季、專案陪跑或年度皆可配合。
+- **跨技術領域不設限**：將顧問與技術長卡片中偏向「零售電商」的描述改寫為不限產業與技術領域，涵蓋企業系統整合、AI 應用、**具身智能**與新興技術（電商與 CRM/ERP 改列為過往代表實績）。
+- **在地化白話命名**：將台灣企業主較陌生的「技術盡職調查 (Tech DD)」改以「**系統體檢與技術風險評估**」為主標題，移除「消融試驗」等生硬術語並保留投資前評估／Tech DD 檢索關鍵字。
+
 ## [2026-12-20] - Impeccable & EGM Full Audit Remediation (安全性強化、無障礙/對比度修復、文件與規格對齊)
 
 ### Security & Backend Integrity (`vite.config.ts`, `api/contact.ts`, `lib/contact-core.ts`, `lib/crm.ts`, `lib/mailer.ts`, `functions/index.js`, `lib/webmcp.ts`, `scripts/*.mjs`)

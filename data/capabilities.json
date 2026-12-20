@@ -25,10 +25,10 @@
   },
   {
     "id": "technical-due-diligence",
-    "title": "技術盡職調查與投資判斷",
-    "titleEn": "Technical Due Diligence & Investment Review",
-    "description": "協助創投、投資人或決策者判斷技術可信度、系統風險、團隊執行能力與後續投資成本。",
-    "descriptionEn": "Help investors and decision-makers assess technical credibility, system risk, team execution capability, and the cost of future investment.",
-    "keywords": ["技術盡職調查", "投資", "創投", "技術風險", "due diligence", "investor", "technical risk"]
+    "title": "系統體檢與技術風險評估",
+    "titleEn": "System Health Check & Tech Assessment",
+    "description": "協助企業主、團隊或投資人看清系統現況、架構風險、技術債與後續維護成本（亦涵蓋投資前 Tech DD）。",
+    "descriptionEn": "Help founders, executives, and investors assess system health, technical risk, team execution capability, and ongoing maintenance costs (including pre-investment Tech DD).",
+    "keywords": ["系統體檢", "技術評估", "技術盡職調查", "投資", "創投", "技術風險", "due diligence", "Tech DD", "investor", "technical risk"]
   }
 ]

@@ -60,14 +60,14 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({
   ];
   const engagementPills = isEn
     ? [
-        { icon: Briefcase, text: 'Technical Advisor (Annual Retainer)' },
-        { icon: Users, text: 'Full-Time CTO / VP of Engineering' },
-        { icon: ShieldCheck, text: 'Tech Due Diligence & Architecture Review' },
+        { icon: Briefcase, text: 'Flexible Technical Advisor' },
+        { icon: Users, text: 'CTO / VP of Engineering (Any Size)' },
+        { icon: ShieldCheck, text: 'System Health Check & Tech Review' },
       ]
     : [
-        { icon: Briefcase, text: '年度技術顧問約 (Annual Retainer)' },
-        { icon: Users, text: '全職技術長 / 研發負責人 (CTO / VP)' },
-        { icon: ShieldCheck, text: '技術盡職調查與診斷 (Due Diligence)' },
+        { icon: Briefcase, text: '彈性技術顧問（按月／專案／年度皆可）' },
+        { icon: Users, text: '技術長 / 研發主管（團隊規模不限）' },
+        { icon: ShieldCheck, text: '系統體檢與技術風險評估' },
       ];
 
   const content = profileContent[locale];

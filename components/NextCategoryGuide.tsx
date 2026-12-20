@@ -50,8 +50,8 @@ const CATEGORY_GUIDES: Record<CategorySequenceId, GuideMetadata> = {
     id: 'executive',
     title: '合作方式與高階技術顧問完整實績',
     titleEn: 'Ways to Work & Executive Dossier',
-    summary: '了解技術長 5 大承諾、年度企業技術顧問與系統盡職調查方案。',
-    summaryEn: 'Review a CTO’s 5 commitments, annual retainer model, and tech due diligence.',
+    summary: '了解技術長 5 大承諾、彈性技術顧問合作與系統體檢方案。',
+    summaryEn: 'Review a CTO’s 5 commitments, flexible advisory model, and system health checks.',
     actionText: '前往合作方式',
     actionTextEn: 'Explore Ways to Work',
     icon: Briefcase,
@@ -114,7 +114,7 @@ export const NextCategoryGuide: React.FC<NextCategoryGuideProps> = ({
               <span>{isEn ? 'All 5 Categories Explored' : '已探索完 5 大專題分類'}</span>
             </div>
             <h3 className="text-xl font-extrabold text-text-main sm:text-2xl">
-              {isEn ? 'Need Technical Leadership or System Due Diligence?' : '面臨系統重構、技術債或需要顧問協助？'}
+              {isEn ? 'Need Technical Leadership or a System Health Check?' : '面臨系統重構、技術債或想找顧問聊聊？'}
             </h3>
             <p className="max-w-2xl text-sm leading-relaxed text-text-muted">
               {isEn

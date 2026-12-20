@@ -31,21 +31,21 @@ export const ExecutiveBriefing: React.FC<ExecutiveBriefingProps> = ({
       id: 'annual-retainer',
       icon: Briefcase,
       title: isEn
-        ? '12-Month Technical Advisor (Annual Retainer)'
-        : '一年期企業技術顧問約',
+        ? 'Flexible Technical Advisory'
+        : '彈性技術顧問合作',
       target: isEn
-        ? 'For Listed Companies, E-Commerce Retailers & Growing Teams'
-        : '適合：上市櫃公司、零售電商、需要跨系統整合或擴編的企業',
+        ? 'For Startups, SMEs & Enterprises (Monthly, Quarterly, Project or Annual)'
+        : '適合：各階段企業與新創（按月、按季、專案或年度皆可彈性配合）',
       deliverables: isEn
         ? [
-            'Regular architecture reviews, technical debt cleanup & cloud cost optimization',
-            'Cross-system data integration across eCommerce, CRM (Salesforce/HubSpot), ERP & RMA workflows',
-            'Hiring & leadership support: interviewing, evaluating, and mentoring engineering leads',
+            'Flexible cadence (one-off advisory, weekly/bi-weekly reviews, or project accompaniment) covering architecture, tech selection & cloud cost optimization',
+            'Domain-agnostic scope: from enterprise system integration (CRM/ERP/data pipelines) and AI applications to embodied AI and emerging technologies',
+            'Hiring & mentoring support: interviewing, evaluating, and coaching engineering leads and core engineers',
           ]
         : [
-            '依約定頻率（每週或雙週）參與架構檢視、技術決策會議與雲端成本調整',
-            '跨系統資料流串接：整合電商、CRM (Salesforce/HubSpot)、ERP 庫存與售後 RMA 退換貨流程',
-            '技術人才招募與培育：協助面試、評估與培養技術主管 (VP / Director / Architect)',
+            '依需求彈性配合（單次諮詢、每週／雙週檢視或專案陪跑皆可），涵蓋架構把關、技術選型與雲端成本調整',
+            '不限產業與技術領域：從企業系統整合（CRM/ERP/資料流）、AI 應用到具身智能等新興技術方向皆可評估合作',
+            '技術人才招募與培育：協助面試、評估與培養技術主管或核心工程師',
           ],
     },
     {
@@ -60,12 +60,12 @@ export const ExecutiveBriefing: React.FC<ExecutiveBriefingProps> = ({
       deliverables: isEn
         ? [
             'Any team size welcome: able to build engineering baselines from 0 to 1 for lean teams, backed by hands-on experience leading up to 100+ cross-regional R&D members',
-            'Untangle complex commerce platforms and cross-system CRM/ERP integrations while controlling costs and operational risk',
+            'Cross-domain architecture & delivery: software platforms, AI systems, embodied AI, and CRM/ERP integration—balancing cost, risk & reliability',
             'Combine organizational leadership with deep technical judgment: make high-stakes architectural decisions, establish baselines, and drive execution to completion',
           ]
         : [
             '團隊規模不限：小團隊可協助從 0 到 1 建立工程制度與交付節奏；亦具備實際帶領 100+ 人跨區工程、資料與產品組織的實戰經驗',
-            '支援大型電商平台重構與跨系統 CRM/ERP 整合，管住成本、控制風險，在核心系統面臨挑戰時穩住大局',
+            '跨領域架構與系統落地：涵蓋軟體平台、AI 應用、具身智能及跨系統 CRM/ERP 整合，兼顧成本、風險與交付穩定度',
             '兼具組織管理與底層技術深度：在重大技術決策時做出精準判斷，親手建立技術基準並負責把戰略徹底落地',
           ],
     },
@@ -73,21 +73,21 @@ export const ExecutiveBriefing: React.FC<ExecutiveBriefingProps> = ({
       id: 'tech-dd',
       icon: ShieldCheck,
       title: isEn
-        ? 'Technical Due Diligence & System Diagnosis'
-        : '技術盡職調查 (Tech DD) 與系統診斷',
+        ? 'System Health Check & Tech Assessment'
+        : '系統體檢與技術風險評估',
       target: isEn
-        ? 'For Investors, Venture Capital & Corporate M&A'
-        : '適合：創投機構、投資人、企業併購評估與系統效能改善',
+        ? 'For Founders, Executives & Investors Assessing System Health or Risk'
+        : '適合：想釐清系統現況的企業主、團隊主管，以及投資／併購前評估',
       deliverables: isEn
         ? [
-            'Pre-investment codebase review, scalability assessment & security configuration check (approx. 1–2 weeks)',
-            'Evaluate engineering team execution, technical debt, and realistic maintenance costs',
-            'Full architecture audit & ablation diagnosis: untangle spaghetti information flows, multi-channel integrations (banking/promos/logistics), eliminate SPOF, and stop wasteful compute spend',
+            'Rapid system checkup: depending on available access, deliver a plain-language report on architecture, code quality & security settings in ~1–2 weeks (also covers pre-investment Tech DD)',
+            'Technical debt & cost clarity: help executives and investors understand real delivery progress, hidden risks, and ongoing maintenance costs',
+            'Bottleneck & reliability audit: untangle messy data flows, integration friction, and single points of failure (SPOF) to cut waste and boost efficiency',
           ]
         : [
-            '投資與併購前第三方評估：依標的資料完整度，約 1–2 週交付系統架構、程式碼品質與資安設定檢視報告（屬技術評估，非法律意見）',
-            '團隊交付與維護成本評估：協助投資人釐清實際技術狀況、技術債與後續維護成本',
-            '全面系統盤查與消融診斷：針對企業疊床架屋的毛線團資訊流、多方渠道串接（銀行/金流/優惠/物流）與單點故障 (SPOF) 風險進行全面盤查，以科學消融試驗揪出隱性浪費與真實瓶頸，落實開源節流',
+            '系統現況快速體檢：視資料完整度，約 1–2 週交付白話易懂的架構、程式碼品質與資安設定檢視報告（亦適用於投資前評估，即一般常稱的 Tech DD）',
+            '技術債與後續維護成本盤點：協助經營層或投資人看清實際開發進度、隱藏風險與後續投入預算',
+            '跨系統流程與瓶頸診斷：針對疊床架屋的資料流、多方串接摩擦與單點故障 (SPOF) 風險逐一排查，找出無效浪費與真正效能瓶頸，協助降本增效',
           ],
     },
   ];
@@ -146,8 +146,8 @@ export const ExecutiveBriefing: React.FC<ExecutiveBriefingProps> = ({
     {
       id: 'tech-due-diligence',
       title: isEn
-        ? 'Technical Due Diligence for Investors & Companies'
-        : '投資與併購前「技術盡職調查 (Tech Due Diligence)」',
+        ? 'System Health Check & Pre-Investment Tech Assessment'
+        : '系統體檢與投資前技術風險評估',
       metrics: isEn
         ? [
             { label: 'Scale Experience', value: 'Up to 100+ Team' },
@@ -165,7 +165,7 @@ export const ExecutiveBriefing: React.FC<ExecutiveBriefingProps> = ({
       solution: isEn
         ? 'Conduct codebase reviews, architecture evaluations, and team capability assessments before investment decisions.'
         : '實際檢視程式碼品質、系統負載、技術債成本與工程團隊開發流程，提供架構、程式碼與資安三面向評估報告。',
-      tags: ['Tech Due Diligence', 'Architecture Review', 'Investment Advisory', 'Risk Assessment'],
+      tags: ['System Assessment', 'Architecture Review', 'Tech DD', 'Risk Assessment'],
       icon: ShieldCheck,
     },
     {
@@ -208,8 +208,8 @@ export const ExecutiveBriefing: React.FC<ExecutiveBriefingProps> = ({
             </h2>
             <p className="mt-2 max-w-3xl text-base leading-relaxed text-text-muted">
               {isEn
-                ? 'Engagement options for companies, investors, and executive search partners of any size—combining e-commerce architecture, cross-system integration, and proven experience leading up to 100+ person teams.'
-                : '提供企業經營層、投資人與獵頭夥伴三種合作方式——不限公司與團隊規模，結合大型電商架構、CRM/ERP 跨系統整合與最高 100+ 人團隊管理實戰經驗。'}
+                ? 'Flexible ways to work together for companies, founders, investors, and executive search partners—any team size, any domain (from enterprise systems & AI to embodied AI), backed by hands-on experience leading up to 100+ person teams.'
+                : '提供企業主、新創團隊、投資人與獵頭夥伴三種彈性合作方式——不限公司規模、合作週期或技術領域（從企業系統整合、AI 應用到具身智能等皆可聊），並具備最高 100+ 人團隊管理實戰經驗。'}
             </p>
           </div>
           <button
@@ -281,8 +281,8 @@ export const ExecutiveBriefing: React.FC<ExecutiveBriefingProps> = ({
           </h2>
           <p className="mt-1.5 text-sm font-semibold text-text-muted sm:text-base">
             {isEn
-              ? 'Proven delivery across global retail e-commerce, Fortune 500 system integration, teams up to 100+, and technical due diligence'
-              : '大型零售電商架構、跨國企業 CRM/ERP 整合、最高 100+ 人團隊管理實績與技術盡職調查'}
+              ? 'Past delivery highlights across global retail platforms, enterprise CRM/ERP integration, teams up to 100+, and system health assessments'
+              : '過往代表實績：大型平台架構、跨國企業 CRM/ERP 整合、最高 100+ 人團隊管理與系統風險評估'}
           </p>
         </div>
 
@@ -359,8 +359,8 @@ export const ExecutiveBriefing: React.FC<ExecutiveBriefingProps> = ({
         <div className="space-y-1">
           <h3 className="text-xl font-extrabold text-text-main">
             {isEn
-              ? 'Looking for a Technical Advisor, CTO, or Independent Tech Due Diligence?'
-              : '需要企業技術顧問、高階技術主管，或投資前技術盡職調查？'}
+              ? 'Looking for a Technical Advisor, CTO, or System Health Check?'
+              : '需要彈性技術顧問、研發主管，或幫系統做一次體檢？'}
           </h3>
           <p className="text-sm font-semibold text-text-muted">
             {isEn

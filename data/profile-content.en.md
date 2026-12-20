@@ -23,13 +23,13 @@ What enterprises truly lack is a leader who combines large-scale engineering org
 
 ## Have a Technical Challenge? Let's Talk Through It
 
-### 1. Technical Due Diligence & System Diagnosis
+### 1. System Health Check & Tech Assessment
 
-For systems that feel too complex to touch, before deciding whether to refactor, or when evaluating technical health prior to investment. We thoroughly audit system architecture, codebases, and structural risks—untangling messy information flows and multi-channel integration friction, providing an objective diagnosis and thrift-oriented optimization roadmap.
+For systems that feel too complex to touch, before deciding whether to refactor, or when evaluating technical health prior to an investment or partnership (including pre-investment Tech DD). Deliver a plain-language audit of architecture, code quality, security settings, and an actionable optimization roadmap.
 
-### 2. Annual Technical Advisor (12-Month Retainer)
+### 2. Flexible Technical Advisory
 
-Guiding technical debt cleanup, system integration, cloud cost rationalization, architecture roadmaps, and engineering team mentoring. On an agreed rhythm, participating in architectural reviews, aligning e-commerce and CRM/ERP data flows, and mentoring future tech leads.
+No 12-month lock-in required—one-off reviews, monthly/quarterly retainers, project accompaniment, or annual partnerships are all welcome. Scope is domain-agnostic, spanning technical debt cleanup, system integration, cloud cost optimization, AI applications, embodied AI, emerging technologies, and mentoring engineering leads.
 
 ### 3. CTO / VP of Engineering
 
