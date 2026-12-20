@@ -42,7 +42,7 @@ export function parseGithubAtomFeed(xml, { limit = 5 } = {}) {
         summary: extractTagValue(entry, 'content') || extractTagValue(entry, 'summary'),
       };
     })
-    .filter((entry) => entry.title && entry.url)
+    .filter((entry) => entry.title && /^https?:\/\//i.test(entry.url))
     .filter((entry) => !isExcludedGithubActivity(entry))
     .slice(0, limit);
 }

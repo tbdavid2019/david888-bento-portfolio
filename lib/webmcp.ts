@@ -34,7 +34,7 @@ type WebMcpTool = {
 };
 
 function normalizeLocale(input: unknown, fallback: Locale): Locale {
-  return input === 'en' ? 'en' : fallback;
+  return input === 'en' || input === 'zh' ? input : fallback;
 }
 
 function normalizeLimit(input: unknown, fallback = 8): number {
@@ -61,11 +61,27 @@ function openItemUrl(item: BentoItem) {
     };
   }
 
-  const openedWindow = window.open(item.url, '_blank', 'noopener,noreferrer');
+  let parsedUrl: URL;
+  try {
+    parsedUrl = new URL(item.url);
+  } catch {
+    return {
+      ok: false,
+      reason: 'The selected item has an invalid URL.',
+    };
+  }
+  if (parsedUrl.protocol !== 'http:' && parsedUrl.protocol !== 'https:') {
+    return {
+      ok: false,
+      reason: 'Only http and https URLs can be opened.',
+    };
+  }
+
+  const openedWindow = window.open(parsedUrl.toString(), '_blank', 'noopener,noreferrer');
   return {
     ok: true,
     title: getLocalizedItemTitle(item, 'en'),
-    url: item.url,
+    url: parsedUrl.toString(),
     openedInNewTab: Boolean(openedWindow),
   };
 }
@@ -275,7 +291,7 @@ function createTools(context: WebMcpContext): WebMcpTool[] {
         properties: {
           categoryId: {
             type: 'string',
-            description: 'Category ID such as social, finance, products, agent-skills, experiments, or metaphysics.',
+            description: 'Category ID such as social, finance, products, or agent-skills (aliases: experiments -> products, metaphysics -> finance).',
           },
           locale: {
             type: 'string',

@@ -406,6 +406,7 @@ class SmtpLineReader {
   private buffer = '';
   private decoder = new TextDecoder();
   private conn: SmtpStreamConnection;
+  private readonly maxBufferBytes = 65_536;
 
   constructor(conn: SmtpStreamConnection) {
     this.conn = conn;
@@ -413,11 +414,19 @@ class SmtpLineReader {
 
   async readResponse(): Promise<{ code: number; lines: string[]; raw: string }> {
     const lines: string[] = [];
+    let totalBytes = 0;
     while (true) {
+      if (this.buffer.length > this.maxBufferBytes) {
+        throw new Error('SMTP response exceeded maximum buffer size');
+      }
       const nlIdx = this.buffer.indexOf('\n');
       if (nlIdx !== -1) {
         const line = this.buffer.slice(0, nlIdx).replace(/\r$/, '');
         this.buffer = this.buffer.slice(nlIdx + 1);
+        totalBytes += line.length;
+        if (totalBytes > this.maxBufferBytes) {
+          throw new Error('SMTP multi-line response exceeded maximum buffer size');
+        }
         lines.push(line);
         // Last line of SMTP response has space after 3-digit code (e.g., "250 OK"), or just 3 digits
         if (/^\d{3}(?: |$)/.test(line)) {
@@ -622,21 +631,29 @@ export async function sendEmailWithFallback(input: SendMailInput): Promise<SendM
   if (resendApiKey) {
     try {
       const resendFrom = String(env.RESEND_FROM || from).trim();
-      const resendRes = await fetch('https://api.resend.com/emails', {
-        method: 'POST',
-        headers: {
-          Authorization: `Bearer ${resendApiKey}`,
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({
-          from: resendFrom,
-          to,
-          ...(replyTo ? { reply_to: replyTo } : {}),
-          subject,
-          html,
-          text,
-        }),
-      });
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), 10_000);
+      let resendRes: Response;
+      try {
+        resendRes = await fetch('https://api.resend.com/emails', {
+          method: 'POST',
+          headers: {
+            Authorization: `Bearer ${resendApiKey}`,
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify({
+            from: resendFrom,
+            to,
+            ...(replyTo ? { reply_to: replyTo } : {}),
+            subject,
+            html,
+            text,
+          }),
+          signal: controller.signal,
+        });
+      } finally {
+        clearTimeout(timeoutId);
+      }
 
       if (resendRes.ok) {
         return { ok: true, provider: 'resend' };

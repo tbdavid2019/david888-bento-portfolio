@@ -32,6 +32,7 @@ const ExecutiveCommitmentSeal: React.FC<{ locale: Locale }> = ({ locale }) => {
       {/* High-Impact Certified Shield & Medallion SVG */}
       <svg
         viewBox="0 0 120 120"
+        role="img"
         className="relative h-20 w-20 sm:h-24 sm:w-24 drop-shadow-[0_4px_12px_rgba(245,158,11,0.38)] transition-transform duration-300 group-hover:scale-105"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
@@ -194,7 +195,10 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
         scrollTimer = setTimeout(() => {
           const el = commitmentsRef.current || document.getElementById('commitments');
           if (el) {
-            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            const prefersReduced =
+              typeof window !== 'undefined' &&
+              window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+            el.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'start' });
           }
         }, 120);
       } else if (activeCategoryId && activeCategoryId !== 'commitments' && activeCategoryId !== 'promises') {
@@ -267,23 +271,19 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
       {/* Eye-Catching Centerpiece: 一個 CTO 的 5 大承諾 (Big Logo, Direct Route & 1-Click Share) */}
       <section id="commitments" ref={commitmentsRef} className="mt-5 scroll-mt-24">
         <div
-          role="button"
-          tabIndex={0}
-          onClick={() => setExpanded((prev) => !prev)}
-          onKeyDown={(e) => {
-            if (e.key === 'Enter' || e.key === ' ') {
-              e.preventDefault();
-              setExpanded((prev) => !prev);
-            }
-          }}
-          className="group relative w-full cursor-pointer overflow-hidden rounded-2xl border-2 border-[#f59e0b] bg-gradient-to-br from-[#fff9eb] via-[#fffdfa] to-[#ffedd5] p-4 sm:p-5 text-left shadow-[0_8px_24px_rgba(245,158,11,0.22)] transition-all duration-300 hover:border-[#d97706] hover:shadow-[0_12px_32px_rgba(245,158,11,0.32)] hover:-translate-y-0.5 active:translate-y-0 dark:border-[#ffb010] dark:bg-gradient-to-br dark:from-[#132a42] dark:via-[#17324d] dark:to-[#0f2338] dark:shadow-[0_8px_24px_rgba(255,176,16,0.2)]"
-          aria-expanded={expanded}
-          aria-controls="commitments-details"
+          className="group relative w-full overflow-hidden rounded-2xl border-2 border-[#f59e0b] bg-gradient-to-br from-[#fff9eb] via-[#fffdfa] to-[#ffedd5] p-4 sm:p-5 text-left shadow-[0_8px_24px_rgba(245,158,11,0.22)] transition-all duration-300 hover:border-[#d97706] hover:shadow-[0_12px_32px_rgba(245,158,11,0.32)] hover:-translate-y-0.5 active:translate-y-0 dark:border-[#ffb010] dark:bg-gradient-to-br dark:from-[#132a42] dark:via-[#17324d] dark:to-[#0f2338] dark:shadow-[0_8px_24px_rgba(255,176,16,0.2)]"
         >
           {/* Decorative Corner Glow */}
           <div className="pointer-events-none absolute -right-10 -top-10 h-36 w-36 rounded-full bg-[#f59e0b]/15 blur-2xl dark:bg-[#ffb010]/15" />
 
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-5">
+            <button
+              type="button"
+              onClick={() => setExpanded((prev) => !prev)}
+              aria-expanded={expanded}
+              aria-controls="commitments-details"
+              className="flex min-w-0 flex-1 cursor-pointer flex-col gap-4 rounded-xl text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#17324d] dark:focus-visible:ring-[#ffb010] sm:flex-row sm:items-center sm:gap-5"
+            >
             {/* 1. Big Eye-Catching Logo Seal */}
             <ExecutiveCommitmentSeal locale={locale} />
 
@@ -341,22 +341,17 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
                 </span>
               </div>
             </div>
+            </button>
 
             {/* 3. CTA Action Buttons: 1-Click Copy Link & Expand Accordion */}
             <div className="mt-3 flex flex-wrap items-center gap-2 sm:mt-0 sm:shrink-0 sm:self-center">
               <button
                 type="button"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  handleCopyLink();
-                }}
-                onKeyDown={(e) => {
-                  e.stopPropagation();
-                }}
+                onClick={handleCopyLink}
                 className={cn(
                   'inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-xl border-2 px-3.5 py-2 text-xs font-black shadow-xs transition-all duration-200 active:scale-95 sm:text-xs',
                   copied
-                    ? 'border-emerald-600 bg-emerald-600 text-white dark:border-emerald-500 dark:bg-emerald-500'
+                    ? 'border-emerald-700 bg-emerald-700 text-white dark:border-emerald-400 dark:bg-emerald-400 dark:text-[#0f2337]'
                     : 'border-[#17324d] bg-white text-[#17324d] hover:bg-[#fff0cc] dark:border-[#ffb010] dark:bg-[#132a42] dark:text-[#ffb010] dark:hover:bg-[#17324d]',
                 )}
                 title={
@@ -386,7 +381,13 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
                 </span>
               </button>
 
-              <span className="inline-flex min-h-[42px] items-center justify-center gap-2 rounded-xl border-2 border-[#17324d] bg-[#17324d] px-4 py-2 text-xs font-black text-white shadow-md transition-all duration-200 group-hover:scale-105 group-hover:bg-[#0b1a29] sm:text-xs dark:border-[#ffb010] dark:bg-[#ffb010] dark:text-[#0b1a29] dark:group-hover:bg-[#ffc038]">
+              <button
+                type="button"
+                onClick={() => setExpanded((prev) => !prev)}
+                aria-expanded={expanded}
+                aria-controls="commitments-details"
+                className="inline-flex min-h-[42px] cursor-pointer items-center justify-center gap-2 rounded-xl border-2 border-[#17324d] bg-[#17324d] px-4 py-2 text-xs font-black text-white shadow-md transition-all duration-200 hover:scale-105 hover:bg-[#0b1a29] sm:text-xs dark:border-[#ffb010] dark:bg-[#ffb010] dark:text-[#0b1a29] dark:hover:bg-[#ffc038]"
+              >
                 <span>
                   {expanded
                     ? locale === 'en'
@@ -400,7 +401,7 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
                   size={16}
                   className={cn('transition-transform duration-300', expanded && 'rotate-180')}
                 />
-              </span>
+              </button>
             </div>
           </div>
         </div>
@@ -548,7 +549,7 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
                     {/* Solution Header Bar */}
                     <div className="mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-emerald-600/15 pb-2.5 dark:border-emerald-400/15">
                       <div className="flex items-center gap-2">
-                        <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-emerald-600 text-white shadow-xs dark:bg-emerald-500">
+                        <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-emerald-700 text-white shadow-xs dark:bg-emerald-400 dark:text-[#0f2337]">
                           <CheckCircle2 size={18} strokeWidth={2.5} />
                         </span>
                         <span className="text-xs font-black uppercase tracking-wider text-emerald-800 dark:text-emerald-300">
@@ -614,7 +615,7 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
               className={cn(
                 'inline-flex items-center gap-1.5 rounded-lg border-2 px-4 py-2 text-xs font-black transition-colors',
                 copied
-                  ? 'border-emerald-600 bg-emerald-600 text-white'
+                  ? 'border-emerald-700 bg-emerald-700 text-white dark:border-emerald-400 dark:bg-emerald-400 dark:text-[#0f2337]'
                   : 'border-[#f59e0b] bg-[#fff9eb] text-[#854d0e] hover:bg-[#ffedd5] dark:border-[#ffb010]/60 dark:bg-[#17324d] dark:text-[#ffb010] dark:hover:bg-[#1f3f60]',
               )}
             >

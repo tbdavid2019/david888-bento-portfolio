@@ -106,11 +106,11 @@ export const NextCategoryGuide: React.FC<NextCategoryGuideProps> = ({
         className="dossier-card mt-8 flex flex-col justify-between gap-5 border-2 border-[#17324d] p-6 transition-all sm:p-7 md:flex-row md:items-center dark:border-[#ffb010]/60"
       >
         <div className="flex items-start gap-4">
-          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400">
+          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-700 dark:text-emerald-400">
             <CheckCircle2 size={26} />
           </div>
           <div className="space-y-1">
-            <div className="inline-flex items-center gap-1.5 font-mono text-xs font-bold text-emerald-600 dark:text-emerald-400">
+            <div className="inline-flex items-center gap-1.5 font-mono text-xs font-bold text-emerald-700 dark:text-emerald-400">
               <span>{isEn ? 'All 5 Categories Explored' : '已探索完 5 大專題分類'}</span>
             </div>
             <h3 className="text-xl font-extrabold text-text-main sm:text-2xl">

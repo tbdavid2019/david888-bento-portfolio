@@ -140,6 +140,7 @@ export const BottomConciergeDock = forwardRef<BottomConciergeDockHandle, BottomC
       if (parsed.type === 'clear') {
         session.clearMessages();
         setInput('');
+        setExpanded(false);
         adjustHeight(textareaRef.current);
         return true;
       }
@@ -196,12 +197,17 @@ export const BottomConciergeDock = forwardRef<BottomConciergeDockHandle, BottomC
         });
         const feed = session.feedSummary || (await session.loadFeedSummary());
         const latest = Array.isArray(feed?.items) ? feed.items.slice(0, 6) : [];
+        const hasFeedItems = latest.length > 0;
         session.appendMessage({
           role: 'assistant',
           kind: 'rss',
           content: isZh
-            ? '已統整 Blog、Podcast、GitHub 與原創 Threads 動態至站內 RSS 2.0 訂閱源 `/rss.xml`：'
-            : 'Unified RSS 2.0 feed (`/rss.xml`) aggregates Blog, Podcast, GitHub, and original Threads notes:',
+            ? hasFeedItems
+              ? '已統整 Blog、Podcast、GitHub 與原創 Threads 動態至站內 RSS 2.0 訂閱源 `/rss.xml`：'
+              : '目前暫無法載入 `/feed-summary.json` 最新動態，先為您提供 `/rss.xml` 訂閱源連結（僅顯示站內目錄回退模式）。'
+            : hasFeedItems
+              ? 'Unified RSS 2.0 feed (`/rss.xml`) aggregates Blog, Podcast, GitHub, and original Threads notes:'
+              : 'Unable to load `/feed-summary.json` right now (catalog-only fallback). You can still open `/rss.xml` directly:',
           searchResults: latest
             .filter((item) => item && item.title && item.url && isSafeLinkTarget(item.url))
             .map((item, idx) => ({
@@ -462,6 +468,10 @@ export const BottomConciergeDock = forwardRef<BottomConciergeDockHandle, BottomC
               {/* Drawer Transcript Body */}
               <div
                 ref={scrollContainerRef}
+                role="log"
+                aria-live="polite"
+                aria-relevant="additions"
+                aria-label={isZh ? '小秘書對話紀錄' : 'Concierge transcript'}
                 className="flex-1 space-y-3 overflow-y-auto px-3.5 py-3 text-sm leading-relaxed"
               >
                 {displayMessages.map((msg) => (
@@ -751,7 +761,7 @@ export const BottomConciergeDock = forwardRef<BottomConciergeDockHandle, BottomC
                   role="combobox"
                   aria-autocomplete="list"
                   aria-expanded={showSlashMenu}
-                  aria-controls="concierge-slash-listbox"
+                  aria-controls={showSlashMenu ? 'concierge-slash-listbox' : undefined}
                   aria-activedescendant={
                     activeCommand ? `concierge-cmd-${activeCommand.command.slice(1)}` : undefined
                   }

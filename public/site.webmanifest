@@ -4,8 +4,8 @@
   "description": "David Chiang — CTO 與技術顧問",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0f172a",
-  "theme_color": "#0f172a",
+  "background_color": "#fff0cc",
+  "theme_color": "#ffb010",
   "icons": [
     {
       "src": "/favicon.svg",

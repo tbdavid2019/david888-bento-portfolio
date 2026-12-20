@@ -30,16 +30,16 @@ export default async function handler(req: any, res?: any) {
     return handleContactHttpRequest(req, process.env, false);
   }
 
-  if (req.method === 'GET' && (req.url?.includes('/confirm') || req.query?.token || req.url?.includes('token='))) {
-    let token = (req.query?.token as string) || '';
-    if (!token) {
-      try {
-        const parsedUrl = new URL(req.url || '', 'http://localhost');
-        token = parsedUrl.searchParams.get('token') || '';
-      } catch {
-        // Ignore malformed local request URL
-      }
+  const parsedPath = (() => {
+    try {
+      return new URL(req.url || '', 'http://localhost');
+    } catch {
+      return null;
     }
+  })();
+
+  if (req.method === 'GET' && (parsedPath?.pathname === '/confirm' || parsedPath?.pathname === '/api/contact/confirm' || req.query?.token || parsedPath?.searchParams.has('token'))) {
+    const token = (req.query?.token as string) || parsedPath?.searchParams.get('token') || '';
     const result = await confirmContactSubmission(token, process.env);
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
     return res.status(result.status).send(result.html);
@@ -49,8 +49,20 @@ export default async function handler(req: any, res?: any) {
     return res.status(405).json({ error: 'Method Not Allowed' });
   }
 
-  const payload = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : (req.body || {});
-  if (req.url?.includes('/chat') || payload.action === 'chat') {
+  let payload: Record<string, any>;
+  try {
+    if (typeof req.body === 'string') {
+      if (new TextEncoder().encode(req.body).length > 32_768) {
+        return res.status(413).json({ error: 'Request body too large' });
+      }
+      payload = JSON.parse(req.body || '{}');
+    } else {
+      payload = req.body || {};
+    }
+  } catch {
+    return res.status(400).json({ error: 'Invalid JSON request body' });
+  }
+  if (parsedPath?.pathname === '/chat' || parsedPath?.pathname === '/api/contact/chat' || payload.action === 'chat') {
     const result = await processConciergeChat(payload, process.env);
     return res.status(result.status).json(result.body);
   }

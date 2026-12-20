@@ -14,8 +14,21 @@ const escapeAttr = (value) =>
   String(value || '')
     .replace(/&/g, '&amp;')
     .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;');
+
+const safeHttpUrl = (value) => {
+  try {
+    const parsed = new URL(String(value || ''));
+    return parsed.protocol === 'https:' || parsed.protocol === 'http:' ? parsed.toString() : '';
+  } catch {
+    return '';
+  }
+};
+
+const safeJsonLd = (obj) =>
+  JSON.stringify(obj, null, 2).replace(/</g, '\\u003c').replace(/>/g, '\\u003e');
 
 function applyRouteHeadMetadata(baseHtml, { title, description, canonicalUrl }) {
   const safeTitle = escapeAttr(title);
@@ -110,7 +123,7 @@ async function run() {
   <meta property="og:locale:alternate" content="en_US" />
   <meta property="og:site_name" content="David888.com" />
   <script type="application/ld+json">
-${JSON.stringify(schemaJson, null, 2)}
+${safeJsonLd(schemaJson)}
   </script>
 `;
 
@@ -118,34 +131,34 @@ ${JSON.stringify(schemaJson, null, 2)}
     let preRenderedContent = `
   <div class="sr-only">
     <header>
-      <h1>${profile.name}</h1>
-      <p><strong>Contact:</strong> ${profile.contactLine} / ${profile.contactLineEn || ''}</p>
+      <h1>${escapeAttr(profile.name)}</h1>
+      <p><strong>Contact:</strong> ${escapeAttr(profile.contactLine)} / ${escapeAttr(profile.contactLineEn || '')}</p>
       
-      <h2>${content.zh.headline}</h2>
-      <h3>${content.zh.subHeadline}</h3>
+      <h2>${escapeAttr(content.zh.headline)}</h2>
+      <h3>${escapeAttr(content.zh.subHeadline)}</h3>
       <div>
         ${content.zh.body.map(block => {
-          if (block.kind === 'sectionTitle') return `<h4>${block.text}</h4>`;
-          if (block.kind === 'bullet') return `<li>${block.text}</li>`;
-          if (block.kind === 'note') return `<p><em>${block.text}</em></p>`;
-          return `<p>${block.text}</p>`;
+          if (block.kind === 'sectionTitle') return `<h4>${escapeAttr(block.text)}</h4>`;
+          if (block.kind === 'bullet') return `<li>${escapeAttr(block.text)}</li>`;
+          if (block.kind === 'note') return `<p><em>${escapeAttr(block.text)}</em></p>`;
+          return `<p>${escapeAttr(block.text)}</p>`;
         }).join('\n        ')}
       </div>
       
-      <h2>${content.en.headline}</h2>
-      <h3>${content.en.subHeadline}</h3>
+      <h2>${escapeAttr(content.en.headline)}</h2>
+      <h3>${escapeAttr(content.en.subHeadline)}</h3>
       <div>
         ${content.en.body.map(block => {
-          if (block.kind === 'sectionTitle') return `<h4>${block.text}</h4>`;
-          if (block.kind === 'bullet') return `<li>${block.text}</li>`;
-          if (block.kind === 'note') return `<p><em>${block.text}</em></p>`;
-          return `<p>${block.text}</p>`;
+          if (block.kind === 'sectionTitle') return `<h4>${escapeAttr(block.text)}</h4>`;
+          if (block.kind === 'bullet') return `<li>${escapeAttr(block.text)}</li>`;
+          if (block.kind === 'note') return `<p><em>${escapeAttr(block.text)}</em></p>`;
+          return `<p>${escapeAttr(block.text)}</p>`;
         }).join('\n        ')}
       </div>
     </header>
     
     <main>
-      <h2>作品與連結 (Portfolio & Links)</h2>
+      <h2>作品與連結 (Portfolio &amp; Links)</h2>
 `;
 
     const groupedItems = {};
@@ -163,20 +176,20 @@ ${JSON.stringify(schemaJson, null, 2)}
       
       preRenderedContent += `
       <section>
-        <h3>${cat.title} (${cat.titleEn})</h3>
-        <p><em>${cat.summary}</em></p>
+        <h3>${escapeAttr(cat.title)} (${escapeAttr(cat.titleEn)})</h3>
+        <p><em>${escapeAttr(cat.summary)}</em></p>
         <ul>
 `;
       
       for (const item of items) {
         const title = item.titleEn ? `${item.title} / ${item.titleEn}` : item.title;
         const desc = item.descriptionEn ? `${item.description || ''} / ${item.descriptionEn}` : (item.description || '');
-        const url = item.url || '';
+        const url = safeHttpUrl(item.url || '');
         
         preRenderedContent += `          <li>
-            <strong>${title}</strong>
-            ${url ? ` - <a href="${url}">${url}</a>` : ''}
-            ${desc ? `<br/><span>${desc}</span>` : ''}
+            <strong>${escapeAttr(title)}</strong>
+            ${url ? ` - <a href="${escapeAttr(url)}">${escapeAttr(url)}</a>` : ''}
+            ${desc ? `<br/><span>${escapeAttr(desc)}</span>` : ''}
           </li>\n`;
       }
       

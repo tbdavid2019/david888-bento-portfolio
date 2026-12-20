@@ -81,7 +81,7 @@ export function parsePodcastRssXml(xml, nowIso) {
     const url = getTag('link');
     const pubDate = getTag('pubDate');
     const description = getTag('description') || getTag('itunes:summary');
-    if (!title || !url) continue;
+    if (!title || !url || !isSafeHttpUrl(url)) continue;
     items.push({
       id: `podcast:${url}`,
       source: 'podcast',
@@ -439,7 +439,7 @@ export async function buildSiteContext({
     nowIso: now,
   });
 
-  // 6. Site context (strictly <= 40 KB)
+  // 6. Site context (strictly <= 56 KB, matching SITE_CONTEXT_MAX_BYTES)
   const zhHeadline = profileContent?.zh?.headline || '';
   const zhSub = profileContent?.zh?.subHeadline || '';
   const rawContext = {

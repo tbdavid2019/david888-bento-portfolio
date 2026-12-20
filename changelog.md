@@ -1,5 +1,41 @@
 # Changelog
 
+## [2026-12-20] - Impeccable & EGM Full Audit Remediation (安全性強化、無障礙/對比度修復、文件與規格對齊)
+
+### Security & Backend Integrity (`vite.config.ts`, `api/contact.ts`, `lib/contact-core.ts`, `lib/crm.ts`, `lib/mailer.ts`, `functions/index.js`, `lib/webmcp.ts`, `scripts/*.mjs`)
+- **移除 `GEMINI_API_KEY` 前端 bundle 注入 (`vite.config.ts`)**: 移除未使用的 `define` 區段，避免未來環境變數意外打包進公開前端產物；同時為 Vite dev middleware 補上 32 KB streaming 大小上限與安全錯誤回應。
+- **強化請求驗證、逾時與防禦性錯誤處理 (`api/contact.ts`, `lib/contact-core.ts`, `lib/mailer.ts`, `lib/crm.ts`, `functions/index.js`)**:
+  - `handleContactHttpRequest` 改為 streaming byte 計數（防 chunked bypass），`api/contact.ts` 補上 `JSON.parse` 防呆、32 KB 限制與更嚴格的 `/confirm` 與 `/chat` 路由比對。
+  - 停止對訪客原始留言執行 `sanitizeSecretaryText`，避免將「AI」/「LLM」誤改為「小秘書」或遭刪除。
+  - 為 Turnstile 與 Resend `fetch` 補上 8–10 秒 `AbortController` 逾時；將 `evaluateConversationWithClef` 單節點逾時由 25 秒降為 8 秒；`SmtpLineReader` 新增 64 KB buffer 上限；`lib/contact-core.ts` 支援 `env.fetchImpl` 注入並修正 LLM 分支 `revealEmail` 判斷。
+  - `lib/crm.ts` 對 `403 turnstileFailed` 與 `429` 不再盲目降級至 Firebase，並將 `sendConciergeMessage` 預設模式對齊後端的 `'qa'`。
+  - `functions/index.js` 對齊 `message.length < 5` 驗證、多收件人 `ADMIN_EMAIL` 與 `RESEND_FROM` 預設值，並以 `defineSecret('TURNSTILE_SECRET')` 掛載密鑰且正確 rethrow `HttpsError`。
+- **WebMCP 與建置腳本 XSS/XML/URL 安全加固 (`lib/webmcp.ts`, `scripts/prerender.mjs`, `scripts/generate-discovery-files.mjs`, `scripts/llms-txt.mjs`, `scripts/build-site-context.mjs`, `scripts/github-activity.mjs`)**:
+  - 修正 `normalizeLocale` 忽略 `'zh'` 的 bug，並在 `openItemUrl` 驗證 `http:`/`https:` 協定。
+  - 為 `prerender.mjs` JSON-LD 跳脫 `<`/`>`（`\u003c`/`\u003e`）並對 HTML 與 URL 補齊跳脫與協定驗證；為 `sitemap.xml` 補上 XML escaping；為 Podcast/GitHub RSS 解析補上 `http(s)` 協定過濾；修復 `llms-txt.mjs` 重複括號標題。
+
+### React Correctness, State & Accessibility (`App.tsx`, `index.html`, `index.css`, `tailwind.config.js`, `components/*`, `lib/*`)
+- **修復 React Rules of Hooks 與全域狀態同步 (`App.tsx`, `lib/useConciergeSession.ts`, `lib/useSwipeCategory.ts`, `components/AdminConsole.tsx`, `components/FlagshipShowcase.tsx`, `components/TurnstileWidget.tsx`, `types/index.ts`)**:
+  - 拆出 `<PortfolioApp />`，消除 `if (isAdmin) return` 後方呼叫 Hooks 的違規。
+  - 統一於 `useEffect` 同步 `document.documentElement.lang`（`zh-Hant-TW` / `en`）、`document.title` 與 `<link rel="canonical">`，並於 `index.html` 改預設 `lang="zh-Hant-TW"` 與防 FOUC 深色模式初始化腳本，搭配 `localStorage` 與 `prefers-color-scheme` 記憶主題。
+  - `useConciergeSession` 新增 `busyRef` 防同 tick 重複送出；`useSwipeCategory` 補上 `touchcancel` 狀態重置；`TurnstileWidget` 補齊輪詢分支 cleanup `isMounted = false`；`AdminConsole` 移除預設硬編碼信箱、補齊回覆讀取 `try/catch` 與按鈕 `disabled={busy}`；`FlagshipShowcase` 修正 `setCopiedKey(null)` 型別錯誤並於 `LinkCardData` 補上 `docLabelZh?: string`。
+- **無障礙（A11y）、對比度、動效與響應式修復 (`index.css`, `index.html`, `components/*`)**:
+  - 移除 `index.css` 全域 `0.01ms` `prefers-reduced-motion` 強制凍結，改為保留載入回饋並關閉裝飾性 bounce/ping；同步在 `Navbar`、`BentoGrid`、`ProfileIntroduction`、`ContactDialog` 所有 JS `scrollIntoView`/`scrollTo` 尊重 `prefers-reduced-motion`。
+  - 修正對比度：`PodcastFeedCard`（`#ff7a00` → `#c2410c`）、`ProfileIntroduction`（`emerald-600/500` → `emerald-700/dark:emerald-400` 配高對比文字）、`NextCategoryGuide`（`emerald-700`）、`ContactDialog`（淺色模式圖示 `#ffb010` → `#a9471d`），並將 `animate-bounce` 換為溫和 `animate-pulse`。
+  - 消除 `ProfileIntroduction` 中巢狀互動元素（改為 sibling `<button>`）並補上 `<ExecutiveCommitmentSeal>` 的 `role="img"`；為 `ProfileCard` QR modal 補上 focus trap、初始聚焦與關閉還原；為 `ContactDialog` 與 `BottomConciergeDock` 對話紀錄補上 `role="log" aria-live="polite"`、tablist 方向鍵切換、表單 `noValidate`/`aria-invalid`、unmount 防護與剪貼簿 `.catch()`。
+  - 放大 `Navbar` 搜尋清除鈕（`28×28px`）與建議標籤（`min-h-[32px]`），修正下拉選單 `max-w-[calc(100vw-24px)]` 防 320px 溢出，並補上 `<nav aria-label>` 與中文化主題切換 `aria-label`/`aria-pressed`。
+  - 修正 `BentoGrid` 底部安全區（`env(safe-area-inset-bottom)`）與回到頂端按鈕避讓距離；修正 `BlogFeedCard` 與 `ProjectCard` 圖片 `loading="lazy" decoding="async"`；移除 `index.html` 重複的 scrollbar CSS 與 3.4 MB 阻塞式字型 preload，對齊 `tailwind.config.js` 字型堆疊與 `@font-face` `font-weight: 500`。
+
+### Data, Spec & Documentation Alignment (`data/bento-profile.json`, `public/site.webmanifest`, `public/docs/api/index.html`, `components/BottomConciergeDock.tsx`, `README.md`, `.env.example`)
+- 修正 `data/bento-profile.json` 頭像路徑為 `/bento/me.jpg` 並由 `ProfileCard.tsx` 直接讀取；同步 `public/site.webmanifest` 主題色為 `#ffb010` / `#fff0cc`。
+- `BottomConciergeDock` 依 OpenSpec 規範實作 `/clear` 自動收合抽屜與 `/rss` 載入失敗時的回退提示，並清除未展開時的 dangling `aria-controls`。
+- 更新 `README.md`、`.env.example` 與 `public/docs/api/index.html`，如實反映現行 AWS SES SMTP 主發 / Resend 備援、Double Opt-in、`CONFIRM_SECRET`、4 大分類與別名路由架構。
+
+### Dependencies, Dead Code Cleanup & Semantic Card Refactor (`package.json`, `components/cards/*`, `components/BentoGrid.tsx`, `components/Navbar.tsx`, `public/fonts/`)
+- **補齊 React 型別並移除未使用依賴 (`package.json`, `package-lock.json`)**: 新增 `@types/react@^19` 與 `@types/react-dom@^19`（`devDependencies`），並移除零引用的 `framer-motion`；修復 `@types/react` 啟用後揭露的 3 處真實型別錯誤（`BentoGrid.tsx` union type `'url' in item` narrowing、`Navbar.tsx` `itemKey` 轉字串）。
+- **清理死碼與大型未使用資源**: 移除 `public/fonts/888Roundhand-Medium_TC.woff2`（3.1 MB）及零引用元件 `components/cards/{ProfileCard,ExperienceCard,StatusCard}.tsx`。
+- **重構卡片語意與消除巢狀互動元件 (`components/cards/CardWrapper.tsx`, `components/cards/BentoLinkCard.tsx`)**: `CardWrapper` 改渲染 `<article>` 並保護 `onKeyDown` 僅於 `e.target === e.currentTarget` 觸發；`BentoLinkCard` 移除外層 `role="button"`，改以原生語意 `<a href={link.url}>` 搭配 stretched-link（`after:absolute after:inset-0`）涵蓋整張卡片點擊，並將 CLI/MCP 區塊、`#techStack` 按鈕與 `docUrl`/`repoUrl` 連結提升至 `relative z-10`，補齊 `docLabelZh?: string` 型別與剪貼簿 `.catch()`。
+
 ## [2026-12-07] - Conversational Q&A Greeting/Intro Fix & OpenAI-Compatible LLM Gateway Support (小秘書自然對話修復與 LLM Gateway 支援)
 
 ### Conversational Q&A & Gateway Integration (`lib/context-retrieval.ts`, `lib/contact-core.ts`, `lib/crm.ts`, `workers/contact-worker/wrangler.jsonc`, `.env.example`)

@@ -42,10 +42,12 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({
   onScrollToResults,
 }) => {
   const [isQrGameOpen, setIsQrGameOpen] = useState(false);
+  const qrDialogRef = React.useRef<HTMLDivElement>(null);
+  const qrLastFocusedRef = React.useRef<HTMLElement | null>(null);
   const isEn = locale === 'en';
   const metrics = [
     {
-      value: '100+ 人',
+      value: isEn ? '100+ Engineers' : '100+ 人',
       label: isEn
         ? '100+ Team Scale · Strategic Judgment, Technical Depth & Execution'
         : '百人研發組織領導 · 兼具戰略決策、技術深度與落地執行力',
@@ -74,15 +76,48 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({
 
   useEffect(() => {
     if (!isQrGameOpen) return;
+    qrLastFocusedRef.current = document.activeElement as HTMLElement | null;
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
-    const handleEscape = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') setIsQrGameOpen(false);
+
+    const dialogEl = qrDialogRef.current;
+    if (dialogEl) {
+      const firstFocusable = dialogEl.querySelector<HTMLElement>(
+        'button, [href], input, select, textarea, iframe, [tabindex]:not([tabindex="-1"])',
+      );
+      (firstFocusable || dialogEl).focus();
+    }
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        setIsQrGameOpen(false);
+        return;
+      }
+      if (event.key === 'Tab' && dialogEl) {
+        const focusables = (Array.from(
+          dialogEl.querySelectorAll(
+            'button, [href], input, select, textarea, iframe, [tabindex]:not([tabindex="-1"])',
+          ),
+        ) as HTMLElement[]).filter((el) => !el.hasAttribute('disabled'));
+        if (focusables.length === 0) return;
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first.focus();
+        }
+      }
     };
-    window.addEventListener('keydown', handleEscape);
+    window.addEventListener('keydown', handleKeyDown);
     return () => {
-      window.removeEventListener('keydown', handleEscape);
+      window.removeEventListener('keydown', handleKeyDown);
       document.body.style.overflow = previousOverflow;
+      const restoreTarget = qrLastFocusedRef.current;
+      window.requestAnimationFrame(() => restoreTarget?.focus?.());
     };
   }, [isQrGameOpen]);
 
@@ -93,8 +128,12 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({
         <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
           <div className="flex min-w-0 items-center gap-3.5 sm:gap-4">
             <img
-              src="/bento/me.jpg"
+              src={profileData.avatar || '/bento/me.jpg'}
               alt={profileData.name}
+              width={80}
+              height={80}
+              decoding="async"
+              fetchPriority="high"
               className="h-16 w-16 shrink-0 rounded-2xl border-2 border-[#17324d] object-cover shadow-sm sm:h-20 sm:w-20 dark:border-[#ffb010]"
             />
             <div className="min-w-0">
@@ -289,7 +328,11 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({
             aria-labelledby="qacman-title"
             onMouseDown={(event) => event.target === event.currentTarget && setIsQrGameOpen(false)}
           >
-            <div className="relative w-full max-w-lg rounded-2xl border-2 border-[#17324d] bg-bg-surface p-4 shadow-2xl sm:p-5">
+            <div
+              ref={qrDialogRef}
+              tabIndex={-1}
+              className="relative w-full max-w-lg rounded-2xl border-2 border-[#17324d] bg-bg-surface p-4 shadow-2xl outline-none sm:p-5"
+            >
               <div className="mb-4 flex items-center justify-between gap-3">
                 <div className="flex min-w-0 items-center gap-3">
                   <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#2b251a] bg-[#ffb010] text-[#2b251a]">

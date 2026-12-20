@@ -98,6 +98,7 @@ export const TurnstileWidget: React.FC<TurnstileWidgetProps> = ({
       }, 50);
 
       return () => {
+        isMounted = false;
         clearInterval(timer);
         if (widgetIdRef.current && window.turnstile) {
           try {

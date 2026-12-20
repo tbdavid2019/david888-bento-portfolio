@@ -48,8 +48,8 @@ export default {
         }
       },
       fontFamily: {
-        sans: ["'JetBrains Mono'", "'Gen Jyuu Gothic'", "'Noto Sans TC'", "system-ui", "-apple-system", "monospace", "sans-serif"],
-        display: ["'JetBrains Mono'", "'Gen Jyuu Gothic'", "'Noto Sans TC'", "system-ui", "-apple-system", "monospace", "sans-serif"],
+        sans: ["'Gen Jyuu Gothic'", "'Noto Sans TC'", "'JetBrains Mono'", "system-ui", "-apple-system", "BlinkMacSystemFont", "'Segoe UI'", "sans-serif"],
+        display: ["'Gen Jyuu Gothic'", "'Noto Sans TC'", "'JetBrains Mono'", "system-ui", "-apple-system", "BlinkMacSystemFont", "'Segoe UI'", "sans-serif"],
         mono: ["'JetBrains Mono'", "monospace"],
       },
       borderRadius: {

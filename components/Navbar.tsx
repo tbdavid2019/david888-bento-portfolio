@@ -64,13 +64,19 @@ export const Navbar: React.FC<NavbarProps> = ({
   const handleJumpToResults = () => {
     const el = document.getElementById('search-results');
     if (el) {
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      const prefersReduced =
+        typeof window !== 'undefined' &&
+        window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+      el.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'start' });
     }
   };
 
   return (
     <header className="w-full border-b-2 border-[#2b251a] bg-[#ffb010] text-[#2b251a] transition-colors">
-      <nav className="dossier-shell flex items-center justify-between gap-3 py-3.5 sm:py-4">
+      <nav
+        aria-label={locale === 'en' ? 'Primary navigation' : '主導覽列'}
+        className="dossier-shell flex items-center justify-between gap-3 py-3.5 sm:py-4"
+      >
         <a
           href="/"
           className="group flex min-w-0 flex-1 items-center gap-3 text-left text-[#2b251a] no-underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#17324d]"
@@ -107,7 +113,9 @@ export const Navbar: React.FC<NavbarProps> = ({
                       handleJumpToResults();
                     }
                   }}
+                  aria-label={locale === 'en' ? 'Search portfolio items' : '搜尋站內作品與主題'}
                   aria-expanded={searchQuery.trim().length > 0}
+                  aria-controls={searchQuery.trim().length > 0 ? 'navbar-search-results' : undefined}
                   placeholder={locale === 'en' ? 'Search portfolio...' : '搜尋作品、主題…'}
                   className="w-full bg-transparent text-xs font-bold text-[#2b251a] placeholder:text-[#594e36] outline-none sm:text-sm"
                 />
@@ -115,7 +123,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                   <button
                     type="button"
                     onClick={() => onSearchChange('')}
-                    className="shrink-0 rounded-full p-0.5 text-[#594e36] transition-colors hover:text-[#2b251a]"
+                    className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-[#594e36] transition-colors hover:bg-[#17324d]/10 hover:text-[#2b251a]"
                     aria-label={locale === 'en' ? 'Clear search' : '清除搜尋'}
                   >
                     <X size={14} />
@@ -134,7 +142,8 @@ export const Navbar: React.FC<NavbarProps> = ({
 
               {searchQuery.trim().length > 0 && (
                 <div
-                  className="absolute right-0 top-full mt-2.5 z-50 w-[310px] sm:w-[400px] md:w-[460px] rounded-xl border-2 border-[#17324d] bg-[#fffefa] text-[#2b251a] shadow-[0_16px_36px_rgba(23,50,77,0.28)] overflow-hidden dark:bg-[#152332] dark:border-[#ffb010] dark:text-[#fff9e8]"
+                  id="navbar-search-results"
+                  className="absolute right-0 top-full mt-2.5 z-50 w-[310px] max-w-[calc(100vw-24px)] sm:w-[400px] md:w-[460px] rounded-xl border-2 border-[#17324d] bg-[#fffefa] text-[#2b251a] shadow-[0_16px_36px_rgba(23,50,77,0.28)] overflow-hidden dark:bg-[#152332] dark:border-[#ffb010] dark:text-[#fff9e8]"
                 >
                   <div className="flex items-center justify-between border-b border-border/60 bg-[#fff9e8] px-3.5 py-2 text-xs font-bold dark:bg-[#17324d]/60">
                     <div className="flex items-center gap-1.5 text-text-main">
@@ -166,7 +175,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                             key={term}
                             type="button"
                             onClick={() => onSearchChange(term)}
-                            className="rounded-md border border-border bg-bg-surface px-2 py-0.5 text-xs font-bold text-[#17324d] hover:bg-[#ffb010]/20 dark:text-[#ffb010]"
+                            className="min-h-[32px] rounded-md border border-border bg-bg-surface px-2.5 py-1 text-xs font-bold text-[#17324d] hover:bg-[#ffb010]/20 dark:text-[#ffb010]"
                           >
                             {term}
                           </button>
@@ -182,7 +191,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                           const catLabel = category ? getLocalizedCategoryLabel(category, locale) : item.tag;
                           const desc = getLocalizedItemDescription(item, locale);
                           const url = getItemUrl(item);
-                          const itemKey = url || ('id' in item && item.id) || title;
+                          const itemKey = String(url || ('id' in item && item.id) || title);
 
                           if (!url) {
                             return (
@@ -290,9 +299,11 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
 
           <button
+            type="button"
             onClick={toggleTheme}
+            aria-pressed={darkMode}
             className={`h-10 w-10 items-center justify-center rounded-full border border-[#2b251a] bg-[#fff9e8] text-[#2b251a] shadow-xs transition-colors hover:bg-[#fff0cc] ${isSearchOpen ? 'hidden sm:flex' : 'flex'}`}
-            aria-label="Toggle theme"
+            aria-label={locale === 'en' ? (darkMode ? 'Switch to light mode' : 'Switch to dark mode') : (darkMode ? '切換為淺色模式' : '切換為深色模式')}
           >
             {darkMode ? (
               <Sun size={17} className="text-[#a9471d]" />

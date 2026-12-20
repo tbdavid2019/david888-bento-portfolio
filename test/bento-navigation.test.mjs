@@ -118,8 +118,8 @@ test('mounts sticky BottomConciergeDock without duplicate FloatingConciergeButto
   assert.doesNotMatch(navbarSource, /window\.addEventListener\('keydown'/);
 
   // Verify bottom padding and back-to-top clearance in BentoGrid.tsx
-  assert.match(bentoGrid, /pb-24 sm:pb-28/);
-  assert.match(bentoGrid, /bottom-20 sm:bottom-24 right-6 z-40/);
+  assert.match(bentoGrid, /pb-\[calc\(6\.5rem\+env\(safe-area-inset-bottom\)\)\] sm:pb-\[calc\(7\.5rem\+env\(safe-area-inset-bottom\)\)\]/);
+  assert.match(bentoGrid, /bottom-\[calc\(5\.75rem\+env\(safe-area-inset-bottom\)\)\] sm:bottom-\[calc\(6\.5rem\+env\(safe-area-inset-bottom\)\)\] right-6 z-40/);
 });
 
 test('renders products and flagships in balanced dual columns (md:grid-cols-2) without stretching full width', () => {

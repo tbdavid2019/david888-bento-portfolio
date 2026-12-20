@@ -25,13 +25,37 @@ export default defineConfig(({ mode }) => {
               return;
             }
 
-            let bodyStr = '';
-            req.on('data', (chunk) => {
-              bodyStr += chunk;
+            const MAX_DEV_BODY_BYTES = 32_768;
+            let bodyBytes = 0;
+            let tooLarge = false;
+            const chunks: Buffer[] = [];
+            req.on('data', (chunk: Buffer) => {
+              bodyBytes += chunk.length;
+              if (bodyBytes > MAX_DEV_BODY_BYTES) {
+                tooLarge = true;
+                chunks.length = 0;
+                return;
+              }
+              chunks.push(chunk);
             });
             req.on('end', async () => {
+              if (tooLarge) {
+                res.statusCode = 413;
+                res.setHeader('Content-Type', 'application/json');
+                res.end(JSON.stringify({ error: 'Request body too large' }));
+                return;
+              }
+              let payload: Record<string, any>;
               try {
-                const payload = JSON.parse(bodyStr || '{}');
+                const bodyStr = Buffer.concat(chunks).toString('utf8');
+                payload = JSON.parse(bodyStr || '{}');
+              } catch {
+                res.statusCode = 400;
+                res.setHeader('Content-Type', 'application/json');
+                res.end(JSON.stringify({ error: 'Invalid JSON request body', fallback: true }));
+                return;
+              }
+              try {
                 const mergedEnv = { ...process.env, ...env };
                 const result = payload?.action === 'chat'
                   ? await processConciergeChat(payload, mergedEnv)
@@ -40,19 +64,16 @@ export default defineConfig(({ mode }) => {
                 res.setHeader('Content-Type', 'application/json');
                 res.end(JSON.stringify(result.body));
               } catch (e: any) {
-                res.statusCode = 400;
+                console.error('[Vite API dev middleware] Error:', e);
+                res.statusCode = 500;
                 res.setHeader('Content-Type', 'application/json');
-                res.end(JSON.stringify({ error: e?.message || 'Invalid Request Body', fallback: true }));
+                res.end(JSON.stringify({ error: 'Internal Server Error', fallback: true }));
               }
             });
           });
         },
       },
     ],
-    define: {
-      'process.env.API_KEY': JSON.stringify(env.GEMINI_API_KEY),
-      'process.env.GEMINI_API_KEY': JSON.stringify(env.GEMINI_API_KEY)
-    },
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),

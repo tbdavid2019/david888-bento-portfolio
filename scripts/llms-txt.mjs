@@ -5,7 +5,10 @@ function formatLlmsTitle(item, separator = 'parenpair') {
   const zh = String(item?.title || '').trim();
   const en = String(item?.titleEn || '').trim();
   if (zh && en) {
-    if (zh.toLowerCase() === en.toLowerCase()) return zh;
+    const zhLower = zh.toLowerCase();
+    const enLower = en.toLowerCase();
+    if (zhLower === enLower || zhLower.includes(enLower)) return zh;
+    if (enLower.includes(zhLower)) return en;
     return separator === 'slash' ? `${zh} / ${en}` : `${zh} (${en})`;
   }
   return zh || en;

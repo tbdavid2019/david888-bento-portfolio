@@ -153,6 +153,14 @@ export const ContactDialog: React.FC<ContactDialogProps> = ({
     el.style.height = `${nextHeight}px`;
   };
 
+  const mountedRef = useRef(true);
+  useEffect(() => {
+    mountedRef.current = true;
+    return () => {
+      mountedRef.current = false;
+    };
+  }, []);
+
   // Sync initialTab when props change
   useEffect(() => {
     if (initialTab) {
@@ -222,15 +230,18 @@ export const ContactDialog: React.FC<ContactDialogProps> = ({
 
   useEffect(() => {
     if (chatScrollContainerRef.current) {
+      const prefersReduced =
+        typeof window !== 'undefined' &&
+        window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
       chatScrollContainerRef.current.scrollTo({
         top: chatScrollContainerRef.current.scrollHeight,
-        behavior: 'smooth',
+        behavior: prefersReduced ? 'auto' : 'smooth',
       });
     }
   }, [messages, revealEmail, conciergeReady, chatBusy]);
 
   const copyEmailToClipboard = () => {
-    navigator.clipboard.writeText('104@david888.com');
+    navigator.clipboard?.writeText('104@david888.com').catch(() => {});
     setCopiedEmail(true);
     setTimeout(() => setCopiedEmail(false), 2000);
   };
@@ -439,6 +450,8 @@ export const ContactDialog: React.FC<ContactDialogProps> = ({
         mode: 'contact',
       });
 
+      if (!mountedRef.current) return;
+
       const mergedDraft: ConciergeChatDraft = {
         name: result.draft?.name || conciergeDraft.name,
         email: result.draft?.email || conciergeDraft.email,
@@ -473,6 +486,7 @@ export const ContactDialog: React.FC<ContactDialogProps> = ({
       ]);
       session?.appendMessage({ role: 'assistant', content: replyText, mode: 'contact', kind: 'text' });
     } catch (err) {
+      if (!mountedRef.current) return;
       console.warn('Chat interaction error:', err);
       setMessages((prev) => [
         ...prev,
@@ -484,7 +498,9 @@ export const ContactDialog: React.FC<ContactDialogProps> = ({
         },
       ]);
     } finally {
-      setChatBusy(false);
+      if (mountedRef.current) {
+        setChatBusy(false);
+      }
     }
   };
 
@@ -658,6 +674,14 @@ export const ContactDialog: React.FC<ContactDialogProps> = ({
               <div
                 role="tablist"
                 aria-label={isZh ? '選擇接待模式' : 'Choose mode'}
+                onKeyDown={(e) => {
+                  if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+                    e.preventDefault();
+                    const nextTab = activeTab === 'chat' ? 'form' : 'chat';
+                    switchTab(nextTab);
+                    document.getElementById(nextTab === 'chat' ? 'tab-chat' : 'tab-form')?.focus();
+                  }
+                }}
                 className="flex flex-1 rounded-xl bg-bg-elevated p-1 border border-border/70 text-xs sm:text-sm font-bold"
               >
                 <button
@@ -710,7 +734,11 @@ export const ContactDialog: React.FC<ContactDialogProps> = ({
                 {/* Chat Scroll Container (NO Card-inside-Card nested border!) */}
                 <div
                   ref={chatScrollContainerRef}
-                  className="max-h-[48vh] min-h-[250px] overflow-y-auto space-y-3.5 px-1 py-1 sm:px-2 scroll-smooth"
+                  role="log"
+                  aria-live="polite"
+                  aria-relevant="additions"
+                  aria-label={isZh ? '對話紀錄' : 'Chat transcript'}
+                  className="max-h-[48vh] min-h-[250px] overflow-y-auto space-y-3.5 px-1 py-1 sm:px-2"
                 >
                   {messages.map((msg, idx) => {
                     if (!msg.content || !msg.content.trim()) return null;
@@ -739,10 +767,10 @@ export const ContactDialog: React.FC<ContactDialogProps> = ({
                     <div className="flex gap-2.5 sm:gap-3 justify-start items-center">
                       <SecretaryAvatar size={34} locale={locale} />
                       <div className="rounded-2xl rounded-tl-xs border border-[#d6bc7c]/70 dark:border-[#2b4a6b] bg-[#fffdfa] dark:bg-[#122338] px-4 py-2 text-sm shadow-xs flex items-center gap-2.5 text-text-muted">
-                        <span className="flex gap-1 items-center">
-                          <span className="h-2 w-2 rounded-full bg-[#ffb010] animate-bounce [animation-delay:-0.3s]" />
-                          <span className="h-2 w-2 rounded-full bg-[#ffb010] animate-bounce [animation-delay:-0.15s]" />
-                          <span className="h-2 w-2 rounded-full bg-[#ffb010] animate-bounce" />
+                        <span className="flex gap-1 items-center" aria-hidden="true">
+                          <span className="h-2 w-2 rounded-full bg-[#a9471d] dark:bg-[#ffb010] animate-pulse [animation-delay:-0.3s]" />
+                          <span className="h-2 w-2 rounded-full bg-[#a9471d] dark:bg-[#ffb010] animate-pulse [animation-delay:-0.15s]" />
+                          <span className="h-2 w-2 rounded-full bg-[#a9471d] dark:bg-[#ffb010] animate-pulse" />
                         </span>
                         <span className="text-xs font-medium text-text-muted">
                           {isZh ? '小秘書正在記錄…' : 'Concierge is typing…'}
@@ -755,7 +783,7 @@ export const ContactDialog: React.FC<ContactDialogProps> = ({
                   {messages.filter((m) => m.role === 'user').length === 0 && (
                     <div className="pt-1.5 space-y-2">
                       <div className="text-xs font-bold text-text-muted flex items-center gap-1.5">
-                        <Sparkles size={13} className="text-[#ffb010]" />
+                        <Sparkles size={13} className="text-[#a9471d] dark:text-[#ffb010]" aria-hidden="true" />
                         <span>{isZh ? '快速選擇交流主題' : 'Quick Inquiry Topics'}</span>
                       </div>
                       <div className="flex flex-wrap gap-2">
@@ -769,7 +797,7 @@ export const ContactDialog: React.FC<ContactDialogProps> = ({
                               onClick={() => handleChipClick(opt.id, label)}
                               className="inline-flex items-center gap-1.5 rounded-full border border-[#d6bc7c]/70 dark:border-[#2b4a6b] bg-bg-surface hover:border-[#ffb010] hover:bg-[#ffb010]/10 px-3.5 py-1.5 text-xs sm:text-sm font-semibold text-text-main transition-colors shadow-2xs"
                             >
-                              <IconComp size={14} className="shrink-0 text-[#ffb010]" />
+                              <IconComp size={14} className="shrink-0 text-[#a9471d] dark:text-[#ffb010]" aria-hidden="true" />
                               <span>{label}</span>
                             </button>
                           );
@@ -903,12 +931,13 @@ export const ContactDialog: React.FC<ContactDialogProps> = ({
                           ? '輸入想與 David 交流的事由…'
                           : 'Type message or inquiry…'
                       }
-                      className="flex-1 min-w-[200px] min-h-[44px] max-h-[120px] resize-none py-2.5 px-3.5 rounded-xl border border-border bg-bg-elevated text-base sm:text-sm text-text-main outline-none focus:border-[#ffb010] leading-normal transition-all"
+                      className="flex-1 min-w-[200px] min-h-[44px] max-h-[120px] resize-none py-2.5 px-3.5 rounded-xl border border-border bg-bg-elevated text-base sm:text-sm text-text-main outline-none focus-visible:border-[#17324d] focus-visible:ring-2 focus-visible:ring-[#17324d]/30 dark:focus-visible:border-[#ffb010] dark:focus-visible:ring-[#ffb010]/30 leading-normal transition-all"
                     />
                     <button
                       type="button"
                       disabled={chatBusy || !chatInput.trim()}
                       onClick={() => handleSendChat()}
+                      aria-label={isZh ? '送出訊息' : 'Send message'}
                       className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#ffb010] hover:bg-[#f2a600] text-[#2b251a] font-bold shadow-xs transition-colors disabled:opacity-40"
                       title={isZh ? '送出' : 'Send'}
                     >
@@ -919,7 +948,7 @@ export const ContactDialog: React.FC<ContactDialogProps> = ({
                   {/* Legible real-email helper notice: always visible, never clipped */}
                   <div className="flex items-center justify-between gap-2 px-1 text-xs text-text-muted leading-tight">
                     <div className="flex items-center gap-1.5 min-w-0">
-                      <Info size={13} className="shrink-0 text-[#ffb010]" />
+                      <Info size={13} className="shrink-0 text-[#a9471d] dark:text-[#ffb010]" aria-hidden="true" />
                       <span className="truncate">
                         {isZh
                           ? '請留真實有效信箱，小秘書將自動發送驗證信以直達呈報 David'
@@ -936,7 +965,7 @@ export const ContactDialog: React.FC<ContactDialogProps> = ({
 
             {/* TAB 2: Direct Form View */}
             {activeTab === 'form' && (
-              <form id="panel-form" role="tabpanel" aria-labelledby="tab-form" onSubmit={handleFormSubmit} className="space-y-4">
+              <form id="panel-form" role="tabpanel" aria-labelledby="tab-form" noValidate onSubmit={handleFormSubmit} className="space-y-4">
                 <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
                   <div>
                     <label htmlFor="contact-name" className="block text-sm font-bold text-text-main mb-1.5">
@@ -1048,10 +1077,12 @@ export const ContactDialog: React.FC<ContactDialogProps> = ({
                     required
                     minLength={5}
                     rows={4}
+                    aria-invalid={Boolean(error && form.message.trim().length < 5)}
+                    aria-describedby={error ? 'contact-form-error' : undefined}
                     value={form.message}
                     onChange={(e) => update('message', e.target.value)}
                     placeholder={isZh ? '請簡述您想與 David 交流或合作的內容…' : 'Describe what you would like to discuss…'}
-                    className="block w-full resize-y rounded-xl border border-border bg-bg-elevated p-3.5 text-base sm:text-sm leading-relaxed text-text-main outline-none focus:border-primary min-h-[110px]"
+                    className="block w-full resize-y rounded-xl border border-border bg-bg-elevated p-3.5 text-base sm:text-sm leading-relaxed text-text-main outline-none focus-visible:border-primary focus-visible:ring-2 focus-visible:ring-primary/30 min-h-[110px]"
                   />
                 </div>
 
@@ -1065,7 +1096,7 @@ export const ContactDialog: React.FC<ContactDialogProps> = ({
                 </div>
 
                 {error && (
-                  <p role="alert" className="rounded-xl bg-[var(--error)]/10 px-4 py-3 text-sm font-bold text-[var(--error)]">
+                  <p id="contact-form-error" role="alert" className="rounded-xl bg-[var(--error)]/10 px-4 py-3 text-sm font-bold text-[var(--error)]">
                     {error}
                   </p>
                 )}

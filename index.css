@@ -5,7 +5,7 @@
   font-family: "Gen Jyuu Gothic";
   src: url("/fonts/GenJyuuGothic-Medium.woff2") format("woff2");
   font-style: normal;
-  font-weight: 100 900;
+  font-weight: 500;
   font-display: swap;
 }
 
@@ -13,7 +13,7 @@
   font-family: "JetBrains Mono";
   src: url("/fonts/JetBrainsMono-Medium.woff2") format("woff2");
   font-style: normal;
-  font-weight: 100 900;
+  font-weight: 500;
   font-display: swap;
 }
 
@@ -276,9 +276,21 @@ a[href] {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    scroll-behavior: auto !important;
-    animation-duration: 0.01ms !important;
-    transition-duration: 0.01ms !important;
+  html {
+    scroll-behavior: auto;
+  }
+
+  .card-transition,
+  .btn-saffron {
+    transition-property: color, background-color, border-color, opacity;
+    transition-duration: 150ms;
+  }
+
+  .btn-saffron:hover {
+    transform: none;
+  }
+
+  .animate-ping {
+    animation: none;
   }
 }

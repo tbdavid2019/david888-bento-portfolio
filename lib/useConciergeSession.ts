@@ -69,6 +69,7 @@ export function useConciergeSession(locale: Locale, defaultSubject = '') {
   const [feedSummary, setFeedSummary] = useState<FeedSummaryPayload | null>(null);
   const feedInFlightRef = useRef<Promise<FeedSummaryPayload | null> | null>(null);
   const sessionEpochRef = useRef(0);
+  const busyRef = useRef(false);
 
   const loadFeedSummary = useCallback(async (): Promise<FeedSummaryPayload | null> => {
     if (feedSummary) return feedSummary;
@@ -174,6 +175,7 @@ export function useConciergeSession(locale: Locale, defaultSubject = '') {
 
   const clearMessages = useCallback(() => {
     sessionEpochRef.current += 1;
+    busyRef.current = false;
     setMessages([]);
     setBusy(false);
     setReferences([]);
@@ -204,8 +206,9 @@ export function useConciergeSession(locale: Locale, defaultSubject = '') {
       options?: { mode?: ConciergeMode; defaultSubject?: string },
     ) => {
       const content = rawText.trim();
-      if (!content || busy) return null;
+      if (!content || busyRef.current || busy) return null;
 
+      busyRef.current = true;
       const epochAtStart = sessionEpochRef.current;
       const targetMode: ConciergeMode = options?.mode || mode;
       const userMsg: DockChatMessage = {
@@ -287,6 +290,7 @@ export function useConciergeSession(locale: Locale, defaultSubject = '') {
         return null;
       } finally {
         if (sessionEpochRef.current === epochAtStart) {
+          busyRef.current = false;
           setBusy(false);
         }
       }

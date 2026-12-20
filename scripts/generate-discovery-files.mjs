@@ -68,9 +68,18 @@ function buildRobotsTxt() {
   ].join('\n');
 }
 
+function escapeXml(value) {
+  return String(value || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
 function buildSitemapXml(urls) {
   const xmlUrls = urls.map((url) => {
-    const loc = `${siteOrigin}${url}`;
+    const loc = escapeXml(`${siteOrigin}${url}`);
     return [
       '  <url>',
       `    <loc>${loc}</loc>`,

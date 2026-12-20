@@ -30,6 +30,8 @@ export const ProjectCard: React.FC<{ data: ProjectCardData }> = ({ data }) => {
             <img
               src={data.previewImage}
               alt={`${data.title} Preview`}
+              loading="lazy"
+              decoding="async"
               className="w-full h-full object-cover object-top rounded-t-lg shadow-xl"
             />
           </div>

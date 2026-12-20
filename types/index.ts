@@ -109,6 +109,7 @@ export interface LinkCardData extends BaseCard {
     installCommand?: string;
     docUrl?: string;
     docLabel?: string;
+    docLabelZh?: string;
     docLabelEn?: string;
     mcpConfig?: {
         serverName?: string;

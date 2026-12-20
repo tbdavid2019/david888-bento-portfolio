@@ -15,13 +15,14 @@ export const CardWrapper: React.FC<CardWrapperProps> = ({
   noPadding = false,
 }) => {
   return (
-    <div
+    <article
       onClick={onClick}
       role={onClick ? 'button' : undefined}
       tabIndex={onClick ? 0 : undefined}
       onKeyDown={
         onClick
           ? (e) => {
+              if (e.target !== e.currentTarget) return;
               if (e.key === 'Enter' || e.key === ' ') {
                 e.preventDefault();
                 onClick();
@@ -37,7 +38,7 @@ export const CardWrapper: React.FC<CardWrapperProps> = ({
         className,
       )}
     >
-      <div className="relative z-10 flex h-full flex-col min-w-0">{children}</div>
-    </div>
+      <div className="flex h-full min-w-0 flex-col">{children}</div>
+    </article>
   );
 };

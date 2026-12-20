@@ -93,17 +93,23 @@ export const submitContactTicket = async (input: {
       }
     } else {
       const data = (await response.json().catch(() => ({}))) as Record<string, any>;
-      // If blocked by spam filter (403), return blocked flag directly (do not fallback)
-      if (response.status === 403 && data?.blocked) {
+      // If blocked by spam filter or failed Turnstile verification (403), do not fallback
+      if (response.status === 403 && (data?.blocked || data?.turnstileFailed)) {
         return {
           ok: false,
-          blocked: true,
-          error: data.error || '此內容未通過安全性檢驗，已被系統自動屏蔽拒絕發送。',
+          blocked: Boolean(data?.blocked),
+          error:
+            data.error ||
+            (data?.turnstileFailed
+              ? '人機驗證未通過，請重新完成驗證後再試。'
+              : '此內容未通過安全性檢驗，已被系統自動屏蔽拒絕發送。'),
         };
       }
-      // If bad request (400) or explicitly non-fallback error (e.g. ambiguous post-DATA SMTP drop), do not fallback to Firebase
-      if (response.status === 400) {
-        throw new NonFallbackContactError(data?.error || 'Invalid contact submission');
+      // If rate limited (429), bad request (400), or explicitly non-fallback error, do not fallback to Firebase
+      if (response.status === 429 || response.status === 400) {
+        throw new NonFallbackContactError(
+          data?.error || (response.status === 429 ? 'Too many requests, please try again shortly.' : 'Invalid contact submission'),
+        );
       }
       if (data?.fallback === false) {
         throw new NonFallbackContactError(
@@ -173,7 +179,7 @@ export const sendConciergeMessage = async (
     import.meta.env?.VITE_CONTACT_API_URL ||
     'https://david888-contact-worker.raspy-salad-a4b7.workers.dev';
 
-  const mode: 'qa' | 'contact' = input.mode === 'qa' ? 'qa' : 'contact';
+  const mode: 'qa' | 'contact' = input.mode === 'contact' ? 'contact' : 'qa';
 
   try {
     const url = `${contactApiUrl.replace(/\/$/, '')}/chat`;
@@ -203,6 +209,21 @@ export const sendConciergeMessage = async (
           references: safeRefs,
         };
       }
+    } else if (response.status === 429 || response.status === 403) {
+      const errData = (await response.json().catch(() => ({}))) as { error?: string };
+      const isZhErr = input.locale !== 'en';
+      return {
+        reply:
+          errData?.error ||
+          (response.status === 429
+            ? (isZhErr ? '目前提問較為頻繁，請稍候片刻再試。' : 'Too many requests right now. Please try again in a moment.')
+            : (isZhErr ? '請求未通過安全驗證，請重新整理後再試。' : 'Request did not pass security verification. Please refresh and try again.')),
+        revealEmail: false,
+        autoDispatched: false,
+        readyToConfirm: false,
+        mode,
+        draft: { name: '', email: '', company: '', subject: '', message: '' },
+      };
     }
   } catch (err) {
     console.warn('[CRM] Concierge chat API error, falling back to client-side logic:', err);

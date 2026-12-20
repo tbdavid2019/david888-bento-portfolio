@@ -99,9 +99,21 @@ const getInitialCategory = (): string => {
   return defaultCategoryId;
 };
 
+const getInitialDarkMode = (): boolean => {
+  if (typeof window === 'undefined') return false;
+  try {
+    const stored = window.localStorage.getItem('david888-theme');
+    if (stored === 'dark') return true;
+    if (stored === 'light') return false;
+  } catch {
+    // Ignore storage access errors
+  }
+  return Boolean(window.matchMedia?.('(prefers-color-scheme: dark)').matches);
+};
+
 export default function App() {
   const isAdmin = new URLSearchParams(window.location.search).get('admin') === '1';
-  if (isAdmin)
+  if (isAdmin) {
     return (
       <Suspense
         fallback={
@@ -113,8 +125,13 @@ export default function App() {
         <AdminConsole />
       </Suspense>
     );
+  }
 
-  const [darkMode, setDarkMode] = useState(false);
+  return <PortfolioApp />;
+}
+
+function PortfolioApp() {
+  const [darkMode, setDarkMode] = useState<boolean>(getInitialDarkMode);
   const [locale, setLocale] = useState<Locale>(getInitialLocale);
   const [activeCategoryId, setActiveCategoryId] = useState(getInitialCategory);
   const [contactOpen, setContactOpen] = useState(isContactRoute);
@@ -137,9 +154,15 @@ export default function App() {
     setContactInitialTab(tab);
     setContactOpen(true);
     const targetPath = tab === 'form' ? '/contact/form' : '/contact';
-    const query = window.location.search;
-    const targetUrl = query ? `${targetPath}${query}` : targetPath;
-    if (window.location.pathname !== targetPath) {
+    const params = new URLSearchParams(window.location.search);
+    params.delete('category');
+    params.delete('contact');
+    params.delete('tab');
+    params.delete('mode');
+    params.delete('form');
+    const queryStr = params.toString();
+    const targetUrl = queryStr ? `${targetPath}?${queryStr}` : targetPath;
+    if (window.location.pathname !== targetPath || window.location.search !== (queryStr ? `?${queryStr}` : '')) {
       window.history.pushState(null, '', targetUrl);
     }
   };
@@ -215,14 +238,45 @@ export default function App() {
     };
   }, []);
 
-  const toggleTheme = () => {
-    const next = !darkMode;
-    setDarkMode(next);
-    if (next) {
-      document.documentElement.classList.add('dark');
-    } else {
-      document.documentElement.classList.remove('dark');
+  useEffect(() => {
+    if (typeof document === 'undefined') return;
+    document.documentElement.classList.toggle('dark', darkMode);
+    try {
+      window.localStorage.setItem('david888-theme', darkMode ? 'dark' : 'light');
+    } catch {
+      // Ignore storage access errors
     }
+  }, [darkMode]);
+
+  useEffect(() => {
+    if (typeof document === 'undefined') return;
+    document.documentElement.lang = locale === 'en' ? 'en' : 'zh-Hant-TW';
+    if (contactOpen) {
+      document.title =
+        locale === 'en'
+          ? 'Contact David Chiang (David888) | CTO & Technical Advisor'
+          : '聯繫 David Chiang (David888) | CTO & 技術顧問';
+    } else {
+      document.title =
+        locale === 'en'
+          ? 'David Chiang (David888) | CTO & Technical Advisor'
+          : 'David Chiang (David888) | CTO & 技術顧問';
+    }
+    const canonicalPath = contactOpen
+      ? contactInitialTab === 'form'
+        ? '/contact/form'
+        : '/contact'
+      : activeCategoryId === defaultCategoryId
+        ? '/'
+        : `/${activeCategoryId}`;
+    const canonicalLink = document.querySelector('link[rel="canonical"]');
+    if (canonicalLink) {
+      canonicalLink.setAttribute('href', `https://david888.com${canonicalPath}`);
+    }
+  }, [locale, activeCategoryId, contactOpen, contactInitialTab]);
+
+  const toggleTheme = () => {
+    setDarkMode((prev) => !prev);
   };
 
   const updateUrlState = (nextLocale = locale, nextCategory = activeCategoryId) => {

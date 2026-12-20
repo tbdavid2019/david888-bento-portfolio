@@ -242,17 +242,26 @@ export const processContactSubmission = async (
       };
     }
     try {
-      const verifyRes = await fetch(
-        'https://challenges.cloudflare.com/turnstile/v0/siteverify',
-        {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-          body: new URLSearchParams({
-            secret: env.TURNSTILE_SECRET,
-            response: turnstileToken,
-          }),
-        },
-      );
+      const fetchFn = typeof env.fetchImpl === 'function' ? env.fetchImpl : fetch;
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), 8_000);
+      let verifyRes: Response;
+      try {
+        verifyRes = await fetchFn(
+          'https://challenges.cloudflare.com/turnstile/v0/siteverify',
+          {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+            body: new URLSearchParams({
+              secret: env.TURNSTILE_SECRET,
+              response: turnstileToken,
+            }),
+            signal: controller.signal,
+          },
+        );
+      } finally {
+        clearTimeout(timeoutId);
+      }
       const verifyData = (await verifyRes.json()) as { success?: boolean; 'error-codes'?: string[] };
       if (!verifyData.success) {
         console.warn('Turnstile verification failed:', verifyData['error-codes']);
@@ -821,7 +830,7 @@ export const processConciergeChat = async (
       company: extractedCompany,
       subject: detectedSubject,
     },
-    25000,
+    8000,
   );
 
   const hasEmail = Boolean(foundEmail);
@@ -841,7 +850,7 @@ export const processConciergeChat = async (
             email: foundEmail,
             company: extractedCompany,
             subject: detectedSubject,
-            message: sanitizeSecretaryText(extractedMessage || allUserText),
+            message: extractedMessage || allUserText,
             locale,
             turnstileToken: payload.turnstileToken,
           },
@@ -886,7 +895,7 @@ export const processConciergeChat = async (
           email: foundEmail,
           company: extractedCompany,
           subject: detectedSubject,
-          message: sanitizeSecretaryText(extractedMessage || allUserText),
+          message: extractedMessage || allUserText,
         },
         readyToConfirm: ready,
       },
@@ -1001,8 +1010,8 @@ Respond ONLY with a valid JSON object matching this schema:
               : '';
 
         const draftCompany = String(parsed.draft?.company || extractedCompany || '').trim();
-        const draftSubject = sanitizeSecretaryText(String(parsed.draft?.subject || detectedSubject || defaultSubject || ''));
-        const draftMessage = sanitizeSecretaryText(String(parsed.draft?.message || extractedMessage || ''));
+        const draftSubject = String(parsed.draft?.subject || detectedSubject || defaultSubject || '').trim();
+        const draftMessage = String(parsed.draft?.message || extractedMessage || '').trim();
         const isReadyNow = Boolean(draftEmail && (draftMessage.length >= 5 || allUserText.length >= 5));
 
         if (isReadyNow) {
@@ -1014,7 +1023,7 @@ Respond ONLY with a valid JSON object matching this schema:
                   email: draftEmail,
                   company: draftCompany,
                   subject: draftSubject,
-                  message: sanitizeSecretaryText(draftMessage || allUserText),
+                  message: draftMessage || allUserText,
                   locale,
                   turnstileToken: payload.turnstileToken,
                 },
@@ -1054,7 +1063,7 @@ Respond ONLY with a valid JSON object matching this schema:
           status: 200,
           body: {
             reply: sanitizeSecretaryText(aiReply),
-            revealEmail: false,
+            revealEmail: Boolean(decision.canRevealEmail && parsed.revealEmail === true),
             autoDispatched,
             dispatchedTo: draftEmail || undefined,
             draft: {
@@ -1082,7 +1091,7 @@ Respond ONLY with a valid JSON object matching this schema:
             email: foundEmail,
             company: extractedCompany,
             subject: detectedSubject,
-            message: sanitizeSecretaryText(extractedMessage || allUserText),
+            message: extractedMessage || allUserText,
             locale,
             turnstileToken: payload.turnstileToken,
           },
@@ -1123,7 +1132,7 @@ Respond ONLY with a valid JSON object matching this schema:
           email: foundEmail,
           company: extractedCompany,
           subject: detectedSubject,
-          message: sanitizeSecretaryText(extractedMessage || allUserText),
+          message: extractedMessage || allUserText,
         },
         readyToConfirm: ready,
       },
@@ -1231,12 +1240,33 @@ export async function handleContactHttpRequest(
       });
     }
 
-    const rawBody = await request.text();
-    if (new TextEncoder().encode(rawBody).length > MAX_POST_BODY_BYTES) {
-      return new Response(JSON.stringify({ error: 'Request body too large' }), {
-        status: 413,
-        headers: responseHeaders('application/json'),
-      });
+    let rawBody = '';
+    if (request.body && typeof request.body.getReader === 'function') {
+      const reader = request.body.getReader();
+      const decoder = new TextDecoder();
+      let totalBytes = 0;
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        totalBytes += value.byteLength;
+        if (totalBytes > MAX_POST_BODY_BYTES) {
+          await reader.cancel().catch(() => {});
+          return new Response(JSON.stringify({ error: 'Request body too large' }), {
+            status: 413,
+            headers: responseHeaders('application/json'),
+          });
+        }
+        rawBody += decoder.decode(value, { stream: true });
+      }
+      rawBody += decoder.decode();
+    } else {
+      rawBody = await request.text();
+      if (new TextEncoder().encode(rawBody).length > MAX_POST_BODY_BYTES) {
+        return new Response(JSON.stringify({ error: 'Request body too large' }), {
+          status: 413,
+          headers: responseHeaders('application/json'),
+        });
+      }
     }
 
     let payload: ContactPayload;

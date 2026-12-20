@@ -87,7 +87,10 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
 
   const handleTagClick = (tag: string) => {
     onSearchChange?.(tag);
-    contentSectionRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    const prefersReduced =
+      typeof window !== 'undefined' &&
+      window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    contentSectionRef.current?.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'start' });
   };
 
   const groupedItems = React.useMemo(() => {
@@ -128,7 +131,10 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
     onCategoryChange(categoryId);
 
     setTimeout(() => {
-      contentSectionRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      const prefersReduced =
+        typeof window !== 'undefined' &&
+        window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+      contentSectionRef.current?.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'start' });
     }, 40);
   };
 
@@ -169,7 +175,7 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
   const shouldShowPodcastFeed = activeCategory?.id === 'social' && !isSearching && !isFlagshipsView;
   const featuredItem = !isSearching
     ? (activeCategory?.featuredUrl
-        ? activeItems.find((item) => item.url === activeCategory.featuredUrl)
+        ? activeItems.find((item) => 'url' in item && item.url === activeCategory.featuredUrl)
         : null) ??
       activeItems.find((item) => item.flagship) ??
       activeItems.find((item) => item.featured || item.colSpan === 2)
@@ -205,9 +211,12 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
     if (activeEl && typeof navEl.scrollTo === 'function') {
       const targetLeft =
         activeEl.offsetLeft - navEl.clientWidth / 2 + activeEl.offsetWidth / 2;
+      const prefersReduced =
+        typeof window !== 'undefined' &&
+        window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
       navEl.scrollTo({
         left: Math.max(0, targetLeft),
-        behavior: 'smooth',
+        behavior: prefersReduced ? 'auto' : 'smooth',
       });
     }
   }, [activeCategory?.id, isExecutiveView, isFlagshipsView]);
@@ -237,7 +246,7 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
   }, []);
 
   return (
-    <main className="dossier-shell space-y-6 pb-24 sm:pb-28 pt-6">
+    <main className="dossier-shell space-y-6 pb-[calc(6.5rem+env(safe-area-inset-bottom))] sm:pb-[calc(7.5rem+env(safe-area-inset-bottom))] pt-6">
       {/* 1. Single-Axis Executive Hero Dossier */}
       <ProfileCard
         locale={locale}
@@ -249,7 +258,10 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
         searchMatchesCount={searchMatches.length}
         onClearSearch={onClearSearch}
         onScrollToResults={() => {
-          contentSectionRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          const prefersReduced =
+            typeof window !== 'undefined' &&
+            window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+          contentSectionRef.current?.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'start' });
         }}
       />
 
@@ -653,7 +665,7 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
             })
           }
           aria-label={locale === 'en' ? 'Back to top' : '回到頂端'}
-          className="fixed bottom-20 sm:bottom-24 right-6 z-40 inline-flex h-12 w-12 items-center justify-center rounded-full border-2 border-[#17324d] bg-[#ffb010] text-[#2b251a] shadow-lg transition-transform hover:-translate-y-1"
+          className="fixed bottom-[calc(5.75rem+env(safe-area-inset-bottom))] sm:bottom-[calc(6.5rem+env(safe-area-inset-bottom))] right-6 z-40 inline-flex h-12 w-12 items-center justify-center rounded-full border-2 border-[#17324d] bg-[#ffb010] text-[#2b251a] shadow-lg transition-transform hover:-translate-y-1"
         >
           <ArrowUp size={20} />
         </button>

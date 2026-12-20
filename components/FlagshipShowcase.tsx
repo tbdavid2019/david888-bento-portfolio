@@ -317,9 +317,9 @@ export const FlagshipShowcase: React.FC<FlagshipShowcaseProps> = ({ locale }) =>
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
 
   const handleCopy = (key: string, text: string) => {
-    navigator.clipboard.writeText(text);
+    navigator.clipboard?.writeText(text).catch(() => {});
     setCopiedKey(key);
-    setTimeout(() => setCopiedKey(false as any), 2000);
+    setTimeout(() => setCopiedKey(null), 2000);
   };
 
   return (

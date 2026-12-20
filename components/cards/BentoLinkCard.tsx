@@ -89,6 +89,7 @@ interface BentoLink {
   colSpan?: 1 | 2;
   docUrl?: string;
   docLabel?: string;
+  docLabelZh?: string;
   docLabelEn?: string;
   tag?: string;
   flagship?: boolean;
@@ -215,7 +216,7 @@ export const BentoLinkCard: React.FC<{
     setFlag: React.Dispatch<React.SetStateAction<boolean>>,
   ) => {
     e.stopPropagation();
-    navigator.clipboard.writeText(text);
+    navigator.clipboard?.writeText(text).catch(() => {});
     setFlag(true);
     setTimeout(() => setFlag(false), 2000);
   };
@@ -241,9 +242,8 @@ export const BentoLinkCard: React.FC<{
 
   return (
     <CardWrapper
-      onClick={() => window.open(link.url, '_blank', 'noreferrer')}
       className={cn(
-        'group min-h-[180px]',
+        'group min-h-[180px] hover:-translate-y-0.5 hover:border-[#17324d] dark:hover:border-[#ffb010]',
         link.flagship && 'border-2 border-[#17324d] dark:border-[#ffb010]',
       )}
     >
@@ -284,9 +284,14 @@ export const BentoLinkCard: React.FC<{
       </div>
 
       <div className="mt-4 flex min-w-0 flex-1 flex-col">
-        <div className="break-words text-lg font-bold leading-tight tracking-tight text-text-main md:text-xl">
+        <a
+          href={link.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="break-words text-lg font-bold leading-tight tracking-tight text-text-main no-underline after:absolute after:inset-0 after:z-0 after:content-[''] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#17324d] dark:focus-visible:outline-[#ffb010] md:text-xl"
+        >
           {title}
-        </div>
+        </a>
 
         {description && (
           <div className="mt-2 break-words text-sm leading-relaxed text-text-muted md:text-[15px]">
@@ -296,8 +301,7 @@ export const BentoLinkCard: React.FC<{
 
         {link.installCommand && (
           <div
-            onClick={(e) => e.stopPropagation()}
-            className="mt-3 min-w-0 overflow-hidden rounded-xl border border-border bg-bg-surface p-2.5 text-xs"
+            className="relative z-10 mt-3 min-w-0 overflow-hidden rounded-xl border border-border bg-bg-surface p-2.5 text-xs"
           >
             <div className="flex items-center justify-between gap-2 pb-1.5">
               <span className="inline-flex items-center gap-1.5 font-mono text-[11px] font-extrabold text-[#a9471d] dark:text-[#ffb010]">
@@ -322,8 +326,7 @@ export const BentoLinkCard: React.FC<{
 
         {link.mcpConfig && (
           <div
-            onClick={(e) => e.stopPropagation()}
-            className="mt-3 min-w-0 overflow-hidden rounded-xl border border-border bg-bg-surface p-3 text-xs"
+            className="relative z-10 mt-3 min-w-0 overflow-hidden rounded-xl border border-border bg-bg-surface p-3 text-xs"
           >
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border/70 pb-2">
               <span className="font-mono text-[11px] font-extrabold text-[#a9471d] dark:text-[#ffb010]">
@@ -360,15 +363,12 @@ export const BentoLinkCard: React.FC<{
         )}
 
         {link.techStack && link.techStack.length > 0 && (
-          <div className="mt-3 flex flex-wrap gap-1.5">
+          <div className="relative z-10 mt-3 flex flex-wrap gap-1.5">
             {link.techStack.map((tech) => (
               <button
                 key={tech}
                 type="button"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  onTagClick?.(tech);
-                }}
+                onClick={() => onTagClick?.(tech)}
                 title={isEn ? `Filter portfolio by #${tech}` : `依 #${tech} 檢索跨分類相關作品`}
                 className="inline-flex max-w-full cursor-pointer items-center rounded-md border border-border bg-bg-elevated px-2 py-0.5 font-mono text-[11px] font-bold text-text-muted transition-colors hover:border-[#17324d] hover:bg-[#fff0cc] hover:text-[#17324d] focus-visible:outline-2 focus-visible:outline-[#17324d] dark:focus-visible:outline-[#ffb010] dark:hover:border-[#ffb010] dark:hover:bg-[#17324d] dark:hover:text-[#ffb010]"
               >
@@ -379,7 +379,7 @@ export const BentoLinkCard: React.FC<{
         )}
 
         {(link.docUrl || link.repoUrl) && (
-          <div className="mt-auto flex flex-wrap items-center justify-end gap-2 border-t border-border/70 pt-3 mt-3.5">
+          <div className="relative z-10 mt-auto flex flex-wrap items-center justify-end gap-2 border-t border-border/70 pt-3 mt-3.5">
             {link.docUrl && (
               <a
                 href={link.docUrl}
@@ -390,7 +390,6 @@ export const BentoLinkCard: React.FC<{
                     ? link.docLabelEn || 'Feature Guide & Prompts'
                     : link.docLabel || link.docLabelZh || '實戰題庫指南'
                 }
-                onClick={(event) => event.stopPropagation()}
                 className="inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border border-[#17324d] bg-bg-elevated px-3 py-1.5 text-xs font-extrabold text-text-main no-underline transition-colors hover:bg-[#fff0cc] focus-visible:outline-2 focus-visible:outline-[#17324d] dark:border-[#ffb010]/60 dark:hover:bg-[#17324d]"
               >
                 <BookOpen size={13} />
@@ -408,7 +407,6 @@ export const BentoLinkCard: React.FC<{
                 aria-label={
                   isEn ? 'Open source for local run' : '開啟原始碼並在本機執行'
                 }
-                onClick={(event) => event.stopPropagation()}
                 className="inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border border-border bg-bg-elevated px-3 py-1.5 text-xs font-extrabold text-text-main no-underline transition-colors hover:border-[#17324d] focus-visible:outline-2 focus-visible:outline-[#17324d] dark:hover:border-[#ffb010]"
               >
                 <span>{isEn ? 'Run locally' : '本機執行'}</span>

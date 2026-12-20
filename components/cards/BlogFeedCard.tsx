@@ -189,6 +189,8 @@ export const BlogFeedCard: React.FC<{ locale: Locale }> = ({ locale }) => {
                 <img
                   src={featuredPost.feature_image}
                   alt={featuredPost.title}
+                  loading="lazy"
+                  decoding="async"
                   className="h-full w-full object-cover transition-transform duration-500 group-hover/post:scale-[1.03]"
                 />
               </div>

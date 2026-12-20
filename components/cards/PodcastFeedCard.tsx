@@ -162,7 +162,7 @@ export const PodcastFeedCard: React.FC<{ locale: Locale }> = ({ locale }) => {
     <CardWrapper className="min-h-[340px] border-primary/20 bg-[radial-gradient(circle_at_top_left,rgba(255,122,0,0.18),transparent_30%),linear-gradient(135deg,rgba(255,246,235,0.95),rgba(255,250,244,0.82))] dark:bg-[radial-gradient(circle_at_top_left,rgba(255,122,0,0.2),transparent_30%),linear-gradient(135deg,rgba(36,28,24,0.96),rgba(24,19,17,0.9))]">
       <div className="flex items-start justify-between gap-4">
         <div className="space-y-3">
-          <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[#ff7a00] text-white shadow-sm">
+          <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[#c2410c] text-white shadow-sm">
             <Headphones size={22} />
           </div>
           <div>
@@ -262,7 +262,7 @@ export const PodcastFeedCard: React.FC<{ locale: Locale }> = ({ locale }) => {
                   href={featuredEpisode.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex h-11 items-center gap-2 rounded-full bg-[#ff7a00] px-4 text-sm font-bold text-white"
+                  className="inline-flex h-11 items-center gap-2 rounded-full bg-[#c2410c] px-4 text-sm font-bold text-white transition-colors hover:bg-[#9a3412]"
                 >
                   <Play size={14} fill="currentColor" />
                   {locale === 'en' ? 'Play on site' : '前往收聽'}
@@ -296,7 +296,7 @@ export const PodcastFeedCard: React.FC<{ locale: Locale }> = ({ locale }) => {
                     </div>
                   )}
                 </div>
-                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#ff7a00] text-white transition-transform group-hover/episode:scale-105">
+                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#c2410c] text-white transition-transform group-hover/episode:scale-105">
                   <Play size={14} fill="currentColor" />
                 </div>
               </div>

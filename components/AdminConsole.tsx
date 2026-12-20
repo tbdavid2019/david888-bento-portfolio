@@ -9,7 +9,7 @@ const emptyAnnouncement: HomepageAnnouncement = { enabled: false, eyebrow: '公�
 
 export const AdminConsole: React.FC = () => {
   const [user, setUser] = useState<User | null>(null);
-  const [email, setEmail] = useState('oobwei@gmail.com');
+  const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [loginError, setLoginError] = useState('');
   const [tickets, setTickets] = useState<ContactTicket[]>([]);
@@ -60,8 +60,14 @@ export const AdminConsole: React.FC = () => {
 
   const selectTicket = async (ticket: ContactTicket) => {
     setSelected(ticket);
-    setReplies(await listTicketReplies(ticket.id));
     setNotice('');
+    try {
+      setReplies(await listTicketReplies(ticket.id));
+    } catch (error) {
+      console.error(error);
+      setReplies([]);
+      setNotice('讀取回覆失敗：請稍後再試或重新整理。');
+    }
   };
 
   const saveAnnouncement = async (event: React.FormEvent<HTMLFormElement>) => {
@@ -120,7 +126,7 @@ export const AdminConsole: React.FC = () => {
       <div className="mx-auto max-w-7xl">
         <header className="mb-6 flex flex-col gap-4 rounded-[28px] border border-border bg-bg-surface p-5 shadow-sm md:flex-row md:items-center md:justify-between">
           <div><div className="text-xs font-black uppercase tracking-[0.2em] text-primary">David888 CRM</div><h1 className="mt-1 text-2xl font-black text-text-main">管理後台</h1></div>
-          <div className="flex items-center gap-2"><button type="button" onClick={() => void refresh()} className="inline-flex h-10 items-center gap-2 rounded-full border border-border px-4 text-sm font-bold text-text-main"><RefreshCw size={15} className={busy ? 'animate-spin' : ''} />重新整理</button><button type="button" onClick={() => void signOut(firebaseAuth)} className="inline-flex h-10 items-center gap-2 rounded-full bg-primary px-4 text-sm font-black text-white dark:text-bg-base"><LogOut size={15} />登出</button></div>
+          <div className="flex items-center gap-2"><button type="button" disabled={busy} onClick={() => void refresh()} className="inline-flex h-10 items-center gap-2 rounded-full border border-border px-4 text-sm font-bold text-text-main disabled:opacity-60"><RefreshCw size={15} className={busy ? 'animate-spin' : ''} />重新整理</button><button type="button" onClick={() => void signOut(firebaseAuth)} className="inline-flex h-10 items-center gap-2 rounded-full bg-primary px-4 text-sm font-black text-white dark:text-bg-base"><LogOut size={15} />登出</button></div>
         </header>
         {notice && <div role="status" className="mb-6 rounded-2xl border border-primary/25 bg-primary/10 px-4 py-3 text-sm font-bold text-text-main">{notice}</div>}
         <div className="grid gap-6 xl:grid-cols-[minmax(0,1fr)_420px]">

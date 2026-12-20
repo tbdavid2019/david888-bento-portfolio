@@ -230,14 +230,22 @@ export function useSwipeCategory<T extends HTMLElement = HTMLElement>({
       }
     };
 
+    const handleTouchCancel = () => {
+      isIgnored = true;
+      isLockedVertical = false;
+      isHorizontalGesture = null;
+    };
+
     targetEl.addEventListener('touchstart', handleTouchStart, { passive: true });
     targetEl.addEventListener('touchmove', handleTouchMove, { passive: true });
     targetEl.addEventListener('touchend', handleTouchEnd, { passive: true });
+    targetEl.addEventListener('touchcancel', handleTouchCancel, { passive: true });
 
     return () => {
       targetEl.removeEventListener('touchstart', handleTouchStart);
       targetEl.removeEventListener('touchmove', handleTouchMove);
       targetEl.removeEventListener('touchend', handleTouchEnd);
+      targetEl.removeEventListener('touchcancel', handleTouchCancel);
     };
   }, [enabled, containerRef]);
 
