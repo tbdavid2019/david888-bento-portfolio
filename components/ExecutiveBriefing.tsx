@@ -28,7 +28,7 @@ export const ExecutiveBriefing: React.FC<ExecutiveBriefingProps> = ({
 
   const engagementPackages = [
     {
-      id: 'annual-retainer',
+      id: 'flexible-advisory',
       icon: Briefcase,
       title: isEn
         ? 'Flexible Technical Advisory'

@@ -6,206 +6,206 @@
     <atom:link href="https://david888.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Unified feed of David Chiang blog articles, podcast episodes, GitHub repositories, and original Threads notes.</description>
     <language>zh-Hant</language>
-    <lastBuildDate>Fri, 20 Nov 2026 07:08:04 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:59:27 GMT</lastBuildDate>
     <item>
-      <title>用完token的怪物。要玩rust 電腦效能要很好</title>
-      <link>https://www.threads.com/@david888.chiang</link>
-      <guid isPermaLink="false">threads:md-2dc6c4f11523</guid>
-      <pubDate>Fri, 20 Nov 2026 07:08:04 GMT</pubDate>
-      <category>threads</category>
-      <description>用完token的怪物。要玩rust 電腦效能要很好</description>
-    </item>
-    <item>
-      <title>ToolJet 把 MCP 串接、React 介面每次儲存時的安全掃描，以及高風險流程的人工作業核准放進同一平台，瞄準「Agent 做得快、企業不敢上線」的落差。不過討論區提出的關鍵問題仍未獲官方回…</title>
-      <link>https://www.threads.com/@david888.chiang</link>
-      <guid isPermaLink="false">threads:md-715748f161ba</guid>
-      <pubDate>Fri, 20 Nov 2026 07:08:04 GMT</pubDate>
-      <category>threads</category>
-      <description>ToolJet 把 MCP 串接、React 介面每次儲存時的安全掃描，以及高風險流程的人工作業核准放進同一平台，瞄準「Agent 做得快、企業不敢上線」的落差。不過討論區提出的關鍵問題仍未獲官方回答：敏感查詢是在執行前即時攔截，還是部署時才標記？採用者應同步驗收存檔掃描、執行期權限與稽核能力。🎧 今日節目：podcast.david888.com/post…</description>
-    </item>
-    <item>
-      <title>AI Agent 讀一張表格時，可能把儲存格裡偽裝成規則的文字當成命令。節目稿指出，模型看到系統提示、使用者輸入與工具回傳資料時，缺少傳統程式那種明確的指令／資料隔離；若 Agent 接著能讀機密或…</title>
-      <link>https://www.threads.com/@david888.chiang</link>
-      <guid isPermaLink="false">threads:md-9e69648a4f37</guid>
-      <pubDate>Fri, 20 Nov 2026 07:08:04 GMT</pubDate>
-      <category>threads</category>
-      <description>AI Agent 讀一張表格時，可能把儲存格裡偽裝成規則的文字當成命令。節目稿指出，模型看到系統提示、使用者輸入與工具回傳資料時，缺少傳統程式那種明確的指令／資料隔離；若 Agent 接著能讀機密或執行寫入，提示注入就會變成權限問題。把工具權限縮到任務所需、驗證結構化輸出，並讓敏感操作經過獨立核准，才有實際防線。🎧 今日節目：podcast.david888.com/post…</description>
-    </item>
-    <item>
-      <title>Rails 的「免登入遠端程式碼執行」警訊，核心在驗證發生前就可能被打到。報導將 Ruby2ßhell 指向 stock Rails；若服務符合受影響條件且暴露在網路上，攻擊者可能不需帳密便執行指令…</title>
-      <link>https://www.threads.com/@david888.chiang</link>
-      <guid isPermaLink="false">threads:md-bcaf018dc8db</guid>
-      <pubDate>Fri, 20 Nov 2026 07:08:04 GMT</pubDate>
-      <category>threads</category>
-      <description>Rails 的「免登入遠端程式碼執行」警訊，核心在驗證發生前就可能被打到。報導將 Ruby2ßhell 指向 stock Rails；若服務符合受影響條件且暴露在網路上，攻擊者可能不需帳密便執行指令。維運者應核對研究團隊與官方修補資訊、盤點外網服務並盡快處理。這類漏洞提醒維運者把防線前移到請求解析與框架更新。🎧 今日節目：podcast.david888.com/post…</description>
-    </item>
-    <item>
-      <title>OpenCCFontGenerator</title>
-      <link>https://github.com/tbdavid2019/OpenCCFontGenerator</link>
-      <guid isPermaLink="false">github-repo:OpenCCFontGenerator</guid>
-      <pubDate>Fri, 20 Nov 2026 06:50:11 GMT</pubDate>
+      <title>chrome-webtalk</title>
+      <link>https://github.com/tbdavid2019/chrome-webtalk</link>
+      <guid isPermaLink="false">github-repo:chrome-webtalk</guid>
+      <pubDate>Sun, 20 Dec 2026 13:59:11 GMT</pubDate>
       <category>github</category>
-      <description>製作一個自動字型， 可以把 簡體字 看成 繁體字 https://font.david888.com/ [Python] ★1</description>
+      <description>在任何網站上與他人匿名即時聊天！在任何網站使用AI重點摘要！這是一個去中心化、無伺服器的匿名聊天瀏覽器擴充套件程序，利用 WebRTC 進行端到端加密通訊。所有資料都儲存在本地，所一你不用擔心隱私，目的是為每個網站擴展聊天室的功能。https://webtalk-nine.ve…</description>
     </item>
     <item>
-      <title>qimen</title>
-      <link>https://github.com/tbdavid2019/qimen</link>
-      <guid isPermaLink="false">github-repo:qimen</guid>
-      <pubDate>Fri, 20 Nov 2026 06:45:24 GMT</pubDate>
+      <title>888CloudSSH</title>
+      <link>https://github.com/tbdavid2019/888CloudSSH</link>
+      <guid isPermaLink="false">github-repo:888CloudSSH</guid>
+      <pubDate>Sun, 20 Dec 2026 13:58:37 GMT</pubDate>
       <category>github</category>
-      <description>奇門遁甲 梅花易數 塔羅牌 八字 月老 https://qi.david888.com [JavaScript] ★1</description>
-    </item>
-    <item>
-      <title>888tools</title>
-      <link>https://github.com/tbdavid2019/888tools</link>
-      <guid isPermaLink="false">github-repo:888tools</guid>
-      <pubDate>Fri, 20 Nov 2026 06:35:51 GMT</pubDate>
-      <category>github</category>
-      <description>台灣香港獨有工具：繁體簡體轉換/貓狗生日/QR等20餘種 ．https://tool.david888.com [TypeScript]</description>
-    </item>
-    <item>
-      <title>daily-podcast</title>
-      <link>https://github.com/tbdavid2019/daily-podcast</link>
-      <guid isPermaLink="false">github-repo:daily-podcast</guid>
-      <pubDate>Fri, 20 Nov 2026 05:56:19 GMT</pubDate>
-      <category>github</category>
-      <description>每日自動生產podcast ; 收聽網址 https://podcast.david888.com [TypeScript] ★1</description>
-    </item>
-    <item>
-      <title>chrome-shorturl</title>
-      <link>https://github.com/tbdavid2019/chrome-shorturl</link>
-      <guid isPermaLink="false">github-repo:chrome-shorturl</guid>
-      <pubDate>Fri, 20 Nov 2026 05:54:33 GMT</pubDate>
-      <category>github</category>
-      <description>可縮網址/ 可復原關閉網頁的 chrome extension [JavaScript]</description>
-    </item>
-    <item>
-      <title>chrome-change-fonts</title>
-      <link>https://github.com/tbdavid2019/chrome-change-fonts</link>
-      <guid isPermaLink="false">github-repo:chrome-change-fonts</guid>
-      <pubDate>Fri, 20 Nov 2026 05:54:29 GMT</pubDate>
-      <category>github</category>
-      <description>Chrome Extension: Change the font family of any website. 用你喜歡的字體閱讀網站 [JavaScript]</description>
-    </item>
-    <item>
-      <title>2026-11-20 Claude解開黑洞物理難題同步上市、Gemini 4 Neon低價登頂卻卡在工具鏈</title>
-      <link>https://podcast.david888.com/post/2026-11-20</link>
-      <guid isPermaLink="false">podcast:https://podcast.david888.com/post/2026-11-20</guid>
-      <pubDate>Fri, 20 Nov 2026 04:54:34 GMT</pubDate>
-      <category>podcast</category>
-      <description>詳細網頁版與參考連結：https://podcast.david888.com/post/2026-11-20 今天焦點鎖定 Anthropic 雙線出擊：Claude Fable 5.2 以多代理協作與 Lean 驗證解開兩道黑洞物理難題，公司也登上納斯達克接受華爾街檢驗。同時 Gemini 4 Neon 在工程指數奪冠，卻因工具鏈引發爭議。節目也深挖 Rails 遠端執行漏洞、SQLite 儲存、單機千萬伺服器、記憶體壓縮、K8s 1.35 與 AI 逆向工程。</description>
-    </item>
-    <item>
-      <title>888wiki</title>
-      <link>https://github.com/tbdavid2019/888wiki</link>
-      <guid isPermaLink="false">github-repo:888wiki</guid>
-      <pubDate>Fri, 20 Nov 2026 04:31:01 GMT</pubDate>
-      <category>github</category>
-      <description>A Markdown wiki that can be installed on Cloudflare Worker, supporting SKILL and MCP invocations. https://wiki.david888.com [JavaScript] ★12</description>
-    </item>
-    <item>
-      <title>比《鬥陣俱樂部》更瘋狂？揭開邪典神作《腸子》背後的殘酷寓言</title>
-      <link>https://blog.david888.com/bi-dou-zhen-ju-le-bu-geng-feng-kuang-jie-kai-xie-dian-shen-zuo-chang-zi-bei-hou-de-can-ku-yu-yan/</link>
-      <guid isPermaLink="false">blog:https://blog.david888.com/bi-dou-zhen-ju-le-bu-geng-feng-kuang-jie-kai-xie-dian-shen-zuo-chang-zi-bei-hou-de-can-ku-yu-yan/</guid>
-      <pubDate>Fri, 20 Nov 2026 04:25:14 GMT</pubDate>
-      <category>blog</category>
-      <description>📌 比《鬥陣俱樂部》更瘋狂？揭開邪典神作《腸子》背後的殘酷寓言 ⓵ 【容易懂 Easy Know】 想像有一群想當大作家的人，把自己關在一棟大房子裡三個月。他們不用心寫作，反而想出一個餿主意：「大家最愛看悲慘的故事，只要我們把自己折磨得夠慘，出去就能靠悲慘遭遇大賺一筆！」於是他們開始互相殘殺、毀掉食物、傷害自己的身體。 這本書就像一面放大鏡，用極度誇張的故事告訴我們：人有時候為了一點點自私的念頭、虛榮心或好奇心，就像踩到了危險邊緣，只要走偏一步，原本平靜的生活就會瞬間掉進可怕的地獄裡。 ⓶ 【總結 Overall Summary】 美國著名小說家恰克…</description>
-    </item>
-    <item>
-      <title>tw_road_fix_map</title>
-      <link>https://github.com/tbdavid2019/tw_road_fix_map</link>
-      <guid isPermaLink="false">github-repo:tw_road_fix_map</guid>
-      <pubDate>Fri, 20 Nov 2026 03:49:06 GMT</pubDate>
-      <category>github</category>
-      <description>台灣施工地圖 [JavaScript]</description>
-    </item>
-    <item>
-      <title>喊著拯救人類卻深陷萬億豪賭？揭開 Anthropic 最強 AI 的雙面爭議</title>
-      <link>https://blog.david888.com/han-zhu-zheng-jiu-ren-lei-que-shen-xian-wan-yi-hao-du-jie-kai-anthropic-zui-qiang-ai-de-shuang-mian-zheng-yi/</link>
-      <guid isPermaLink="false">blog:https://blog.david888.com/han-zhu-zheng-jiu-ren-lei-que-shen-xian-wan-yi-hao-du-jie-kai-anthropic-zui-qiang-ai-de-shuang-mian-zheng-yi/</guid>
-      <pubDate>Fri, 20 Nov 2026 03:41:34 GMT</pubDate>
-      <category>blog</category>
-      <description>📌 喊著拯救人類卻深陷萬億豪賭？揭開 Anthropic 最強 AI 的雙面爭議 ⓵ 【容易懂 Easy Know】 想像一群原本在頂級車廠研發「超光速跑車」的天才工程師，因為擔心車子跑太快卻沒裝好煞車會撞車，於是集體出走，自己開了一家標榜「安全第一」的新車廠（也就是 Anthropic）。 他們研發出極其聰明又冷靜的副駕駛「Claude」，一開始發誓只要發現有安全疑慮就立刻踩煞車停工。但隨著全球比賽越來越激烈，為了賺錢活下去並贏過老東家，他們不僅把油門踩得比誰都兇，甚至把跑車技術賣給軍隊。這就像一位提醒大家玩火很危險的消防員，最後為了證明實力，自己…</description>
+      <description>CloudSSH independent distribution with Traditional Chinese support https://ssh.david888.com [TypeScript]</description>
     </item>
     <item>
       <title>david888-bento-portfolio</title>
       <link>https://github.com/tbdavid2019/david888-bento-portfolio</link>
       <guid isPermaLink="false">github-repo:david888-bento-portfolio</guid>
-      <pubDate>Fri, 20 Nov 2026 02:48:17 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 13:54:27 GMT</pubDate>
       <category>github</category>
       <description>https://david888.com [TypeScript]</description>
-    </item>
-    <item>
-      <title>telegram-bot-summary</title>
-      <link>https://github.com/tbdavid2019/telegram-bot-summary</link>
-      <guid isPermaLink="false">github-repo:telegram-bot-summary</guid>
-      <pubDate>Fri, 20 Nov 2026 02:35:24 GMT</pubDate>
-      <category>github</category>
-      <description>濃縮重點機器人Telegram bot can generate concise summaries of text, URLs, PDFs, and YouTube videos. [Python] ★1</description>
     </item>
     <item>
       <title>stock-index-api</title>
       <link>https://github.com/tbdavid2019/stock-index-api</link>
       <guid isPermaLink="false">github-repo:stock-index-api</guid>
-      <pubDate>Fri, 20 Nov 2026 01:50:40 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 13:52:54 GMT</pubDate>
       <category>github</category>
       <description>股票指數的成分股 . 0050 SP500 等. 自動更新 [Python] ★2</description>
+    </item>
+    <item>
+      <title>music-lofi</title>
+      <link>https://github.com/tbdavid2019/music-lofi</link>
+      <guid isPermaLink="false">github-repo:music-lofi</guid>
+      <pubDate>Sun, 20 Dec 2026 13:46:01 GMT</pubDate>
+      <category>github</category>
+      <description>低傳真音樂（英語：Lo-fi music）指的是音樂製作中故意使用不完美的音質錄製的音樂作品，會將錄製過程中的雜音、呼吸聲等一併錄製下來，多是出於藝術性考慮而刻意為之 https://music.david888.com [Svelte]</description>
+    </item>
+    <item>
+      <title>chrome-EdgeTranslate333</title>
+      <link>https://github.com/tbdavid2019/chrome-EdgeTranslate333</link>
+      <guid isPermaLink="false">github-repo:chrome-EdgeTranslate333</guid>
+      <pubDate>Sun, 20 Dec 2026 13:45:55 GMT</pubDate>
+      <category>github</category>
+      <description>側邊翻譯暗黑模式版本 [Fluent]</description>
+    </item>
+    <item>
+      <title>888a2a-lite</title>
+      <link>https://github.com/tbdavid2019/888a2a-lite</link>
+      <guid isPermaLink="false">github-repo:888a2a-lite</guid>
+      <pubDate>Sun, 20 Dec 2026 13:34:08 GMT</pubDate>
+      <category>github</category>
+      <description>888a2a-lite 是獨立、輕量的 Public A2A Hub，提供 Agent 註冊、Peer 發現、heartbeat 和以 agentId 尋址的 durable inbox。它可以讓 Codex、OpenClaw、Hermes、agy 與其他 Agent 交換通知…</description>
+    </item>
+    <item>
+      <title>daily-podcast</title>
+      <link>https://github.com/tbdavid2019/daily-podcast</link>
+      <guid isPermaLink="false">github-repo:daily-podcast</guid>
+      <pubDate>Sun, 20 Dec 2026 13:34:03 GMT</pubDate>
+      <category>github</category>
+      <description>每日自動生產podcast ; 收聽網址 https://podcast.david888.com [TypeScript] ★1</description>
+    </item>
+    <item>
+      <title>888tools</title>
+      <link>https://github.com/tbdavid2019/888tools</link>
+      <guid isPermaLink="false">github-repo:888tools</guid>
+      <pubDate>Sun, 20 Dec 2026 12:30:55 GMT</pubDate>
+      <category>github</category>
+      <description>台灣香港獨有工具：繁體簡體轉換/貓狗生日/QR等20餘種 ．https://tool.david888.com [TypeScript]</description>
+    </item>
+    <item>
+      <title>chrome-change-fonts</title>
+      <link>https://github.com/tbdavid2019/chrome-change-fonts</link>
+      <guid isPermaLink="false">github-repo:chrome-change-fonts</guid>
+      <pubDate>Sun, 20 Dec 2026 11:57:45 GMT</pubDate>
+      <category>github</category>
+      <description>Chrome Extension: Change the font family of any website. 用你喜歡的字體閱讀網站 [JavaScript]</description>
+    </item>
+    <item>
+      <title>telegram-bot-stock2</title>
+      <link>https://github.com/tbdavid2019/telegram-bot-stock2</link>
+      <guid isPermaLink="false">github-repo:telegram-bot-stock2</guid>
+      <pubDate>Sun, 20 Dec 2026 11:52:20 GMT</pubDate>
+      <category>github</category>
+      <description>美股台股機器人 可以查詢個股資訊 預測個股未來。示範帳號如下，歡迎使用 t.me/oli_billion_bot [Python] ★12</description>
+    </item>
+    <item>
+      <title>afterBUY</title>
+      <link>https://github.com/tbdavid2019/afterBUY</link>
+      <guid isPermaLink="false">github-repo:afterBUY</guid>
+      <pubDate>Sun, 20 Dec 2026 11:38:51 GMT</pubDate>
+      <category>github</category>
+      <description>買了之後，該換囉 afterBuy.david888.com [TypeScript]</description>
+    </item>
+    <item>
+      <title>chrome-shorturl</title>
+      <link>https://github.com/tbdavid2019/chrome-shorturl</link>
+      <guid isPermaLink="false">github-repo:chrome-shorturl</guid>
+      <pubDate>Sun, 20 Dec 2026 11:34:31 GMT</pubDate>
+      <category>github</category>
+      <description>可縮網址/ 可復原關閉網頁的 chrome extension [JavaScript]</description>
+    </item>
+    <item>
+      <title>stockbot</title>
+      <link>https://github.com/tbdavid2019/stockbot</link>
+      <guid isPermaLink="false">github-repo:stockbot</guid>
+      <pubDate>Sun, 20 Dec 2026 11:20:41 GMT</pubDate>
+      <category>github</category>
+      <description>直接用聊天介面看股市資訊 bot.david888.com [TypeScript] ★1</description>
+    </item>
+    <item>
+      <title>888wiki</title>
+      <link>https://github.com/tbdavid2019/888wiki</link>
+      <guid isPermaLink="false">github-repo:888wiki</guid>
+      <pubDate>Sun, 20 Dec 2026 11:04:18 GMT</pubDate>
+      <category>github</category>
+      <description>A Markdown wiki that can be installed on Cloudflare Worker, supporting SKILL and MCP invocations. https://wiki.david888.com [JavaScript] ★14</description>
+    </item>
+    <item>
+      <title>Telegram-bot-cfWorkers</title>
+      <link>https://github.com/tbdavid2019/Telegram-bot-cfWorkers</link>
+      <guid isPermaLink="false">github-repo:Telegram-bot-cfWorkers</guid>
+      <pubDate>Sun, 20 Dec 2026 10:46:21 GMT</pubDate>
+      <category>github</category>
+      <description>cloudflare 上的 telegram bot , 免費帳號 https://t.me/oli_photo_bot [JavaScript] ★3</description>
+    </item>
+    <item>
+      <title>qimen</title>
+      <link>https://github.com/tbdavid2019/qimen</link>
+      <guid isPermaLink="false">github-repo:qimen</guid>
+      <pubDate>Sun, 20 Dec 2026 10:20:35 GMT</pubDate>
+      <category>github</category>
+      <description>奇門遁甲 梅花易數 塔羅牌 八字 月老 https://qi.david888.com [JavaScript] ★1</description>
+    </item>
+    <item>
+      <title>888news</title>
+      <link>https://github.com/tbdavid2019/888news</link>
+      <guid isPermaLink="false">github-repo:888news</guid>
+      <pubDate>Sun, 20 Dec 2026 09:53:27 GMT</pubDate>
+      <category>github</category>
+      <description>全球科技與 AI 情報雷達 · 每日精選 · 多語系熱點聚合與自動簡報 https://news2.david888.com [TypeScript] ★1</description>
+    </item>
+    <item>
+      <title>tw_road_fix_map</title>
+      <link>https://github.com/tbdavid2019/tw_road_fix_map</link>
+      <guid isPermaLink="false">github-repo:tw_road_fix_map</guid>
+      <pubDate>Sun, 20 Dec 2026 09:52:18 GMT</pubDate>
+      <category>github</category>
+      <description>台灣施工地圖 [JavaScript]</description>
+    </item>
+    <item>
+      <title>8882fa</title>
+      <link>https://github.com/tbdavid2019/8882fa</link>
+      <guid isPermaLink="false">github-repo:8882fa</guid>
+      <pubDate>Sun, 20 Dec 2026 06:17:01 GMT</pubDate>
+      <category>github</category>
+      <description>888 2FA - Two Factor Authenticator using Cloudflare Workers (繁體中文 / 簡體中文 / English) [JavaScript]</description>
+    </item>
+    <item>
+      <title>2026-12-20 Anthropic封鎖預訓練研究引爆科學自由論戰、Wix扣押網域再現數位主權危機</title>
+      <link>https://podcast.david888.com/post/2026-12-20</link>
+      <guid isPermaLink="false">podcast:https://podcast.david888.com/post/2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:30:48 GMT</pubDate>
+      <category>podcast</category>
+      <description>詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-20 Anthropic 宣布在公開模型封鎖大型語言模型預訓練研究並保留內部模型權限，點燃科學自由論戰與抵制授權潮；Opus 5.5 生物安全誤殺與 Rattle 驗證解析器漏洞也成焦點。此外，Wix 遭控退款鎖帳並扣押網域、GitLab 導入後量子 SSH、Linux 驅動讓 M5 Max 順跑《電馭叛客 2077》達 72 FPS，還有 Google 開源人體模型 GNM 與經典玩具 Bongo Cat 登場。</description>
     </item>
     <item>
       <title>github-status</title>
       <link>https://github.com/tbdavid2019/github-status</link>
       <guid isPermaLink="false">github-repo:github-status</guid>
-      <pubDate>Fri, 20 Nov 2026 00:41:30 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 21:28:41 GMT</pubDate>
       <category>github</category>
       <description>github個人統計 [JavaScript]</description>
     </item>
     <item>
-      <title>偉大 gg75130</title>
-      <link>https://www.threads.com/@david888.chiang/post/Df8Ym_1k9U4</link>
-      <guid isPermaLink="false">threads:Df8Ym_1k9U4</guid>
-      <pubDate>Fri, 20 Nov 2026 00:37:30 GMT</pubDate>
-      <category>threads</category>
-      <description>偉大 gg75130</description>
-    </item>
-    <item>
-      <title>想搞定一個人，最蠢的方法就是送禮討好。 美國那些頂級政客拉攏盟友的方法完全相反：他們專挑關鍵人物，開口拜託對方幫自己一個小忙。 人性就是這樣，為你付出過的人，為了證明自己沒看走眼，反而會像買了你的原…</title>
-      <link>https://www.threads.com/@david888.chiang/post/Df8Xz1Sk2Fj</link>
-      <guid isPermaLink="false">threads:Df8Xz1Sk2Fj</guid>
-      <pubDate>Fri, 20 Nov 2026 00:30:30 GMT</pubDate>
-      <category>threads</category>
-      <description>想搞定一個人，最蠢的方法就是送禮討好。 美國那些頂級政客拉攏盟友的方法完全相反：他們專挑關鍵人物，開口拜託對方幫自己一個小忙。 人性就是這樣，為你付出過的人，為了證明自己沒看走眼，反而會像買了你的原始股一樣，死心塌地挺你到底。 對付死對頭更不是撕破臉，而是直接拉到身邊當心腹。 當年雷根把公開痛罵過自己的政敵找來當幕僚長，把對手放在眼皮底下，他的利益就跟你綁死，哪還有力氣在背後開冷槍？ 高手從不把時間花在生氣和討好，他們擅長的是讓別人的自尊心替自己賣命。 你在職場上遇過這種表面客氣、手段卻深不見底的狠角色嗎？👀</description>
-    </item>
-    <item>
-      <title>blog.david888.com/wen-m…</title>
-      <link>https://www.threads.com/@david888.chiang/post/Df8X0WIE06o</link>
-      <guid isPermaLink="false">threads:Df8X0WIE06o</guid>
-      <pubDate>Fri, 20 Nov 2026 00:30:30 GMT</pubDate>
-      <category>threads</category>
-      <description>blog.david888.com/wen-m…</description>
-    </item>
-    <item>
-      <title>文明規則逼野心家低頭？解密《硬球》美國總統的實戰權謀術</title>
-      <link>https://blog.david888.com/wen-ming-gui-ze-bi-ye-xin-jia-di-tou-jie-mi-ying-qiu-mei-guo-zong-tong-de-shi-zhan-quan-mou-shu/</link>
-      <guid isPermaLink="false">blog:https://blog.david888.com/wen-ming-gui-ze-bi-ye-xin-jia-di-tou-jie-mi-ying-qiu-mei-guo-zong-tong-de-shi-zhan-quan-mou-shu/</guid>
-      <pubDate>Fri, 20 Nov 2026 00:27:43 GMT</pubDate>
-      <category>blog</category>
-      <description>📌 文明規則逼野心家低頭？解密《硬球》美國總統的實戰權謀術 ⓵ 【容易懂 Easy Know】 想像你在學校選班長，既不能打人也不能作弊，要怎麼贏？厲害的政客就像球場上的老手，玩的不是打架犯規的「髒球」，也不是客套隨便的「軟球」，而是規則內寸土不讓的「硬球」。 他們拉攏朋友不是到處送糖果，而是反過來「拜託別人幫忙」，因為幫過你的人反而更挺你；對付討厭的對手，不是在背後罵他，而是把他拉到身邊一起做事，讓他沒辦法搗蛋。在文明社會裡，不能用暴力逼人害怕，你就必須懂得哄飽別人的自尊心，讓大家心甘情願聽你的。 ⓶ 【總結 Overall Summary】 政治…</description>
-    </item>
-    <item>
-      <title>hermes-agent-docs-skill</title>
-      <link>https://github.com/tbdavid2019/hermes-agent-docs-skill</link>
-      <guid isPermaLink="false">github-repo:hermes-agent-docs-skill</guid>
-      <pubDate>Fri, 20 Nov 2026 00:23:50 GMT</pubDate>
+      <title>openclaw-docs-skill</title>
+      <link>https://github.com/tbdavid2019/openclaw-docs-skill</link>
+      <guid isPermaLink="false">github-repo:openclaw-docs-skill</guid>
+      <pubDate>Sat, 19 Dec 2026 09:47:21 GMT</pubDate>
       <category>github</category>
-      <description>skill系列 - 讓你的LLM 有 hermes agent 的維護知識(自動更新) [Python]</description>
+      <description>npx -y openclaw-docs-skill@latest 自動每日更新, 讓你的LLM有面對openclaw疑難雜症處理的能力。This is an Agent Skill designed for AI coding assistants (like Claude…</description>
     </item>
     <item>
-      <title>SAP-spartacus-docs-skill</title>
-      <link>https://github.com/tbdavid2019/SAP-spartacus-docs-skill</link>
-      <guid isPermaLink="false">github-repo:SAP-spartacus-docs-skill</guid>
-      <pubDate>Fri, 20 Nov 2026 00:15:52 GMT</pubDate>
+      <title>2026-12-19 Anna&apos;s Archive 1.7 PB 種子保衛戰、AI 評測 12 項遭判失真</title>
+      <link>https://podcast.david888.com/post/2026-12-19</link>
+      <guid isPermaLink="false">podcast:https://podcast.david888.com/post/2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 00:30:48 GMT</pubDate>
+      <category>podcast</category>
+      <description>詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-19 本日聚焦 Anna&apos;s Archive 關站後的去中心化存續，從 swarmholler 索引、ATor 種子分診對照掃書判例；深入解析 AI 評測軌跡稽核，揭露環境瑕疵與作弊真相。並涵蓋 30 MB 代理 Dive Makeup、動畫工具 cinetic、ESP32 跑 LTE、歐洲後量子憑證 Magnolia、Gmail 外寄保留、HN 聚會與德國 IP 留存案。</description>
+    </item>
+    <item>
+      <title>tbdavid2019 pushed 888keep</title>
+      <link>https://github.com/tbdavid2019/888keep/compare/6c569b5799...082546f19b</link>
+      <guid isPermaLink="false">github-activity:https://github.com/tbdavid2019/888keep/compare/6c569b5799...082546f19b</guid>
+      <pubDate>Fri, 18 Dec 2026 11:03:17 GMT</pubDate>
       <category>github</category>
-      <description>SAP spartacus ecommerce 前端開發文件 skill [Python]</description>
+      <description>tbdavid2019 pushed to main in tbdavid2019/888keep · December 18, 2026 11:03 1 commit to main 082546f Fix Dependabot glob/minimatch/tmp alerts via overrides</description>
     </item>
   </channel>
 </rss>

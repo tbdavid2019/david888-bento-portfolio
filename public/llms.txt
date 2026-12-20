@@ -1,6 +1,6 @@
 # David Chiang (David888) - CTO & Technical Advisor Portfolio
 
-> 讓技術投資產生商業回報，讓研發組織支撐企業成長。 / Turning Technology Investments into Business Returns; Empowering Engineering Organizations to Drive Enterprise Growth. A CTO & Technical Advisor specializing in enterprise architecture, legacy refactoring, and business value creation.
+> 讓技術真正解決問題，不亂燒錢、也不亂走彎路。 / Build technology that actually solves problems—without wasting budget or time.. A CTO & Technical Advisor specializing in enterprise architecture, legacy refactoring, and business value creation.
 
 David Chiang (David888) is a CTO and Technical Advisor with 10+ years of enterprise engineering leadership.
 Specializing in technical due diligence, enterprise platform architecture, cross-system data integration, AI/LLM integration, Chrome extensions, Telegram & LINE bots, and developer tools.
@@ -27,9 +27,9 @@ Specializing in technical due diligence, enterprise platform architecture, cross
 
 ## Core Expertise & Advisory Services
 
-- Technical Due Diligence & Architecture Audits: Independent technical evaluation for investors, boards, and founders, diagnosing tangled information flows, multi-channel integrations (banking, promos, logistics), single points of failure (SPOF), and compute waste.
-- Untangling Complex Architectures & Open-Source Thrift: Auditing sprawling legacy systems, untangling spaghetti business logic without downtime, eliminating SPOF with resilient fallbacks, and diagnosing bottlenecks with methodical ablation analysis.
-- AI Applications & Workflow Automation: Building customized LLM tools, agentic systems, Chrome extensions, and bot workflows.
+- Flexible Technical Advisory: One-off reviews, monthly/quarterly retainers, project accompaniment, or long-term partnerships—domain-agnostic (enterprise systems, AI, embodied AI, and emerging technologies).
+- CTO / VP of Engineering (Any Team Size): Building engineering workflows from 0 to 1 for lean teams, backed by hands-on experience leading up to 100+ people across regions.
+- System Health Check & Tech Assessment (incl. Tech DD): Plain-language review of architecture, code quality, security settings, bottlenecks, and SPOF.
 
 ## Latest Updates
 
@@ -40,11 +40,11 @@ Specializing in technical due diligence, enterprise platform architecture, cross
 
 ## Ways to Work & Executive Advisory
 
-- [Executive Advisory & CTO Dossier / 合作方式與高階技術顧問完整實績](https://david888.com/executive): 讓技術投資產生商業回報，讓研發組織支撐企業成長。百人團隊帶得動，複雜系統搞得定，商業問題講得清；管得住成本、控制得了風險，兼具大型研發組織管理經驗與技術深度，能在企業面臨重大技術決策時做出判斷並負責落地。
-- [Annual Technical Advisor / 年度企業技術顧問 (12-Month Retainer)](https://david888.com/executive): 適合需要系統重構、跨系統整合、整理技術債或擴編團隊的企業。依約定頻率參與架構檢視與技術決策、規劃電商與 CRM/ERP 串接、檢討雲端成本並培訓技術主管。
-- [CTO & VP of Engineering / 技術長與研發管理](https://david888.com/executive): 跨國企業、上市櫃公司、零售電商或科技公司全職技術管理職缺。負責技術戰略、100+ 人工程團隊管理、核心商務平台改版與交付穩定度。
-- [Technical Due Diligence & System Review / 技術盡職調查與系統診斷](https://david888.com/executive): 為投資人與企業提供投資併購前第三方技術評估（架構、程式碼品質、資安規範）；或針對疊床架屋的毛線團資訊流、多方渠道串接摩擦（銀行/金流/優惠/物流）與單點故障風險進行全面盤查，提供精準消融診斷與開源節流方案。
-- [A CTO's 5 Commitments / 一個 CTO 的 5 大承諾](https://david888.com/commitments): 戰略判斷（商業導向拒絕盲目追新）、商業回報（算清 ROI 嚴控成本與冗餘浪費）、組織領導（百人團隊與跨國 Vendor 帶得動）、風險承擔（關鍵時刻敢負全責掌控大局消除 SPOF）、執行落地（穿透底層負責把決策做出來）。
+- [Executive Advisory & CTO Dossier / 合作方式與經歷](https://david888.com/executive): 不限團隊規模、合作週期或技術領域（軟體系統、AI 到具身智能皆可談）；小團隊可從 0 到 1 建流程，也帶過最高 100+ 人跨區團隊。
+- [Flexible Technical Advisory / 彈性技術顧問合作](https://david888.com/executive): 單次諮詢、按月／按季或專案配合皆可，協助架構檢視、技術選型、雲端成本控管與招募。
+- [CTO & VP of Engineering / 技術長與研發主管](https://david888.com/executive): 不限團隊規模與領域，協助從 0 到 1 建流程或帶領跨區研發團隊，關鍵問題直接進場解掉。
+- [System Health Check & Tech Assessment / 系統體檢與技術風險評估](https://david888.com/executive): 約 1–2 週交付白話報告，看清架構、程式碼品質、資安風險、技術債與單點故障（亦適用投資前 Tech DD）。
+- [5 Working Principles / 5 個做事原則](https://david888.com/commitments): 選對方向不盲目追新、算清成本、團隊大小都能帶、遇到問題直接進場不甩鍋、講完要能做出來。
 
 ## Finance, Quant & Metaphysics Systems
 
@@ -90,11 +90,11 @@ Specializing in technical due diligence, enterprise platform architecture, cross
 - [Telegram: Oli家 古靈 Gemini](https://t.me/oli_photo_bot)
 - [Telegram: 小截圖 Screenshot](https://t.me/oli_img_bot)
 - [小濃縮 (Quick Summary & Chat) 333 (Quick Summary & Chat 333)](https://chromewebstore.google.com/detail/%E5%B0%8F%E6%BF%83%E7%B8%AE-quick-summary/ilgegilcecmgnomacgjiklmhfgioekof): 瀏覽器 AI 網頁摘要工具。支援串接 Gemini、ChatGPT、Groq 與自訂 BaseURL，可一鍵產生網頁與 YouTube 影片摘要。
-- [Tab-Word-Deck 333 分頁學單字 (Tab-Word-Deck 333)](https://chromewebstore.google.com/detail/random-gre-word-%E9%9A%A8%E6%A9%9F%E5%96%AE%E5%AD%97%E8%A4%87%E7%BF%92%E5%99%A8/mpbkdjjihhjjhmlnchkbpgfclhhdblap?hl=zh-TW&utm_source=ext_sidebar): 每次開啟瀏覽器新分頁時自動顯示英文單字卡，內建多種字庫、發音與例句複習功能。
+- [Tab-Word-Deck 333 分頁學單字](https://chromewebstore.google.com/detail/random-gre-word-%E9%9A%A8%E6%A9%9F%E5%96%AE%E5%AD%97%E8%A4%87%E7%BF%92%E5%99%A8/mpbkdjjihhjjhmlnchkbpgfclhhdblap?hl=zh-TW&utm_source=ext_sidebar): 每次開啟瀏覽器新分頁時自動顯示英文單字卡，內建多種字庫、發音與例句複習功能。
 - [LINE 小濃縮](https://line.me/R/ti/p/@032trcev?from=page&liff.referrer=https%3A%2F%2Fblog.david888.com%2F&accountId=032trcev)
-- [Website Font Changer 333 改字體 (Website Font Changer 333)](https://chromewebstore.google.com/detail/%E6%94%B9%E5%AD%97%E9%AB%94-font-changer/ilmdkfomedcdolkiiagifgmgohahlmoi?authuser=0&hl=zh-TW): 網頁字體替換工具。可將任意網站的字體替換為使用者指定的系統字體，改善長文閱讀體驗。
+- [Website Font Changer 333 改字體](https://chromewebstore.google.com/detail/%E6%94%B9%E5%AD%97%E9%AB%94-font-changer/ilmdkfomedcdolkiiagifgmgohahlmoi?authuser=0&hl=zh-TW): 網頁字體替換工具。可將任意網站的字體替換為使用者指定的系統字體，改善長文閱讀體驗。
 - [側邊翻譯 333 (Side Translation 333)](https://chromewebstore.google.com/detail/%E5%81%B4%E9%82%8A%E7%BF%BB%E8%AD%AF-333/odidpbpeokeiedljjcoppibifgnifmpg): 提供側邊欄介面的網頁翻譯工具，方便在瀏覽外文網站時左右對照原文與譯文。
-- [WebTalk 333 - Chat and Summarize on any website. (WebTalk 333 - Chat and Summarize on any website)](https://chromewebstore.google.com/detail/webtalk-chat-with-friends/hhhdloelamldfadfobnhdhpfmbbdppdb?authuser=0&hl=zh-TW&pli=1): 結合網頁摘要與 WebRTC P2P 即時聊天功能的擴充套件，可在同一個網頁上整理重點並與其他人即時討論。
+- [WebTalk 333 - Chat and Summarize on any website.](https://chromewebstore.google.com/detail/webtalk-chat-with-friends/hhhdloelamldfadfobnhdhpfmbbdppdb?authuser=0&hl=zh-TW&pli=1): 結合網頁摘要與 WebRTC P2P 即時聊天功能的擴充套件，可在同一個網頁上整理重點並與其他人即時討論。
 - [888box 檔案中心 (888box File Center)](https://box.david888.com/): 開源的類 Dropbox 雲端儲存與檔案管理中心。
 - [2MD 快速閱讀、OCR 表格重建與個資去識別化引擎 (2MD — Fast Web/Doc Reader, PP-OCRv4 Table Reconstruction & PII Shield)](https://2md.aiurl.tw/): 全功能 AI 內容解析與隱私護盾：將網頁、Office/PDF 文件、高解析圖片表格（PP-OCRv4）與即時搜尋轉為乾淨 GFM Markdown 或 JSON，內建 15 類台灣與國際個資去識別化。
 - [WebTalk 333](https://webtalk-nine.vercel.app/): 多人即時交流工具，讓同一網站的訪客一起討論、一起看內容。支援聊天與 AI 摘要，可直接嵌入網站，無需自行架設後端。

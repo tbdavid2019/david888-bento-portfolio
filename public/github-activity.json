@@ -1,37 +1,37 @@
 {
   "entries": [
     {
-      "title": "tbdavid2019 pushed 888news",
-      "url": "https://github.com/tbdavid2019/888news/compare/6d8f2c43df...bae8912100",
-      "updated": "2026-11-18 13:32:25 UTC",
-      "summary": "tbdavid2019 pushed to main in tbdavid2019/888news · November 18, 2026 13:32 1 commit to main bae8912 chore(editorial): clean up dead hints, add podcast capability &amp; promp…"
+      "title": "tbdavid2019 pushed 888keep",
+      "url": "https://github.com/tbdavid2019/888keep/compare/6c569b5799...082546f19b",
+      "updated": "2026-12-18 11:03:17 UTC",
+      "summary": "tbdavid2019 pushed to main in tbdavid2019/888keep · December 18, 2026 11:03 1 commit to main 082546f Fix Dependabot glob/minimatch/tmp alerts via overrides"
     },
     {
-      "title": "tbdavid2019 pushed stock-underdog-ml",
-      "url": "https://github.com/tbdavid2019/stock-underdog-ml/compare/9a3d4df075...564fb1eab9",
-      "updated": "2026-11-18 09:08:02 UTC",
-      "summary": "tbdavid2019 pushed to main in tbdavid2019/stock-underdog-ml · November 18, 2026 09:08 1 commit to main 564fb1e fix(npm): normalize bin path and executable mode for 888-stock-quant"
+      "title": "tbdavid2019 pushed webtalk",
+      "url": "https://github.com/tbdavid2019/webtalk/compare/0484696eea...26b9947daa",
+      "updated": "2026-12-18 03:19:06 UTC",
+      "summary": "tbdavid2019 pushed to main in tbdavid2019/webtalk · December 18, 2026 03:19 1 commit to main 26b9947 fix(deps): bump vite to 7.3.8 for Dependabot"
     },
     {
-      "title": "tbdavid2019 pushed 888news",
-      "url": "https://github.com/tbdavid2019/888news/compare/522e484350...a437105cec",
-      "updated": "2026-11-18 13:15:21 UTC",
-      "summary": "tbdavid2019 pushed to main in tbdavid2019/888news · November 18, 2026 13:15 1 commit to main a437105 fix(editorial,embeddings): address Codex review findings (fail-closed…"
+      "title": "tbdavid2019 pushed 888keep",
+      "url": "https://github.com/tbdavid2019/888keep/compare/9d1156040b...b1306f3df5",
+      "updated": "2026-12-18 10:22:37 UTC",
+      "summary": "tbdavid2019 pushed to main in tbdavid2019/888keep · December 18, 2026 10:22 1 commit to main b1306f3 Add Cloudflare Worker self-host deployment (888keep)"
     },
     {
-      "title": "tbdavid2019 pushed 888a2a-lite",
-      "url": "https://github.com/tbdavid2019/888a2a-lite/compare/d886013b89...3f2fce6f80",
-      "updated": "2026-11-18 08:11:02 UTC",
-      "summary": "tbdavid2019 pushed to main in tbdavid2019/888a2a-lite · November 18, 2026 08:11 1 commit to main 3f2fce6 fix(admin): support immediate offline-agent and empty-circle pruning …"
+      "title": "tbdavid2019 pushed newsnow",
+      "url": "https://github.com/tbdavid2019/newsnow/compare/19e53aedf2...111aedb06f",
+      "updated": "2026-12-18 06:22:02 UTC",
+      "summary": "tbdavid2019 pushed to main in tbdavid2019/newsnow · December 18, 2026 06:22 1 commit to main 111aedb fix(dnd): update preserveOffsetOnSource import for @atlaskit/pragmati…"
     },
     {
-      "title": "tbdavid2019 pushed 888a2a-lite",
-      "url": "https://github.com/tbdavid2019/888a2a-lite/compare/42845621d8...4a00c6f73b",
-      "updated": "2026-11-18 07:48:40 UTC",
-      "summary": "tbdavid2019 pushed to main in tbdavid2019/888a2a-lite · November 18, 2026 07:48 1 commit to main 4a00c6f feat(ui): modernize modals, drawer inert isolation, dark contrast, an…"
+      "title": "tbdavid2019 pushed fe-3d-particles",
+      "url": "https://github.com/tbdavid2019/fe-3d-particles/compare/e2ffa1c98f...d8a0506577",
+      "updated": "2026-12-18 03:15:46 UTC",
+      "summary": "tbdavid2019 pushed to main in tbdavid2019/fe-3d-particles · December 18, 2026 03:15 1 commit to main d8a0506 fix(deps): bump vite to 7.3.8 for Dependabot"
     }
   ],
-  "lastSyncedAt": "2026-11-20T07:08:04.498Z",
+  "lastSyncedAt": "2026-12-20T13:59:27.482Z",
   "syncStatus": "ok",
   "excludedRepositories": [
     "david888-bento-portfolio"

@@ -18,7 +18,7 @@ interface ProfileIntroductionProps {
 }
 
 /**
- * Big Eye-Catching Executive Seal Logo (5 大承諾官方品質信賴標章)
+ * 5 個做事原則標章 SVG (5 Working Principles Seal)
  */
 const ExecutiveCommitmentSeal: React.FC<{ locale: Locale }> = ({ locale }) => {
   return (
@@ -36,7 +36,7 @@ const ExecutiveCommitmentSeal: React.FC<{ locale: Locale }> = ({ locale }) => {
         className="relative h-20 w-20 sm:h-24 sm:w-24 drop-shadow-[0_4px_12px_rgba(245,158,11,0.38)] transition-transform duration-300 group-hover:scale-105"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
-        aria-label={locale === 'en' ? "A CTO's 5 Commitments Seal" : '一個 CTO 的 5 大承諾標章'}
+        aria-label={locale === 'en' ? '5 Working Principles Seal' : '5 個做事原則標章'}
       >
         <defs>
           <linearGradient id="sealGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -145,7 +145,7 @@ const ExecutiveCommitmentSeal: React.FC<{ locale: Locale }> = ({ locale }) => {
           fill="#0B1A29"
           letterSpacing={locale === 'en' ? '0.8' : '2'}
         >
-          {locale === 'en' ? 'COMMITMENTS' : '5 大承諾'}
+          {locale === 'en' ? 'PRINCIPLES' : '做事原則'}
         </text>
       </svg>
     </div>
@@ -361,8 +361,8 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
                 }
                 aria-label={
                   locale === 'en'
-                    ? 'Copy direct link to 5 commitments'
-                    : '複製 5 大承諾直達網址'
+                    ? 'Copy direct link to 5 working principles'
+                    : '複製 5 個做事原則直達網址'
                 }
               >
                 {copied ? (
@@ -430,6 +430,8 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
           {content.body.slice(1).map((block, index) => {
             if (block.kind === 'sectionTitle') {
               const isExecutiveSection =
+                block.text.includes('5 個做事原則') ||
+                block.text.includes('5 Working Principles') ||
                 block.text.includes('5 大承諾') ||
                 block.text.includes('5 Commitments') ||
                 block.text.includes('給企業經營層') ||
@@ -469,7 +471,7 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
                         ★
                       </span>
                       <span className="text-xs font-black uppercase tracking-wider text-[#17324d] dark:text-[#ffb010]">
-                        {locale === 'en' ? 'Board & Executive Imperative' : '經營層與董事會核心命題'}
+                        {locale === 'en' ? 'Working Principle' : '做事原則'}
                       </span>
                     </div>
                     <h3 className="m-0 text-base font-black leading-snug text-[#0f2338] sm:text-xl dark:text-[#fff9e8]">
@@ -522,19 +524,8 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
                 block.text.startsWith('Any team size works') ||
                 block.text.startsWith('Jump in when it breaks') ||
                 block.text.startsWith('Build what you advise') ||
-                block.text.startsWith('商業導向') ||
-                block.text.startsWith('開源節流') ||
-                block.text.startsWith('建立基準') ||
-                block.text.startsWith('隻身掌控') ||
-                block.text.startsWith('穿透底層') ||
-                block.text.startsWith('Business-Driven') ||
-                block.text.startsWith('Fiscal Discipline') ||
-                block.text.startsWith('Setting Baselines') ||
-                block.text.startsWith('Eliminating SPOF') ||
-                block.text.startsWith('Deep Grounding') ||
                 block.text.startsWith('說人話') ||
                 block.text.startsWith('精準盤查') ||
-                block.text.startsWith('梳理毛線團') ||
                 block.text.startsWith('風險分級') ||
                 block.text.startsWith('陽光透明') ||
                 block.text.startsWith('Speak Plain Business') ||
@@ -637,7 +628,7 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
                     : '已複製直達連結至剪貼簿！'
                   : locale === 'en'
                     ? 'Copy Direct Link (/commitments)'
-                    : '複製 5 大承諾直達網址 (/commitments)'}
+                    : '複製直達網址 (/commitments)'}
               </span>
             </button>
             <button
@@ -645,7 +636,7 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
               onClick={() => setExpanded(false)}
               className="inline-flex items-center gap-1.5 rounded-lg border border-[#17324d] bg-bg-surface px-4 py-2 text-xs font-black text-text-main transition-colors hover:bg-[#fff0cc] dark:border-[#ffb010]/60 dark:hover:bg-[#17324d]"
             >
-              <span>{locale === 'en' ? 'Collapse 5 Commitments & Track Record ▴' : '收起 5 大承諾與經歷 ▴'}</span>
+              <span>{locale === 'en' ? 'Collapse ▴' : '收起內容 ▴'}</span>
             </button>
           </div>
         </div>

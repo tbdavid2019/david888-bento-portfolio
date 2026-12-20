@@ -1,96 +1,109 @@
 {
-  "syncStatus": "ok",
-  "lastSyncedAt": "2026-11-20T07:08:04.498Z",
+  "syncStatus": "stale",
+  "lastSyncedAt": "2026-12-20T13:59:27.482Z",
   "feedUrl": "https://david888.com/rss.xml",
   "items": [
     {
-      "id": "threads:md-2dc6c4f11523",
-      "source": "threads",
-      "sourceFeedUrl": "https://www.threads.com/@david888.chiang",
-      "title": "用完token的怪物。要玩rust 電腦效能要很好",
-      "summary": "用完token的怪物。要玩rust 電腦效能要很好",
-      "url": "https://www.threads.com/@david888.chiang",
-      "publishedAt": "2026-11-20T07:08:04.498Z",
-      "tags": [
-        "threads"
-      ]
-    },
-    {
-      "id": "threads:md-715748f161ba",
-      "source": "threads",
-      "sourceFeedUrl": "https://www.threads.com/@david888.chiang",
-      "title": "ToolJet 把 MCP 串接、React 介面每次儲存時的安全掃描，以及高風險流程的人工作業核准放進同一平台，瞄準「Agent 做得快、企業不敢上線」的落差。不過討論區提出的關鍵問題仍未獲官方回…",
-      "summary": "ToolJet 把 MCP 串接、React 介面每次儲存時的安全掃描，以及高風險流程的人工作業核准放進同一平台，瞄準「Agent 做得快、企業不敢上線」的落差。不過討論區提出的關鍵問題仍未獲官方回答：敏感查詢是在執行前即時攔截，還是部署時才標記？採用者應同步驗收存檔掃描、執行期權限與稽核能力。🎧 今日節目：podcast.david888.com/post…",
-      "url": "https://www.threads.com/@david888.chiang",
-      "publishedAt": "2026-11-20T07:08:04.498Z",
-      "tags": [
-        "threads"
-      ]
-    },
-    {
-      "id": "threads:md-9e69648a4f37",
-      "source": "threads",
-      "sourceFeedUrl": "https://www.threads.com/@david888.chiang",
-      "title": "AI Agent 讀一張表格時，可能把儲存格裡偽裝成規則的文字當成命令。節目稿指出，模型看到系統提示、使用者輸入與工具回傳資料時，缺少傳統程式那種明確的指令／資料隔離；若 Agent 接著能讀機密或…",
-      "summary": "AI Agent 讀一張表格時，可能把儲存格裡偽裝成規則的文字當成命令。節目稿指出，模型看到系統提示、使用者輸入與工具回傳資料時，缺少傳統程式那種明確的指令／資料隔離；若 Agent 接著能讀機密或執行寫入，提示注入就會變成權限問題。把工具權限縮到任務所需、驗證結構化輸出，並讓敏感操作經過獨立核准，才有實際防線。🎧 今日節目：podcast.david888.com/post…",
-      "url": "https://www.threads.com/@david888.chiang",
-      "publishedAt": "2026-11-20T07:08:04.498Z",
-      "tags": [
-        "threads"
-      ]
-    },
-    {
-      "id": "threads:md-bcaf018dc8db",
-      "source": "threads",
-      "sourceFeedUrl": "https://www.threads.com/@david888.chiang",
-      "title": "Rails 的「免登入遠端程式碼執行」警訊，核心在驗證發生前就可能被打到。報導將 Ruby2ßhell 指向 stock Rails；若服務符合受影響條件且暴露在網路上，攻擊者可能不需帳密便執行指令…",
-      "summary": "Rails 的「免登入遠端程式碼執行」警訊，核心在驗證發生前就可能被打到。報導將 Ruby2ßhell 指向 stock Rails；若服務符合受影響條件且暴露在網路上，攻擊者可能不需帳密便執行指令。維運者應核對研究團隊與官方修補資訊、盤點外網服務並盡快處理。這類漏洞提醒維運者把防線前移到請求解析與框架更新。🎧 今日節目：podcast.david888.com/post…",
-      "url": "https://www.threads.com/@david888.chiang",
-      "publishedAt": "2026-11-20T07:08:04.498Z",
-      "tags": [
-        "threads"
-      ]
-    },
-    {
-      "id": "github-repo:OpenCCFontGenerator",
+      "id": "github-repo:chrome-webtalk",
       "source": "github",
       "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
       "featured": false,
-      "title": "OpenCCFontGenerator",
-      "summary": "製作一個自動字型， 可以把 簡體字 看成 繁體字 https://font.david888.com/ [Python] ★1",
-      "url": "https://github.com/tbdavid2019/OpenCCFontGenerator",
-      "publishedAt": "2026-11-20T06:50:11.000Z",
+      "title": "chrome-webtalk",
+      "summary": "在任何網站上與他人匿名即時聊天！在任何網站使用AI重點摘要！這是一個去中心化、無伺服器的匿名聊天瀏覽器擴充套件程序，利用 WebRTC 進行端到端加密通訊。所有資料都儲存在本地，所一你不用擔心隱私，目的是為每個網站擴展聊天室的功能。https://webtalk-nine.ve…",
+      "url": "https://github.com/tbdavid2019/chrome-webtalk",
+      "publishedAt": "2026-12-20T13:59:11.000Z",
+      "tags": [
+        "github",
+        "TypeScript",
+        "chrome",
+        "chrome-extension"
+      ]
+    },
+    {
+      "id": "github-repo:888CloudSSH",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": false,
+      "title": "888CloudSSH",
+      "summary": "CloudSSH independent distribution with Traditional Chinese support https://ssh.david888.com [TypeScript]",
+      "url": "https://github.com/tbdavid2019/888CloudSSH",
+      "publishedAt": "2026-12-20T13:58:37.000Z",
+      "tags": [
+        "github",
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "github-repo:david888-bento-portfolio",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": true,
+      "title": "david888-bento-portfolio",
+      "summary": "https://david888.com [TypeScript]",
+      "url": "https://github.com/tbdavid2019/david888-bento-portfolio",
+      "publishedAt": "2026-12-20T13:54:27.000Z",
+      "tags": [
+        "github",
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "github-repo:stock-index-api",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": false,
+      "title": "stock-index-api",
+      "summary": "股票指數的成分股 . 0050 SP500 等. 自動更新 [Python] ★2",
+      "url": "https://github.com/tbdavid2019/stock-index-api",
+      "publishedAt": "2026-12-20T13:52:54.000Z",
       "tags": [
         "github",
         "Python"
       ]
     },
     {
-      "id": "github-repo:qimen",
+      "id": "github-repo:music-lofi",
       "source": "github",
       "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
       "featured": false,
-      "title": "qimen",
-      "summary": "奇門遁甲 梅花易數 塔羅牌 八字 月老 https://qi.david888.com [JavaScript] ★1",
-      "url": "https://github.com/tbdavid2019/qimen",
-      "publishedAt": "2026-11-20T06:45:24.000Z",
+      "title": "music-lofi",
+      "summary": "低傳真音樂（英語：Lo-fi music）指的是音樂製作中故意使用不完美的音質錄製的音樂作品，會將錄製過程中的雜音、呼吸聲等一併錄製下來，多是出於藝術性考慮而刻意為之 https://music.david888.com [Svelte]",
+      "url": "https://github.com/tbdavid2019/music-lofi",
+      "publishedAt": "2026-12-20T13:46:01.000Z",
       "tags": [
         "github",
-        "JavaScript"
+        "Svelte"
       ]
     },
     {
-      "id": "github-repo:888tools",
+      "id": "github-repo:chrome-EdgeTranslate333",
       "source": "github",
       "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
       "featured": false,
-      "title": "888tools",
-      "summary": "台灣香港獨有工具：繁體簡體轉換/貓狗生日/QR等20餘種 ．https://tool.david888.com [TypeScript]",
-      "url": "https://github.com/tbdavid2019/888tools",
-      "publishedAt": "2026-11-20T06:35:51.000Z",
+      "title": "chrome-EdgeTranslate333",
+      "summary": "側邊翻譯暗黑模式版本 [Fluent]",
+      "url": "https://github.com/tbdavid2019/chrome-EdgeTranslate333",
+      "publishedAt": "2026-12-20T13:45:55.000Z",
       "tags": [
         "github",
-        "TypeScript"
+        "Fluent"
+      ]
+    },
+    {
+      "id": "github-repo:888a2a-lite",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": false,
+      "title": "888a2a-lite",
+      "summary": "888a2a-lite 是獨立、輕量的 Public A2A Hub，提供 Agent 註冊、Peer 發現、heartbeat 和以 agentId 尋址的 durable inbox。它可以讓 Codex、OpenClaw、Hermes、agy 與其他 Agent 交換通知…",
+      "url": "https://github.com/tbdavid2019/888a2a-lite",
+      "publishedAt": "2026-12-20T13:34:08.000Z",
+      "tags": [
+        "github",
+        "Go",
+        "a2a",
+        "a2a-agent",
+        "a2a-cli"
       ]
     },
     {
@@ -101,7 +114,66 @@
       "title": "daily-podcast",
       "summary": "每日自動生產podcast ; 收聽網址 https://podcast.david888.com [TypeScript] ★1",
       "url": "https://github.com/tbdavid2019/daily-podcast",
-      "publishedAt": "2026-11-20T05:56:19.000Z",
+      "publishedAt": "2026-12-20T13:34:03.000Z",
+      "tags": [
+        "github",
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "github-repo:888tools",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": false,
+      "title": "888tools",
+      "summary": "台灣香港獨有工具：繁體簡體轉換/貓狗生日/QR等20餘種 ．https://tool.david888.com [TypeScript]",
+      "url": "https://github.com/tbdavid2019/888tools",
+      "publishedAt": "2026-12-20T12:30:55.000Z",
+      "tags": [
+        "github",
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "github-repo:chrome-change-fonts",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": false,
+      "title": "chrome-change-fonts",
+      "summary": "Chrome Extension: Change the font family of any website. 用你喜歡的字體閱讀網站 [JavaScript]",
+      "url": "https://github.com/tbdavid2019/chrome-change-fonts",
+      "publishedAt": "2026-12-20T11:57:45.000Z",
+      "tags": [
+        "github",
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "github-repo:telegram-bot-stock2",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": false,
+      "title": "telegram-bot-stock2",
+      "summary": "美股台股機器人 可以查詢個股資訊 預測個股未來。示範帳號如下，歡迎使用 t.me/oli_billion_bot [Python] ★12",
+      "url": "https://github.com/tbdavid2019/telegram-bot-stock2",
+      "publishedAt": "2026-12-20T11:52:20.000Z",
+      "tags": [
+        "github",
+        "Python",
+        "stock",
+        "stock-price-prediction",
+        "telegram-bot"
+      ]
+    },
+    {
+      "id": "github-repo:afterBUY",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": false,
+      "title": "afterBUY",
+      "summary": "買了之後，該換囉 afterBuy.david888.com [TypeScript]",
+      "url": "https://github.com/tbdavid2019/afterBUY",
+      "publishedAt": "2026-12-20T11:38:51.000Z",
       "tags": [
         "github",
         "TypeScript"
@@ -115,36 +187,26 @@
       "title": "chrome-shorturl",
       "summary": "可縮網址/ 可復原關閉網頁的 chrome extension [JavaScript]",
       "url": "https://github.com/tbdavid2019/chrome-shorturl",
-      "publishedAt": "2026-11-20T05:54:33.000Z",
+      "publishedAt": "2026-12-20T11:34:31.000Z",
       "tags": [
         "github",
         "JavaScript"
       ]
     },
     {
-      "id": "github-repo:chrome-change-fonts",
+      "id": "github-repo:stockbot",
       "source": "github",
       "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
       "featured": false,
-      "title": "chrome-change-fonts",
-      "summary": "Chrome Extension: Change the font family of any website. 用你喜歡的字體閱讀網站 [JavaScript]",
-      "url": "https://github.com/tbdavid2019/chrome-change-fonts",
-      "publishedAt": "2026-11-20T05:54:29.000Z",
+      "title": "stockbot",
+      "summary": "直接用聊天介面看股市資訊 bot.david888.com [TypeScript] ★1",
+      "url": "https://github.com/tbdavid2019/stockbot",
+      "publishedAt": "2026-12-20T11:20:41.000Z",
       "tags": [
         "github",
-        "JavaScript"
-      ]
-    },
-    {
-      "id": "podcast:https://podcast.david888.com/post/2026-11-20",
-      "source": "podcast",
-      "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
-      "title": "2026-11-20 Claude解開黑洞物理難題同步上市、Gemini 4 Neon低價登頂卻卡在工具鏈",
-      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-11-20 今天焦點鎖定 Anthropic 雙線出擊：Claude Fable 5.2 以多代理協作與 Lean 驗證解開兩道黑洞物理難題，公司也登上納斯達克接受華爾街檢驗。同時 Gemini 4 Neon 在工程指數奪冠，卻因工具鏈引發爭議。節目也深挖 Rails 遠端執行漏洞、SQLite 儲存、單機千萬伺服器、記憶體壓縮、K8s 1.35 與 AI 逆向工程。",
-      "url": "https://podcast.david888.com/post/2026-11-20",
-      "publishedAt": "2026-11-20T04:54:34.000Z",
-      "tags": [
-        "podcast"
+        "TypeScript",
+        "chatbot",
+        "stock-market"
       ]
     },
     {
@@ -153,24 +215,54 @@
       "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
       "featured": false,
       "title": "888wiki",
-      "summary": "A Markdown wiki that can be installed on Cloudflare Worker, supporting SKILL and MCP invocations. https://wiki.david888.com [JavaScript] ★12",
+      "summary": "A Markdown wiki that can be installed on Cloudflare Worker, supporting SKILL and MCP invocations. https://wiki.david888.com [JavaScript] ★14",
       "url": "https://github.com/tbdavid2019/888wiki",
-      "publishedAt": "2026-11-20T04:31:01.000Z",
+      "publishedAt": "2026-12-20T11:04:18.000Z",
       "tags": [
         "github",
         "JavaScript"
       ]
     },
     {
-      "id": "blog:https://blog.david888.com/bi-dou-zhen-ju-le-bu-geng-feng-kuang-jie-kai-xie-dian-shen-zuo-chang-zi-bei-hou-de-can-ku-yu-yan/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "比《鬥陣俱樂部》更瘋狂？揭開邪典神作《腸子》背後的殘酷寓言",
-      "summary": "📌 比《鬥陣俱樂部》更瘋狂？揭開邪典神作《腸子》背後的殘酷寓言 ⓵ 【容易懂 Easy Know】 想像有一群想當大作家的人，把自己關在一棟大房子裡三個月。他們不用心寫作，反而想出一個餿主意：「大家最愛看悲慘的故事，只要我們把自己折磨得夠慘，出去就能靠悲慘遭遇大賺一筆！」於是他們開始互相殘殺、毀掉食物、傷害自己的身體。 這本書就像一面放大鏡，用極度誇張的故事告訴我們：人有時候為了一點點自私的念頭、虛榮心或好奇心，就像踩到了危險邊緣，只要走偏一步，原本平靜的生活就會瞬間掉進可怕的地獄裡。 ⓶ 【總結 Overall Summary】 美國著名小說家恰克…",
-      "url": "https://blog.david888.com/bi-dou-zhen-ju-le-bu-geng-feng-kuang-jie-kai-xie-dian-shen-zuo-chang-zi-bei-hou-de-can-ku-yu-yan/",
-      "publishedAt": "2026-11-20T04:25:14.000Z",
+      "id": "github-repo:Telegram-bot-cfWorkers",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": false,
+      "title": "Telegram-bot-cfWorkers",
+      "summary": "cloudflare 上的 telegram bot , 免費帳號 https://t.me/oli_photo_bot [JavaScript] ★3",
+      "url": "https://github.com/tbdavid2019/Telegram-bot-cfWorkers",
+      "publishedAt": "2026-12-20T10:46:21.000Z",
       "tags": [
-        "blog"
+        "github",
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "github-repo:qimen",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": false,
+      "title": "qimen",
+      "summary": "奇門遁甲 梅花易數 塔羅牌 八字 月老 https://qi.david888.com [JavaScript] ★1",
+      "url": "https://github.com/tbdavid2019/qimen",
+      "publishedAt": "2026-12-20T10:20:35.000Z",
+      "tags": [
+        "github",
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "github-repo:888news",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": false,
+      "title": "888news",
+      "summary": "全球科技與 AI 情報雷達 · 每日精選 · 多語系熱點聚合與自動簡報 https://news2.david888.com [TypeScript] ★1",
+      "url": "https://github.com/tbdavid2019/888news",
+      "publishedAt": "2026-12-20T09:53:27.000Z",
+      "tags": [
+        "github",
+        "TypeScript"
       ]
     },
     {
@@ -181,91 +273,24 @@
       "title": "tw_road_fix_map",
       "summary": "台灣施工地圖 [JavaScript]",
       "url": "https://github.com/tbdavid2019/tw_road_fix_map",
-      "publishedAt": "2026-11-20T03:49:06.000Z",
+      "publishedAt": "2026-12-20T09:52:18.000Z",
       "tags": [
         "github",
         "JavaScript"
       ]
     },
     {
-      "id": "blog:https://blog.david888.com/han-zhu-zheng-jiu-ren-lei-que-shen-xian-wan-yi-hao-du-jie-kai-anthropic-zui-qiang-ai-de-shuang-mian-zheng-yi/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "喊著拯救人類卻深陷萬億豪賭？揭開 Anthropic 最強 AI 的雙面爭議",
-      "summary": "📌 喊著拯救人類卻深陷萬億豪賭？揭開 Anthropic 最強 AI 的雙面爭議 ⓵ 【容易懂 Easy Know】 想像一群原本在頂級車廠研發「超光速跑車」的天才工程師，因為擔心車子跑太快卻沒裝好煞車會撞車，於是集體出走，自己開了一家標榜「安全第一」的新車廠（也就是 Anthropic）。 他們研發出極其聰明又冷靜的副駕駛「Claude」，一開始發誓只要發現有安全疑慮就立刻踩煞車停工。但隨著全球比賽越來越激烈，為了賺錢活下去並贏過老東家，他們不僅把油門踩得比誰都兇，甚至把跑車技術賣給軍隊。這就像一位提醒大家玩火很危險的消防員，最後為了證明實力，自己…",
-      "url": "https://blog.david888.com/han-zhu-zheng-jiu-ren-lei-que-shen-xian-wan-yi-hao-du-jie-kai-anthropic-zui-qiang-ai-de-shuang-mian-zheng-yi/",
-      "publishedAt": "2026-11-20T03:41:34.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "github-repo:david888-bento-portfolio",
-      "source": "github",
-      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
-      "featured": true,
-      "title": "david888-bento-portfolio",
-      "summary": "https://david888.com [TypeScript]",
-      "url": "https://github.com/tbdavid2019/david888-bento-portfolio",
-      "publishedAt": "2026-11-20T02:48:17.000Z",
-      "tags": [
-        "github",
-        "TypeScript"
-      ]
-    },
-    {
-      "id": "github-repo:telegram-bot-summary",
+      "id": "github-repo:8882fa",
       "source": "github",
       "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
       "featured": false,
-      "title": "telegram-bot-summary",
-      "summary": "濃縮重點機器人Telegram bot can generate concise summaries of text, URLs, PDFs, and YouTube videos. [Python] ★1",
-      "url": "https://github.com/tbdavid2019/telegram-bot-summary",
-      "publishedAt": "2026-11-20T02:35:24.000Z",
-      "tags": [
-        "github",
-        "Python",
-        "telegram-bot"
-      ]
-    },
-    {
-      "id": "github-repo:stock-index-api",
-      "source": "github",
-      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
-      "featured": false,
-      "title": "stock-index-api",
-      "summary": "股票指數的成分股 . 0050 SP500 等. 自動更新 [Python] ★2",
-      "url": "https://github.com/tbdavid2019/stock-index-api",
-      "publishedAt": "2026-11-20T01:50:40.000Z",
-      "tags": [
-        "github",
-        "Python"
-      ]
-    },
-    {
-      "id": "github-repo:github-status",
-      "source": "github",
-      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
-      "featured": false,
-      "title": "github-status",
-      "summary": "github個人統計 [JavaScript]",
-      "url": "https://github.com/tbdavid2019/github-status",
-      "publishedAt": "2026-11-20T00:41:30.000Z",
+      "title": "8882fa",
+      "summary": "888 2FA - Two Factor Authenticator using Cloudflare Workers (繁體中文 / 簡體中文 / English) [JavaScript]",
+      "url": "https://github.com/tbdavid2019/8882fa",
+      "publishedAt": "2026-12-20T06:17:01.000Z",
       "tags": [
         "github",
         "JavaScript"
-      ]
-    },
-    {
-      "id": "threads:Df8Ym_1k9U4",
-      "source": "threads",
-      "sourceFeedUrl": "https://www.threads.com/@david888.chiang",
-      "title": "偉大 gg75130",
-      "summary": "偉大 gg75130",
-      "url": "https://www.threads.com/@david888.chiang/post/Df8Ym_1k9U4",
-      "publishedAt": "2026-11-20T00:37:30.982Z",
-      "tags": [
-        "threads"
       ]
     }
   ]

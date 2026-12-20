@@ -15,6 +15,11 @@
 
 - **全站文案統一去套話與去設限**：同步清理 `index.html`（meta / OG / Twitter）、`ProfileCard.tsx`、`ProfileIntroduction.tsx`、`NextCategoryGuide.tsx`、`ContactDialog.tsx`、`lib/contact-core.ts`、`lib/concierge-session.ts`、`lib/crm.ts`、`lib/context-retrieval.ts`、`scripts/llms-txt.mjs` 與 `scripts/prerender.mjs` 中殘留的「年度顧問約／100+ 人門檻／電商標籤／盡職調查／消融試驗／企管腔套話」，全站統一為白話、跨領域（含 AI／具身智能）、規模與週期不限的口徑。
 
+- **修復 `omp` 複審發現之漏網之魚 (`components/ProfileIntroduction.tsx`, `components/ExecutiveBriefing.tsx`, `public/llms.txt`, `public/llms-full.txt`, `public/site-context.json`, `public/feed-summary.json`, `public/rss.xml`)**：
+  - 清除 `ProfileIntroduction.tsx` SVG 標章、展開後區塊標題（「經營層與董事會核心命題」→「做事原則」）、`aria-label` 與底部收合鈕中殘留的「5 大承諾」字樣，補齊 `5 個做事原則` 區塊樣式匹配並清除過時比對前綴。
+  - 將 `ExecutiveBriefing.tsx` 顧問方案內部 ID 由 `annual-retainer` 改為 `flexible-advisory`。
+  - 重新執行 `generate-discovery-files.mjs`，讓提交於 repo 的 `public/llms.txt`、`public/llms-full.txt`、`public/site-context.json` 與新版白話文案同步。
+
 ## [2026-12-20] - Impeccable & EGM Full Audit Remediation (安全性強化、無障礙/對比度修復、文件與規格對齊)
 
 ### Security & Backend Integrity (`vite.config.ts`, `api/contact.ts`, `lib/contact-core.ts`, `lib/crm.ts`, `lib/mailer.ts`, `functions/index.js`, `lib/webmcp.ts`, `scripts/*.mjs`)
