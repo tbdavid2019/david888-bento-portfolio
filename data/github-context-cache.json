@@ -1,7 +1,7 @@
 {
   "username": "tbdavid2019",
   "syncStatus": "ok",
-  "lastSyncedAt": "2026-12-19T06:18:25.622Z",
+  "lastSyncedAt": "2026-12-20T06:26:01.607Z",
   "repos": [
     {
       "id": "github-repo:openclaw-docs-skill",
@@ -19,7 +19,21 @@
       "stars": 33,
       "fork": false,
       "featured": true,
-      "pushedAt": "2026-12-18T10:13:41Z"
+      "pushedAt": "2026-12-19T09:47:21Z"
+    },
+    {
+      "id": "github-repo:david888-bento-portfolio",
+      "name": "david888-bento-portfolio",
+      "fullName": "tbdavid2019/david888-bento-portfolio",
+      "description": "https://david888.com",
+      "url": "https://github.com/tbdavid2019/david888-bento-portfolio",
+      "homepage": "",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": true,
+      "pushedAt": "2026-12-19T06:18:30Z"
     },
     {
       "id": "github-repo:paper-daily",
@@ -34,20 +48,6 @@
       "fork": false,
       "featured": true,
       "pushedAt": "2026-12-18T07:59:33Z"
-    },
-    {
-      "id": "github-repo:david888-bento-portfolio",
-      "name": "david888-bento-portfolio",
-      "fullName": "tbdavid2019/david888-bento-portfolio",
-      "description": "https://david888.com",
-      "url": "https://github.com/tbdavid2019/david888-bento-portfolio",
-      "homepage": "",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": true,
-      "pushedAt": "2026-12-18T06:39:31Z"
     },
     {
       "id": "github-repo:888a2a",
@@ -93,7 +93,7 @@
       "stars": 0,
       "fork": false,
       "featured": false,
-      "pushedAt": "2026-12-19T06:10:41Z"
+      "pushedAt": "2026-12-20T06:17:01Z"
     },
     {
       "id": "github-repo:tw_road_fix_map",
@@ -107,35 +107,7 @@
       "stars": 0,
       "fork": false,
       "featured": false,
-      "pushedAt": "2026-12-19T01:49:11Z"
-    },
-    {
-      "id": "github-repo:stock-index-api",
-      "name": "stock-index-api",
-      "fullName": "tbdavid2019/stock-index-api",
-      "description": "股票指數的成分股 . 0050 SP500 等. 自動更新",
-      "url": "https://github.com/tbdavid2019/stock-index-api",
-      "homepage": "http://answerbook.david888.com/SP500",
-      "language": "Python",
-      "topics": [],
-      "stars": 2,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-18T23:48:06Z"
-    },
-    {
-      "id": "github-repo:github-status",
-      "name": "github-status",
-      "fullName": "tbdavid2019/github-status",
-      "description": "github個人統計",
-      "url": "https://github.com/tbdavid2019/github-status",
-      "homepage": "",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-18T22:10:01Z"
+      "pushedAt": "2026-12-20T01:35:32Z"
     },
     {
       "id": "github-repo:888tools",
@@ -149,7 +121,35 @@
       "stars": 0,
       "fork": false,
       "featured": false,
-      "pushedAt": "2026-12-18T09:32:25Z"
+      "pushedAt": "2026-12-20T00:31:50Z"
+    },
+    {
+      "id": "github-repo:stock-index-api",
+      "name": "stock-index-api",
+      "fullName": "tbdavid2019/stock-index-api",
+      "description": "股票指數的成分股 . 0050 SP500 等. 自動更新",
+      "url": "https://github.com/tbdavid2019/stock-index-api",
+      "homepage": "http://answerbook.david888.com/SP500",
+      "language": "Python",
+      "topics": [],
+      "stars": 2,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-19T23:15:34Z"
+    },
+    {
+      "id": "github-repo:github-status",
+      "name": "github-status",
+      "fullName": "tbdavid2019/github-status",
+      "description": "github個人統計",
+      "url": "https://github.com/tbdavid2019/github-status",
+      "homepage": "",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-19T21:28:41Z"
     },
     {
       "id": "github-repo:telegram-bot-stock2",

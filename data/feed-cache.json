@@ -1,6 +1,6 @@
 {
   "syncStatus": "ok",
-  "lastSyncedAt": "2026-12-19T06:18:25.622Z",
+  "lastSyncedAt": "2026-12-20T06:26:01.607Z",
   "blog": [
     {
       "id": "blog:https://blog.david888.com/da-zao-di-qiu-shang-zui-hou-yi-jia-gong-si-anthropiczui-qiang-aicang-qiang-hou-de-long-duan-wei-ji/",
@@ -125,6 +125,18 @@
   ],
   "podcast": [
     {
+      "id": "podcast:https://podcast.david888.com/post/2026-12-20",
+      "source": "podcast",
+      "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
+      "title": "2026-12-20 Anthropic封鎖預訓練研究引爆科學自由論戰、Wix扣押網域再現數位主權危機",
+      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-20 Anthropic 宣布在公開模型封鎖大型語言模型預訓練研究並保留內部模型權限，點燃科學自由論戰與抵制授權潮；Opus 5.5 生物安全誤殺與 Rattle 驗證解析器漏洞也成焦點。此外，Wix 遭控退款鎖帳並扣押網域、GitLab 導入後量子 SSH、Linux 驅動讓 M5 Max 順跑《電馭叛客 2077》達 72 FPS，還有 Google 開源人體模型 GNM 與經典玩具 Bongo Cat 登場。",
+      "url": "https://podcast.david888.com/post/2026-12-20",
+      "publishedAt": "2026-12-20T00:30:48.000Z",
+      "tags": [
+        "podcast"
+      ]
+    },
+    {
       "id": "podcast:https://podcast.david888.com/post/2026-12-19",
       "source": "podcast",
       "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
@@ -228,18 +240,6 @@
       "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-11 今日焦點直擊資安邊界與平台失靈：Cisco郵件閘道與Fortinet管理介面相繼遭實戰滲透，微軟ASP.NET亦爆高危遠端執行漏洞；GitLab隱匿提示詞注入全數實例、GitHub贊助誤把全額捐款當手續費引發熱議。同時深入context-mode省上下文機制、Gemini語音轉錄定價與隱私爭議、SAFE AI聯邦監管草案，以及Pi 5休眠、Google WiFi救磚與注意力深度反思。",
       "url": "https://podcast.david888.com/post/2026-12-11",
       "publishedAt": "2026-12-11T00:30:48.000Z",
-      "tags": [
-        "podcast"
-      ]
-    },
-    {
-      "id": "podcast:https://podcast.david888.com/post/2026-12-09",
-      "source": "podcast",
-      "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
-      "title": "2026-12-09 AI代理搶占近八成算力、Zoom零日漏洞爭議與歐盟秘密掃描法案",
-      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-09 2026年AI生態報告揭示代理程式已消耗79%詞元且開源模型占比飆至78%，然而社群也質疑樣本偏差與路由回退破壞快取的風險。本集深入拆解本機模型開發的隱形工時成本、Exaflop平行代理架構、Zoom自研編解碼器零日漏洞與HashiCorp CI安全警報，並帶您看歐盟監控法案、LibreOffice創紀錄成長及Terraform自動修復陷阱。",
-      "url": "https://podcast.david888.com/post/2026-12-09",
-      "publishedAt": "2026-12-09T00:30:51.000Z",
       "tags": [
         "podcast"
       ]
