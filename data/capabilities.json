@@ -11,8 +11,8 @@
     "id": "system-integration",
     "title": "跨系統整合與資料流重整",
     "titleEn": "Cross-system Integration & Data Flow Design",
-    "description": "重整破碎的資料流與服務邊界，整合客服、CRM、電商、RMA 與內部工具，讓營運流程可以可靠地運作。",
-    "descriptionEn": "Rebuild fragmented data flows and service boundaries across customer support, CRM, e-commerce, RMA, and internal tools so operations can run reliably.",
+    "description": "重整破碎的資料流與服務邊界，整合客服、CRM、ERP、業務系統與內部工具，讓營運流程可以可靠地運作。",
+    "descriptionEn": "Rebuild fragmented data flows and service boundaries across customer support, CRM, ERP, business platforms, and internal tools so operations can run reliably.",
     "keywords": ["系統整合", "資料流", "CRM", "Salesforce", "HubSpot", "RMA", "integration", "data flow"]
   },
   {

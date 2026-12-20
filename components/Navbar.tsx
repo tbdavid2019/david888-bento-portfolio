@@ -91,8 +91,8 @@ export const Navbar: React.FC<NavbarProps> = ({
             </div>
             <div className="mt-0.5 truncate text-xs font-bold text-[#2b251a]/85 sm:text-sm">
               {locale === 'en'
-                ? 'CTO & Technical Advisor · Enterprise Architecture & Leadership'
-                : 'CTO & 技術顧問 ｜ 大型電商架構 · 企業系統整合 · 工程團隊帶領'}
+                ? 'CTO & Technical Advisor · Architecture · Integration · AI'
+                : 'CTO & 技術顧問 ｜ 系統架構 · 跨系統整合 · AI 與新興技術'}
             </div>
           </div>
         </a>

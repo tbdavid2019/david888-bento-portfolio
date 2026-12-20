@@ -34,18 +34,18 @@ export const ExecutiveBriefing: React.FC<ExecutiveBriefingProps> = ({
         ? 'Flexible Technical Advisory'
         : '彈性技術顧問合作',
       target: isEn
-        ? 'For Startups, SMEs & Enterprises (Monthly, Quarterly, Project or Annual)'
-        : '適合：各階段企業與新創（按月、按季、專案或年度皆可彈性配合）',
+        ? 'Any stage & schedule (one-off, monthly, quarterly, project, or annual)'
+        : '適合：各階段企業與新創（單次、按月、按季、專案或長期皆可）',
       deliverables: isEn
         ? [
-            'Flexible cadence (one-off advisory, weekly/bi-weekly reviews, or project accompaniment) covering architecture, tech selection & cloud cost optimization',
-            'Domain-agnostic scope: from enterprise system integration (CRM/ERP/data pipelines) and AI applications to embodied AI and emerging technologies',
-            'Hiring & mentoring support: interviewing, evaluating, and coaching engineering leads and core engineers',
+            'Flexible schedule: architecture review, tech selection, and cloud cost control',
+            'Any industry or tech stack: enterprise integration, AI, embodied AI, or new domains',
+            'Help interview, evaluate, and coach tech leads or core engineers',
           ]
         : [
-            '依需求彈性配合（單次諮詢、每週／雙週檢視或專案陪跑皆可），涵蓋架構把關、技術選型與雲端成本調整',
-            '不限產業與技術領域：從企業系統整合（CRM/ERP/資料流）、AI 應用到具身智能等新興技術方向皆可評估合作',
-            '技術人才招募與培育：協助面試、評估與培養技術主管或核心工程師',
+            '單次諮詢、按月／按季或專案配合皆可，協助架構檢視、技術選型與雲端成本控管',
+            '不限產業與技術：企業系統整合、AI 應用、具身智能或其他新技術方向都能談',
+            '協助面試、評估與培育技術主管或核心工程師',
           ],
     },
     {
@@ -55,18 +55,18 @@ export const ExecutiveBriefing: React.FC<ExecutiveBriefingProps> = ({
         ? 'Full-Time CTO / VP of Engineering'
         : '技術長 / 研發部門負責人 (CTO / VP of Engineering)',
       target: isEn
-        ? 'For Growing Startups, SMEs, Listed Groups & Multinationals (Any Team Size)'
-        : '適合：成長期新創、中小企業、上市櫃與跨國公司（團隊規模不限）',
+        ? 'Startups, SMEs, or enterprises (any team size)'
+        : '適合：新創、中小企業到大型企業（團隊規模不限）',
       deliverables: isEn
         ? [
-            'Any team size welcome: able to build engineering baselines from 0 to 1 for lean teams, backed by hands-on experience leading up to 100+ cross-regional R&D members',
-            'Cross-domain architecture & delivery: software platforms, AI systems, embodied AI, and CRM/ERP integration—balancing cost, risk & reliability',
-            'Combine organizational leadership with deep technical judgment: make high-stakes architectural decisions, establish baselines, and drive execution to completion',
+            'Any team size: build from 0 to 1 for lean teams; proven leading up to 100+ across regions',
+            'Any domain: software platforms, AI systems, embodied AI, or legacy integration & rework',
+            'Hands-on execution: jump directly into hard architectural and technical blockers instead of just talking',
           ]
         : [
-            '團隊規模不限：小團隊可協助從 0 到 1 建立工程制度與交付節奏；亦具備實際帶領 100+ 人跨區工程、資料與產品組織的實戰經驗',
-            '跨領域架構與系統落地：涵蓋軟體平台、AI 應用、具身智能及跨系統 CRM/ERP 整合，兼顧成本、風險與交付穩定度',
-            '兼具組織管理與底層技術深度：在重大技術決策時做出精準判斷，親手建立技術基準並負責把戰略徹底落地',
+            '團隊規模不限：小團隊可從 0 到 1 建流程，也有帶過 100+ 人跨區團隊的經驗',
+            '不限領域：軟體平台、AI 系統、具身智能或既有系統重整與整合都能接',
+            '不只開會給建議，遇到關鍵架構與技術卡點直接進場把問題解掉',
           ],
     },
     {
@@ -76,18 +76,18 @@ export const ExecutiveBriefing: React.FC<ExecutiveBriefingProps> = ({
         ? 'System Health Check & Tech Assessment'
         : '系統體檢與技術風險評估',
       target: isEn
-        ? 'For Founders, Executives & Investors Assessing System Health or Risk'
-        : '適合：想釐清系統現況的企業主、團隊主管，以及投資／併購前評估',
+        ? 'Founders, executives, or pre-investment reviews'
+        : '適合：想看清系統現況的老闆、主管，或投資／併購前評估',
       deliverables: isEn
         ? [
-            'Rapid system checkup: depending on available access, deliver a plain-language report on architecture, code quality & security settings in ~1–2 weeks (also covers pre-investment Tech DD)',
-            'Technical debt & cost clarity: help executives and investors understand real delivery progress, hidden risks, and ongoing maintenance costs',
-            'Bottleneck & reliability audit: untangle messy data flows, integration friction, and single points of failure (SPOF) to cut waste and boost efficiency',
+            '~1–2 weeks for a plain-language report on architecture, code quality, and security (also covers Tech DD)',
+            'Clarify real delivery progress, technical debt, and ongoing maintenance costs',
+            'Spot broken data flows, bottlenecks, single points of failure (SPOF), and wasted spend',
           ]
         : [
-            '系統現況快速體檢：視資料完整度，約 1–2 週交付白話易懂的架構、程式碼品質與資安設定檢視報告（亦適用於投資前評估，即一般常稱的 Tech DD）',
-            '技術債與後續維護成本盤點：協助經營層或投資人看清實際開發進度、隱藏風險與後續投入預算',
-            '跨系統流程與瓶頸診斷：針對疊床架屋的資料流、多方串接摩擦與單點故障 (SPOF) 風險逐一排查，找出無效浪費與真正效能瓶頸，協助降本增效',
+            '視資料完整度約 1–2 週交付報告，白話說明架構、程式碼品質與資安風險（亦適用投資前 Tech DD）',
+            '幫老闆或投資人看清實際進度、技術債與後續維護成本',
+            '排查資料流斷點、效能瓶頸與單點故障（SPOF），找出浪費資源的地方',
           ],
     },
   ];

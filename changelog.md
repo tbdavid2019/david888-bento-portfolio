@@ -9,6 +9,8 @@
 - **跨技術領域不設限**：將顧問與技術長卡片中偏向「零售電商」的描述改寫為不限產業與技術領域，涵蓋企業系統整合、AI 應用、**具身智能**與新興技術（電商與 CRM/ERP 改列為過往代表實績）。
 - **在地化白話命名**：將台灣企業主較陌生的「技術盡職調查 (Tech DD)」改以「**系統體檢與技術風險評估**」為主標題，移除「消融試驗」等生硬術語並保留投資前評估／Tech DD 檢索關鍵字。
 
+- **精簡去廢話與移除頁首「電商」標籤 (`components/Navbar.tsx`, `components/ExecutiveBriefing.tsx`, `data/capabilities.json`)**：移除頁首副標「大型電商架構」限制，將三張合作卡片全面精簡為短句直白說法，刪除冗長套話。
+
 ## [2026-12-20] - Impeccable & EGM Full Audit Remediation (安全性強化、無障礙/對比度修復、文件與規格對齊)
 
 ### Security & Backend Integrity (`vite.config.ts`, `api/contact.ts`, `lib/contact-core.ts`, `lib/crm.ts`, `lib/mailer.ts`, `functions/index.js`, `lib/webmcp.ts`, `scripts/*.mjs`)
