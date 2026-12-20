@@ -9,7 +9,7 @@ git commit --allow-empty -m "Trigger deployment"
 git push
 ```
 
-An executive CTO & Principal Technical Advisor dossier and production systems showcase powered by React, TypeScript, and Tailwind CSS, adopting the **2md.aiurl.tw** Saffron (`#ffb010`) & Deep Navy (`#17324d`) single-axis responsive architecture with direct **Canonical Routes** (`/executive`, `/commitments`, `/flagships`, `/social`, `/finance`, `/products`, `/agent-skills`, `/contact`, `/contact/form`; legacy aliases `/advisory`, `/promises`, `/metaphysics`, `/experiments`).
+An executive CTO & Principal Technical Advisor dossier and production systems showcase powered by React, TypeScript, and Tailwind CSS, adopting the **2md.david888.com** Saffron (`#ffb010`) & Deep Navy (`#17324d`) single-axis responsive architecture with direct **Canonical Routes** (`/executive`, `/commitments`, `/flagships`, `/social`, `/finance`, `/products`, `/agent-skills`, `/contact`, `/contact/form`; legacy aliases `/advisory`, `/promises`, `/metaphysics`, `/experiments`).
 
 ## 🚀 Quick Start
 

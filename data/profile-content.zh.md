@@ -39,6 +39,6 @@
 
 - 跨國研發與 Vendor 管理（最高 100+ 人）：曾帶領跨國商務平台工程與外部 Vendor 團隊，負責核心架構維護與日常穩定營運。
 - 跨系統 CRM / ERP 資料流整合：串接跨國消費性電子品牌客服、Salesforce、HubSpot、RingCentral 語音系統與 ERP 庫存資料，減少人工重複作業。
-- 180+ GitHub 專案與 7 個線上系統：除了管理工作，也持續開發並維運實際上線的產品，包含 888 StockBot 2.0、888 StockQuant、888news 科技情報彙整、2MD (2md.aiurl.tw)、Store Pulse (storepulse.david888.com)、DAVID888 Daily 播客與 333 奇門遁甲曆法系統。
+- 180+ GitHub 專案與線上系統：除了管理工作，也持續開發並維運實際上線的產品，包含 888 StockBot 2.0、888 StockQuant、888news 科技情報彙整、2MD (2md.david888.com)、Store Pulse (storepulse.david888.com)、888 字體檔加工台 (font.david888.com)、WebTalk 333 (webtalk.david888.com)、888a2a-lite (a2a.david888.com)、DAVID888 Daily 播客與 333 奇門遁甲曆法系統。
 
 > 不必急著決定合作，有問題先把問題聊清楚就好。

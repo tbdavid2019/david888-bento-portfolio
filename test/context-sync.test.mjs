@@ -203,7 +203,7 @@ test('buildSiteContext enforces <= 40KB budget, deduplicates feeds, and builds v
             text: async () => `<rss><channel><item><title>EP 10: AI &amp; CTO</title><link>https://podcast.david888.com/ep10</link><pubDate>Tue, 17 Nov 2026 02:00:00 GMT</pubDate><description><![CDATA[Podcast <b>episode</b>]]></description></item></channel></rss>`,
           };
         }
-        if (String(url).includes('2md.aiurl.tw')) {
+        if (String(url).includes('2md.david888.com')) {
           return { ok: true, status: 200, text: async () => THREADS_FIXTURE };
         }
         if (String(url).includes('api.github.com')) {

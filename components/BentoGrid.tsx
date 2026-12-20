@@ -265,7 +265,7 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
         }}
       />
 
-      {/* 2. 2md.aiurl.tw Sticky Deep-Blue Canonical Route Navigation Bar: 5 Clean Categories */}
+      {/* 2. 2md.david888.com Sticky Deep-Blue Canonical Route Navigation Bar: 5 Clean Categories */}
       <nav
         id="section-nav-bar"
         ref={navRef}

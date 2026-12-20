@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Periodically ingests public updates from GitHub, Threads (via `2md.aiurl.tw`), Blog, Podcast, and portfolio catalog sources during scheduled CI runs and build discovery generation into bounded static context, feed summaries, and unified RSS outputs backed by durable stale-safe snapshots.
+Periodically ingests public updates from GitHub, Threads (via `2md.david888.com`), Blog, Podcast, and portfolio catalog sources during scheduled CI runs and build discovery generation into bounded static context, feed summaries, and unified RSS outputs backed by durable stale-safe snapshots.
 
 ## Requirements
 
@@ -25,14 +25,14 @@ The system SHALL ingest GitHub context via paginated REST API (using `GITHUB_TOK
 - **THEN** the generator retains `data/github-context-cache.json` and `public/github-activity.json` marked `syncStatus: "stale"` and continues without throwing.
 
 ### Requirement: Conservative Threads original-post filtering and rolling archive
-The system SHALL fetch `https://www.threads.com/@david888.chiang` via `https://2md.aiurl.tw/` (10s timeout), classify parsed post blocks strictly as `original`, `repost`, or `unknown`, exclude both `repost` and `unknown` blocks from `site-context.json` and `rss.xml`, and merge deduplicated `original` posts by post ID into `data/threads-archive.json` (capped at 40 entries, newest first).
+The system SHALL fetch `https://www.threads.com/@david888.chiang` via `https://2md.david888.com/` (10s timeout), classify parsed post blocks strictly as `original`, `repost`, or `unknown`, exclude both `repost` and `unknown` blocks from `site-context.json` and `rss.xml`, and merge deduplicated `original` posts by post ID into `data/threads-archive.json` (capped at 40 entries, newest first).
 
 #### Scenario: Pure reposts and ambiguous blocks are excluded
 - **WHEN** a Threads block links a `@david888.chiang/post/<id>` immediately to another author's post without verified original commentary by `@david888.chiang`, or matches a login-wall / unrecognized markup
 - **THEN** the parser classifies it as `repost` or `unknown` and omits it from `site-context.json` and `rss.xml`.
 
 #### Scenario: All-repost fetch vs. upstream failure
-- **WHEN** `2md.aiurl.tw` returns a valid page whose visible entries are all reposts (0 new originals), OR returns an HTTP error/login wall
+- **WHEN** `2md.david888.com` returns a valid page whose visible entries are all reposts (0 new originals), OR returns an HTTP error/login wall
 - **THEN** existing archived originals in `data/threads-archive.json` are preserved intact; an HTTP error or login wall sets `syncStatus: "stale"`.
 
 ### Requirement: Bounded site-context.json, feed-summary.json, and unified rss.xml

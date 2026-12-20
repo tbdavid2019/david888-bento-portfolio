@@ -31,8 +31,10 @@ import {
   HeartHandshake,
   HelpCircle,
   House,
+  Image,
   Languages,
   Layers,
+  LayoutDashboard,
   Library,
   LineChart,
   Link as LinkIcon,
@@ -57,7 +59,9 @@ import {
   Smile,
   Sparkle,
   Sparkles,
+  StickyNote,
   Store,
+  Tablet,
   Terminal,
   TreePine,
   TrendingUp,
@@ -171,6 +175,12 @@ const iconRegistry: Record<string, LucideIcon> = {
   podcast: Podcast,
   'gamepad-2': Gamepad2,
   'shield-check': ShieldCheck,
+  terminal: Terminal,
+  globe: Globe,
+  image: Image,
+  'sticky-note': StickyNote,
+  'layout-dashboard': LayoutDashboard,
+  tablet: Tablet,
 };
 
 const runtimeStatusLabels: Record<BentoLinkRuntimeStatus, { zh: string; en: string }> = {

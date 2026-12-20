@@ -34,3 +34,17 @@ test('bento-links contains 888 Font Workbench (font.david888.com) with correct m
   assert.match(fontWorkbench.title, /888 字體檔加工台/);
   assert.match(fontWorkbench.description, /OpenCC 1\.4\.2/);
 });
+
+test('bento-links contains WebTalk 333 (webtalk.david888.com) and 888a2a-lite (a2a.david888.com) flagships', () => {
+  const webtalk = links.find((item) => item.url === 'https://webtalk.david888.com/');
+  assert.ok(webtalk, 'WebTalk 333 item exists with webtalk.david888.com');
+  assert.equal(webtalk.tag, 'products');
+  assert.equal(webtalk.flagship, true);
+  assert.equal(webtalk.repoUrl, 'https://github.com/tbdavid2019/chrome-webtalk');
+
+  const a2a = links.find((item) => item.url === 'https://a2a.david888.com/');
+  assert.ok(a2a, '888a2a-lite item exists with a2a.david888.com');
+  assert.equal(a2a.tag, 'products');
+  assert.equal(a2a.flagship, true);
+  assert.equal(a2a.repoUrl, 'https://github.com/tbdavid2019/888a2a-lite');
+});

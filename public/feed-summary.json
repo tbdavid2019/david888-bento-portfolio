@@ -1,17 +1,90 @@
 {
   "syncStatus": "stale",
-  "lastSyncedAt": "2026-12-20T13:59:27.482Z",
+  "lastSyncedAt": "2026-12-20T22:58:47.129Z",
   "feedUrl": "https://david888.com/rss.xml",
   "items": [
+    {
+      "id": "github-repo:OpenCCFontGenerator",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": true,
+      "title": "OpenCCFontGenerator",
+      "summary": "製作一個自動字型， 可以把 簡體字 看成 繁體字 https://font.david888.com/ [Python] ★1",
+      "url": "https://github.com/tbdavid2019/OpenCCFontGenerator",
+      "publishedAt": "2026-12-20T22:32:58.000Z",
+      "tags": [
+        "github",
+        "Python"
+      ]
+    },
+    {
+      "id": "github-repo:888box",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": false,
+      "title": "888box",
+      "summary": "圖床和影片床－https://box.david888.com [PHP]",
+      "url": "https://github.com/tbdavid2019/888box",
+      "publishedAt": "2026-12-20T22:26:59.000Z",
+      "tags": [
+        "github",
+        "PHP",
+        "box",
+        "drive",
+        "dropbox"
+      ]
+    },
+    {
+      "id": "github-repo:store-pulse",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": true,
+      "title": "store-pulse",
+      "summary": "多店面 google maps 評論管理 https://storepulse.david888.com/ [HTML]",
+      "url": "https://github.com/tbdavid2019/store-pulse",
+      "publishedAt": "2026-12-20T21:59:24.000Z",
+      "tags": [
+        "github",
+        "HTML"
+      ]
+    },
+    {
+      "id": "github-repo:telegram-Channel-web",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": false,
+      "title": "telegram-Channel-web",
+      "summary": "把 tg 頻道轉成 Website , https://telegram.david888.com [JavaScript]",
+      "url": "https://github.com/tbdavid2019/telegram-Channel-web",
+      "publishedAt": "2026-12-20T21:52:48.000Z",
+      "tags": [
+        "github",
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "github-repo:github-status",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": false,
+      "title": "github-status",
+      "summary": "github個人統計 [JavaScript]",
+      "url": "https://github.com/tbdavid2019/github-status",
+      "publishedAt": "2026-12-20T21:45:26.000Z",
+      "tags": [
+        "github",
+        "JavaScript"
+      ]
+    },
     {
       "id": "github-repo:chrome-webtalk",
       "source": "github",
       "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
-      "featured": false,
+      "featured": true,
       "title": "chrome-webtalk",
       "summary": "在任何網站上與他人匿名即時聊天！在任何網站使用AI重點摘要！這是一個去中心化、無伺服器的匿名聊天瀏覽器擴充套件程序，利用 WebRTC 進行端到端加密通訊。所有資料都儲存在本地，所一你不用擔心隱私，目的是為每個網站擴展聊天室的功能。https://webtalk-nine.ve…",
       "url": "https://github.com/tbdavid2019/chrome-webtalk",
-      "publishedAt": "2026-12-20T13:59:11.000Z",
+      "publishedAt": "2026-12-20T21:40:32.000Z",
       "tags": [
         "github",
         "TypeScript",
@@ -20,17 +93,45 @@
       ]
     },
     {
+      "id": "github-repo:moobook-888-launcher",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": true,
+      "title": "moobook-888-launcher",
+      "summary": "MOMOBOOK 改機 Minimal molauncher — momoBOOK 開放式改機全套方案 & E-Ink 閱讀桌面 [Kotlin] ★20",
+      "url": "https://github.com/tbdavid2019/moobook-888-launcher",
+      "publishedAt": "2026-12-20T21:28:47.000Z",
+      "tags": [
+        "github",
+        "Kotlin"
+      ]
+    },
+    {
       "id": "github-repo:888CloudSSH",
       "source": "github",
       "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
-      "featured": false,
+      "featured": true,
       "title": "888CloudSSH",
       "summary": "CloudSSH independent distribution with Traditional Chinese support https://ssh.david888.com [TypeScript]",
       "url": "https://github.com/tbdavid2019/888CloudSSH",
-      "publishedAt": "2026-12-20T13:58:37.000Z",
+      "publishedAt": "2026-12-20T14:00:50.000Z",
       "tags": [
         "github",
         "TypeScript"
+      ]
+    },
+    {
+      "id": "github-repo:answerbook-api",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": false,
+      "title": "answerbook-api",
+      "summary": "解答之書 api (可以架在 cloudflare worker / kv 上) [JavaScript] ★6",
+      "url": "https://github.com/tbdavid2019/answerbook-api",
+      "publishedAt": "2026-12-20T13:59:56.000Z",
+      "tags": [
+        "github",
+        "JavaScript"
       ]
     },
     {
@@ -41,7 +142,7 @@
       "title": "david888-bento-portfolio",
       "summary": "https://david888.com [TypeScript]",
       "url": "https://github.com/tbdavid2019/david888-bento-portfolio",
-      "publishedAt": "2026-12-20T13:54:27.000Z",
+      "publishedAt": "2026-12-20T13:59:47.000Z",
       "tags": [
         "github",
         "TypeScript"
@@ -93,7 +194,7 @@
       "id": "github-repo:888a2a-lite",
       "source": "github",
       "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
-      "featured": false,
+      "featured": true,
       "title": "888a2a-lite",
       "summary": "888a2a-lite 是獨立、輕量的 Public A2A Hub，提供 Agent 註冊、Peer 發現、heartbeat 和以 agentId 尋址的 durable inbox。它可以讓 Codex、OpenClaw、Hermes、agy 與其他 Agent 交換通知…",
       "url": "https://github.com/tbdavid2019/888a2a-lite",
@@ -188,106 +289,6 @@
       "summary": "可縮網址/ 可復原關閉網頁的 chrome extension [JavaScript]",
       "url": "https://github.com/tbdavid2019/chrome-shorturl",
       "publishedAt": "2026-12-20T11:34:31.000Z",
-      "tags": [
-        "github",
-        "JavaScript"
-      ]
-    },
-    {
-      "id": "github-repo:stockbot",
-      "source": "github",
-      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
-      "featured": false,
-      "title": "stockbot",
-      "summary": "直接用聊天介面看股市資訊 bot.david888.com [TypeScript] ★1",
-      "url": "https://github.com/tbdavid2019/stockbot",
-      "publishedAt": "2026-12-20T11:20:41.000Z",
-      "tags": [
-        "github",
-        "TypeScript",
-        "chatbot",
-        "stock-market"
-      ]
-    },
-    {
-      "id": "github-repo:888wiki",
-      "source": "github",
-      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
-      "featured": false,
-      "title": "888wiki",
-      "summary": "A Markdown wiki that can be installed on Cloudflare Worker, supporting SKILL and MCP invocations. https://wiki.david888.com [JavaScript] ★14",
-      "url": "https://github.com/tbdavid2019/888wiki",
-      "publishedAt": "2026-12-20T11:04:18.000Z",
-      "tags": [
-        "github",
-        "JavaScript"
-      ]
-    },
-    {
-      "id": "github-repo:Telegram-bot-cfWorkers",
-      "source": "github",
-      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
-      "featured": false,
-      "title": "Telegram-bot-cfWorkers",
-      "summary": "cloudflare 上的 telegram bot , 免費帳號 https://t.me/oli_photo_bot [JavaScript] ★3",
-      "url": "https://github.com/tbdavid2019/Telegram-bot-cfWorkers",
-      "publishedAt": "2026-12-20T10:46:21.000Z",
-      "tags": [
-        "github",
-        "JavaScript"
-      ]
-    },
-    {
-      "id": "github-repo:qimen",
-      "source": "github",
-      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
-      "featured": false,
-      "title": "qimen",
-      "summary": "奇門遁甲 梅花易數 塔羅牌 八字 月老 https://qi.david888.com [JavaScript] ★1",
-      "url": "https://github.com/tbdavid2019/qimen",
-      "publishedAt": "2026-12-20T10:20:35.000Z",
-      "tags": [
-        "github",
-        "JavaScript"
-      ]
-    },
-    {
-      "id": "github-repo:888news",
-      "source": "github",
-      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
-      "featured": false,
-      "title": "888news",
-      "summary": "全球科技與 AI 情報雷達 · 每日精選 · 多語系熱點聚合與自動簡報 https://news2.david888.com [TypeScript] ★1",
-      "url": "https://github.com/tbdavid2019/888news",
-      "publishedAt": "2026-12-20T09:53:27.000Z",
-      "tags": [
-        "github",
-        "TypeScript"
-      ]
-    },
-    {
-      "id": "github-repo:tw_road_fix_map",
-      "source": "github",
-      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
-      "featured": false,
-      "title": "tw_road_fix_map",
-      "summary": "台灣施工地圖 [JavaScript]",
-      "url": "https://github.com/tbdavid2019/tw_road_fix_map",
-      "publishedAt": "2026-12-20T09:52:18.000Z",
-      "tags": [
-        "github",
-        "JavaScript"
-      ]
-    },
-    {
-      "id": "github-repo:8882fa",
-      "source": "github",
-      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
-      "featured": false,
-      "title": "8882fa",
-      "summary": "888 2FA - Two Factor Authenticator using Cloudflare Workers (繁體中文 / 簡體中文 / English) [JavaScript]",
-      "url": "https://github.com/tbdavid2019/8882fa",
-      "publishedAt": "2026-12-20T06:17:01.000Z",
       "tags": [
         "github",
         "JavaScript"

@@ -39,6 +39,6 @@ Open to leadership roles across startups, SMEs, and enterprises (any team size o
 
 - Engineering & Vendor Leadership (up to 100+): Led multinational commerce platform engineering and external vendor teams covering core architecture and day-to-day stability.
 - Cross-System CRM / ERP Integration: Connected customer service, Salesforce, HubSpot, RingCentral telephony, and ERP inventory flows for a global consumer electronics brand to cut manual handoffs.
-- 180+ GitHub Repositories & 7 Live Systems: Actively building and operating 888 StockBot 2.0, 888 StockQuant, 888news, 2MD (2md.aiurl.tw), Store Pulse (storepulse.david888.com), DAVID888 Daily podcast, and 333 Qi Men Dun Jia.
+- 180+ GitHub Repositories & Live Systems: Actively building and operating 888 StockBot 2.0, 888 StockQuant, 888news, 2MD (2md.david888.com), Store Pulse (storepulse.david888.com), 888 Font Workbench (font.david888.com), WebTalk 333 (webtalk.david888.com), 888a2a-lite (a2a.david888.com), DAVID888 Daily podcast, and 333 Qi Men Dun Jia.
 
 > No need to rush into an engagement—let's talk through the problem first.

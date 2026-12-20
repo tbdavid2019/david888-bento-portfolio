@@ -25,7 +25,7 @@
   --spacing-24: 1.5rem;
   --spacing-32: 2rem;
 
-  /* 2md.aiurl.tw Five Base Colors: Saffron, Deep Blue, Clay, Warm Cream, Ink */
+  /* 2md.david888.com Five Base Colors: Saffron, Deep Blue, Clay, Warm Cream, Ink */
   --saffron: #ffb010;
   --saffron-hover: #f2a600;
   --saffron-light: #fff0cc;
@@ -124,7 +124,7 @@ a[href] {
   cursor: pointer;
 }
 
-/* 2md.aiurl.tw Single-Axis Container */
+/* 2md.david888.com Single-Axis Container */
 .dossier-shell {
   width: min(1080px, calc(100% - 32px));
   margin: 0 auto;
@@ -142,7 +142,7 @@ a[href] {
   }
 }
 
-/* 2md.aiurl.tw Logo Badge */
+/* 2md.david888.com Logo Badge */
 .brand-logo-badge {
   font-family: "JetBrains Mono", "Gen Jyuu Gothic", sans-serif;
   font-weight: 800;
@@ -163,7 +163,7 @@ a[href] {
   box-shadow: 0 3px 8px rgba(43, 37, 26, 0.16);
 }
 
-/* 2md.aiurl.tw Sticky Deep-Blue Section Navigation: Pre-allocated Equal Columns (5 Categories) */
+/* 2md.david888.com Sticky Deep-Blue Section Navigation: Pre-allocated Equal Columns (5 Categories) */
 .section-nav-bar {
   position: sticky;
   top: 10px;

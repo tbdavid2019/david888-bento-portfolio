@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "title": "tbdavid2019 closed a pull request in moobook-888-launcher",
+      "url": "https://github.com/tbdavid2019/moobook-888-launcher/pull/1",
+      "updated": "2026-12-18 01:24:44 -0800",
+      "summary": "tbdavid2019 closed tbdavid2019/moobook-888-launcher#1 · December 18, 2026 01:24 docs: 補充 momoBOOK 只能啟用一個 HOME 桌面的注意事項 #1 感謝分享 molauncher，桌面很好看，在彩色機（ME0701-C-N，V05）上本機編譯後運作正常。 這個 PR 只改 README：在「第三步：安全護欄」補一條「同時只能啟用一個桌面」的注意事項。 背景 ：我原本照 LZ-cpu326/momobook-open 的流程裝了 Olaunc… +4 -0 1 comment"
+    },
+    {
+      "title": "tbdavid2019 pushed moobook-888-launcher",
+      "url": "https://github.com/tbdavid2019/moobook-888-launcher/compare/67d4f79d47...e190e3e954",
+      "updated": "2026-12-19 10:56:41 UTC",
+      "summary": "tbdavid2019 pushed to main in tbdavid2019/moobook-888-launcher · December 19, 2026 10:56 1 commit to main e190e3e feat: integrate momobook-tune E-Ink tuning, wireless transfer, HA/cov…"
+    },
+    {
+      "title": "tbdavid2019 pushed moobook-888-launcher",
+      "url": "https://github.com/tbdavid2019/moobook-888-launcher/compare/e190e3e954...9bbdeed951",
+      "updated": "2026-12-19 11:18:07 UTC",
+      "summary": "tbdavid2019 pushed to main in tbdavid2019/moobook-888-launcher · December 19, 2026 11:18 1 commit to main 9bbdeed chore(license): relicense combined derivative work under GNU AGPL-3.0…"
+    },
+    {
       "title": "tbdavid2019 pushed 888keep",
       "url": "https://github.com/tbdavid2019/888keep/compare/6c569b5799...082546f19b",
       "updated": "2026-12-18 11:03:17 UTC",
@@ -11,27 +29,9 @@
       "url": "https://github.com/tbdavid2019/webtalk/compare/0484696eea...26b9947daa",
       "updated": "2026-12-18 03:19:06 UTC",
       "summary": "tbdavid2019 pushed to main in tbdavid2019/webtalk · December 18, 2026 03:19 1 commit to main 26b9947 fix(deps): bump vite to 7.3.8 for Dependabot"
-    },
-    {
-      "title": "tbdavid2019 pushed 888keep",
-      "url": "https://github.com/tbdavid2019/888keep/compare/9d1156040b...b1306f3df5",
-      "updated": "2026-12-18 10:22:37 UTC",
-      "summary": "tbdavid2019 pushed to main in tbdavid2019/888keep · December 18, 2026 10:22 1 commit to main b1306f3 Add Cloudflare Worker self-host deployment (888keep)"
-    },
-    {
-      "title": "tbdavid2019 pushed newsnow",
-      "url": "https://github.com/tbdavid2019/newsnow/compare/19e53aedf2...111aedb06f",
-      "updated": "2026-12-18 06:22:02 UTC",
-      "summary": "tbdavid2019 pushed to main in tbdavid2019/newsnow · December 18, 2026 06:22 1 commit to main 111aedb fix(dnd): update preserveOffsetOnSource import for @atlaskit/pragmati…"
-    },
-    {
-      "title": "tbdavid2019 pushed fe-3d-particles",
-      "url": "https://github.com/tbdavid2019/fe-3d-particles/compare/e2ffa1c98f...d8a0506577",
-      "updated": "2026-12-18 03:15:46 UTC",
-      "summary": "tbdavid2019 pushed to main in tbdavid2019/fe-3d-particles · December 18, 2026 03:15 1 commit to main d8a0506 fix(deps): bump vite to 7.3.8 for Dependabot"
     }
   ],
-  "lastSyncedAt": "2026-12-20T13:59:27.482Z",
+  "lastSyncedAt": "2026-12-20T22:58:47.129Z",
   "syncStatus": "ok",
   "excludedRepositories": [
     "david888-bento-portfolio"

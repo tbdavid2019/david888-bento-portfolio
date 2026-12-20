@@ -76,6 +76,12 @@ export type BentoLinkIcon =
     | 'podcast'
     | 'gamepad-2'
     | 'shield-check'
+    | 'terminal'
+    | 'globe'
+    | 'image'
+    | 'sticky-note'
+    | 'layout-dashboard'
+    | 'tablet'
     | (string & {});
 export type BentoLinkRuntimeStatus = 'paused' | 'sleeping';
 

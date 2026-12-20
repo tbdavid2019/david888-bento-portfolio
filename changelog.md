@@ -1,5 +1,20 @@
 # Changelog
 
+## [2026-12-21] - Sync Latest `tbdavid2019` GitHub Projects & Flagship Domains (`font`, `webtalk`, `a2a`, and 15+ Production Repos)
+
+### Flagship Showcase & Portfolio Catalog (`components/FlagshipShowcase.tsx`, `data/bento-links.json`, `data/github-featured.json`)
+- **擴充 10 大主力線上系統 (`components/FlagshipShowcase.tsx`)**：新增 `font.david888.com`（888 字體檔加工台）、`webtalk.david888.com`（WebTalk 333 免後端網站即時聊天室與 AI 摘要）與 `a2a.david888.com`（888a2a-lite 公用 A2A Agent 通訊中繼與多代理協作大廳），並為 `podcast.david888.com`、`qi.david888.com` 與 `storepulse.david888.com` 補齊公開 `repoUrl`。
+- **更新與補齊 `data/bento-links.json` GitHub 最新專案**：
+  - 修正 **WebTalk 333** 網址由舊版 `webtalk-nine.vercel.app` 升級至正式網域 `https://webtalk.david888.com/`，升級為主力系統（`flagship: true`）並補上 `chrome-webtalk` 原始碼連結；將 **888 字體檔加工台**（`font.david888.com`）標記為主力系統。
+  - 新增 **888a2a-lite**（`https://a2a.david888.com/`）、**888CloudSSH**（`https://ssh.david888.com/`）、**888keep**（`https://keep.david888.com/`）、**888IP**（`https://ip.david888.com/` 與 `/mcp` 遠端診斷端點）、**333shortlink**（`https://glsoft.ai/`）、**888 圖片工具箱**（`888imgtools`）、**888 系列繁體字型**（`fonts-TW`，30★）、**newsnow**（`https://news.david888.com/`）、**AI Hedge Fund API v2.0**（`https://hedgeapi.afpicapital.com/` 與 `/skill.md`，64★）、**Stock Index API**（`stock-index-api`）、**ClawDashboard2**（18★）、**momoBOOK 開放式改機方案 & E-Ink 閱讀桌面**（`moobook-888-launcher`，20★）、**AI Avatar Bot**、**OSINT Monitor**、**企業日報／週報回報系統**（`dailyweeklyReport`）、**Nook (WebTalk Vue)**、**888漫步旅遊**（`888travel`）與 **Cyberpunk 3D 粒子手勢互動系統**（`fe-3d-cinema`）。
+  - 為既有 25+ 個公開開源項目（`store-pulse`、`taiwan-company-network`、`888box`、`888tools`、`888wiki`、`888desturl`、`qimen`、`life-destiny-kline`、`answerbook-api`、Telegram/LINE bots、Chrome 公開擴充套件、3D 視覺專案等）補齊 `repoUrl`（嚴格排除私有倉庫）。
+- **圖示與同步資料更新 (`types/index.ts`, `components/cards/BentoLinkCard.tsx`, `data/github-featured.json`, `public/*`)**：
+  - 於 `BentoLinkCard` 與 `types/index.ts` 新增 `terminal`、`globe`、`image`、`sticky-note`、`layout-dashboard`、`tablet` 圖示註冊。
+  - 更新 `data/github-featured.json` 並重新執行 `npm run prebuild`，同步更新 `data/github-context-cache.json`、`public/llms.txt`、`public/llms-full.txt`、`public/site-context.json`、`public/feed-summary.json`、`public/rss.xml`、`public/sitemap.xml` 與 `public/github-activity.json`。
+  - 同步更新 `test/portfolio-taxonomy.test.mjs`、`test/bento-navigation.test.mjs` 與 `test/site-search.test.mjs` 驗證新網域、分類數量與欄位完整性。
+- **2MD 網域全面遷移至 `https://2md.david888.com/`**：
+  - 移除並替換 `components/FlagshipShowcase.tsx`、`data/bento-links.json`、`data/profile-content.{zh,en}.md`、`scripts/threads-context.mjs`、`components/BentoGrid.tsx`、`index.css`、`README.md`、`openspec/specs/scheduled-context-sync/spec.md`、`test/context-sync.test.mjs`、`test/bento-navigation.test.mjs` 及生成檔案中的 `2md.aiurl.tw` 為 `2md.david888.com`。
+
 ## [2026-12-20] - Clarify Engagement Team-Size Flexibility Copy (修正合作方式「100+ 人」易被誤解為接案門檻之文案)
 
 ### Copy & UX Conversion (`components/ExecutiveBriefing.tsx`, `data/profile-content.zh.md`, `data/profile-content.en.md`)

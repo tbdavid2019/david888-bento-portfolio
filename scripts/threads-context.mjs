@@ -3,7 +3,7 @@ import path from 'path';
 import crypto from 'crypto';
 
 export const THREADS_PROFILE_URL = 'https://www.threads.com/@david888.chiang';
-export const THREADS_2MD_URL = `https://2md.aiurl.tw/${THREADS_PROFILE_URL}`;
+export const THREADS_2MD_URL = `https://2md.david888.com/${THREADS_PROFILE_URL}`;
 export const THREADS_ARCHIVE_LIMIT = 40;
 
 const OWN_POST_LINK_RE = /\[([^\]]+)\]\((https:\/\/www\.threads\.com\/@david888\.chiang\/post\/([A-Za-z0-9_-]+))\)/g;
@@ -286,7 +286,7 @@ export async function syncThreadsArchive({
     await fs.writeFile(archivePath, `${JSON.stringify(updated, null, 2)}\n`, 'utf8');
     return updated;
   } catch (err) {
-    console.warn('Unable to sync Threads context via 2md.aiurl.tw:', err?.message || err);
+    console.warn('Unable to sync Threads context via 2md.david888.com:', err?.message || err);
     const stalePayload = {
       ...existing,
       sourceUrl: THREADS_PROFILE_URL,

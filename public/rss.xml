@@ -6,28 +6,84 @@
     <atom:link href="https://david888.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Unified feed of David Chiang blog articles, podcast episodes, GitHub repositories, and original Threads notes.</description>
     <language>zh-Hant</language>
-    <lastBuildDate>Sun, 20 Dec 2026 13:59:27 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:58:47 GMT</lastBuildDate>
+    <item>
+      <title>OpenCCFontGenerator</title>
+      <link>https://github.com/tbdavid2019/OpenCCFontGenerator</link>
+      <guid isPermaLink="false">github-repo:OpenCCFontGenerator</guid>
+      <pubDate>Sun, 20 Dec 2026 22:32:58 GMT</pubDate>
+      <category>github</category>
+      <description>製作一個自動字型， 可以把 簡體字 看成 繁體字 https://font.david888.com/ [Python] ★1</description>
+    </item>
+    <item>
+      <title>888box</title>
+      <link>https://github.com/tbdavid2019/888box</link>
+      <guid isPermaLink="false">github-repo:888box</guid>
+      <pubDate>Sun, 20 Dec 2026 22:26:59 GMT</pubDate>
+      <category>github</category>
+      <description>圖床和影片床－https://box.david888.com [PHP]</description>
+    </item>
+    <item>
+      <title>store-pulse</title>
+      <link>https://github.com/tbdavid2019/store-pulse</link>
+      <guid isPermaLink="false">github-repo:store-pulse</guid>
+      <pubDate>Sun, 20 Dec 2026 21:59:24 GMT</pubDate>
+      <category>github</category>
+      <description>多店面 google maps 評論管理 https://storepulse.david888.com/ [HTML]</description>
+    </item>
+    <item>
+      <title>telegram-Channel-web</title>
+      <link>https://github.com/tbdavid2019/telegram-Channel-web</link>
+      <guid isPermaLink="false">github-repo:telegram-Channel-web</guid>
+      <pubDate>Sun, 20 Dec 2026 21:52:48 GMT</pubDate>
+      <category>github</category>
+      <description>把 tg 頻道轉成 Website , https://telegram.david888.com [JavaScript]</description>
+    </item>
+    <item>
+      <title>github-status</title>
+      <link>https://github.com/tbdavid2019/github-status</link>
+      <guid isPermaLink="false">github-repo:github-status</guid>
+      <pubDate>Sun, 20 Dec 2026 21:45:26 GMT</pubDate>
+      <category>github</category>
+      <description>github個人統計 [JavaScript]</description>
+    </item>
     <item>
       <title>chrome-webtalk</title>
       <link>https://github.com/tbdavid2019/chrome-webtalk</link>
       <guid isPermaLink="false">github-repo:chrome-webtalk</guid>
-      <pubDate>Sun, 20 Dec 2026 13:59:11 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 21:40:32 GMT</pubDate>
       <category>github</category>
       <description>在任何網站上與他人匿名即時聊天！在任何網站使用AI重點摘要！這是一個去中心化、無伺服器的匿名聊天瀏覽器擴充套件程序，利用 WebRTC 進行端到端加密通訊。所有資料都儲存在本地，所一你不用擔心隱私，目的是為每個網站擴展聊天室的功能。https://webtalk-nine.ve…</description>
+    </item>
+    <item>
+      <title>moobook-888-launcher</title>
+      <link>https://github.com/tbdavid2019/moobook-888-launcher</link>
+      <guid isPermaLink="false">github-repo:moobook-888-launcher</guid>
+      <pubDate>Sun, 20 Dec 2026 21:28:47 GMT</pubDate>
+      <category>github</category>
+      <description>MOMOBOOK 改機 Minimal molauncher — momoBOOK 開放式改機全套方案 &amp; E-Ink 閱讀桌面 [Kotlin] ★20</description>
     </item>
     <item>
       <title>888CloudSSH</title>
       <link>https://github.com/tbdavid2019/888CloudSSH</link>
       <guid isPermaLink="false">github-repo:888CloudSSH</guid>
-      <pubDate>Sun, 20 Dec 2026 13:58:37 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 14:00:50 GMT</pubDate>
       <category>github</category>
       <description>CloudSSH independent distribution with Traditional Chinese support https://ssh.david888.com [TypeScript]</description>
+    </item>
+    <item>
+      <title>answerbook-api</title>
+      <link>https://github.com/tbdavid2019/answerbook-api</link>
+      <guid isPermaLink="false">github-repo:answerbook-api</guid>
+      <pubDate>Sun, 20 Dec 2026 13:59:56 GMT</pubDate>
+      <category>github</category>
+      <description>解答之書 api (可以架在 cloudflare worker / kv 上) [JavaScript] ★6</description>
     </item>
     <item>
       <title>david888-bento-portfolio</title>
       <link>https://github.com/tbdavid2019/david888-bento-portfolio</link>
       <guid isPermaLink="false">github-repo:david888-bento-portfolio</guid>
-      <pubDate>Sun, 20 Dec 2026 13:54:27 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 13:59:47 GMT</pubDate>
       <category>github</category>
       <description>https://david888.com [TypeScript]</description>
     </item>
@@ -136,76 +192,20 @@
       <description>cloudflare 上的 telegram bot , 免費帳號 https://t.me/oli_photo_bot [JavaScript] ★3</description>
     </item>
     <item>
+      <title>888keep</title>
+      <link>https://github.com/tbdavid2019/888keep</link>
+      <guid isPermaLink="false">github-repo:888keep</guid>
+      <pubDate>Sun, 20 Dec 2026 10:29:25 GMT</pubDate>
+      <category>github</category>
+      <description>可以在 cloudflare 上運行的 Google keep 類似 [TypeScript]</description>
+    </item>
+    <item>
       <title>qimen</title>
       <link>https://github.com/tbdavid2019/qimen</link>
       <guid isPermaLink="false">github-repo:qimen</guid>
       <pubDate>Sun, 20 Dec 2026 10:20:35 GMT</pubDate>
       <category>github</category>
       <description>奇門遁甲 梅花易數 塔羅牌 八字 月老 https://qi.david888.com [JavaScript] ★1</description>
-    </item>
-    <item>
-      <title>888news</title>
-      <link>https://github.com/tbdavid2019/888news</link>
-      <guid isPermaLink="false">github-repo:888news</guid>
-      <pubDate>Sun, 20 Dec 2026 09:53:27 GMT</pubDate>
-      <category>github</category>
-      <description>全球科技與 AI 情報雷達 · 每日精選 · 多語系熱點聚合與自動簡報 https://news2.david888.com [TypeScript] ★1</description>
-    </item>
-    <item>
-      <title>tw_road_fix_map</title>
-      <link>https://github.com/tbdavid2019/tw_road_fix_map</link>
-      <guid isPermaLink="false">github-repo:tw_road_fix_map</guid>
-      <pubDate>Sun, 20 Dec 2026 09:52:18 GMT</pubDate>
-      <category>github</category>
-      <description>台灣施工地圖 [JavaScript]</description>
-    </item>
-    <item>
-      <title>8882fa</title>
-      <link>https://github.com/tbdavid2019/8882fa</link>
-      <guid isPermaLink="false">github-repo:8882fa</guid>
-      <pubDate>Sun, 20 Dec 2026 06:17:01 GMT</pubDate>
-      <category>github</category>
-      <description>888 2FA - Two Factor Authenticator using Cloudflare Workers (繁體中文 / 簡體中文 / English) [JavaScript]</description>
-    </item>
-    <item>
-      <title>2026-12-20 Anthropic封鎖預訓練研究引爆科學自由論戰、Wix扣押網域再現數位主權危機</title>
-      <link>https://podcast.david888.com/post/2026-12-20</link>
-      <guid isPermaLink="false">podcast:https://podcast.david888.com/post/2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 00:30:48 GMT</pubDate>
-      <category>podcast</category>
-      <description>詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-20 Anthropic 宣布在公開模型封鎖大型語言模型預訓練研究並保留內部模型權限，點燃科學自由論戰與抵制授權潮；Opus 5.5 生物安全誤殺與 Rattle 驗證解析器漏洞也成焦點。此外，Wix 遭控退款鎖帳並扣押網域、GitLab 導入後量子 SSH、Linux 驅動讓 M5 Max 順跑《電馭叛客 2077》達 72 FPS，還有 Google 開源人體模型 GNM 與經典玩具 Bongo Cat 登場。</description>
-    </item>
-    <item>
-      <title>github-status</title>
-      <link>https://github.com/tbdavid2019/github-status</link>
-      <guid isPermaLink="false">github-repo:github-status</guid>
-      <pubDate>Sat, 19 Dec 2026 21:28:41 GMT</pubDate>
-      <category>github</category>
-      <description>github個人統計 [JavaScript]</description>
-    </item>
-    <item>
-      <title>openclaw-docs-skill</title>
-      <link>https://github.com/tbdavid2019/openclaw-docs-skill</link>
-      <guid isPermaLink="false">github-repo:openclaw-docs-skill</guid>
-      <pubDate>Sat, 19 Dec 2026 09:47:21 GMT</pubDate>
-      <category>github</category>
-      <description>npx -y openclaw-docs-skill@latest 自動每日更新, 讓你的LLM有面對openclaw疑難雜症處理的能力。This is an Agent Skill designed for AI coding assistants (like Claude…</description>
-    </item>
-    <item>
-      <title>2026-12-19 Anna&apos;s Archive 1.7 PB 種子保衛戰、AI 評測 12 項遭判失真</title>
-      <link>https://podcast.david888.com/post/2026-12-19</link>
-      <guid isPermaLink="false">podcast:https://podcast.david888.com/post/2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 00:30:48 GMT</pubDate>
-      <category>podcast</category>
-      <description>詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-19 本日聚焦 Anna&apos;s Archive 關站後的去中心化存續，從 swarmholler 索引、ATor 種子分診對照掃書判例；深入解析 AI 評測軌跡稽核，揭露環境瑕疵與作弊真相。並涵蓋 30 MB 代理 Dive Makeup、動畫工具 cinetic、ESP32 跑 LTE、歐洲後量子憑證 Magnolia、Gmail 外寄保留、HN 聚會與德國 IP 留存案。</description>
-    </item>
-    <item>
-      <title>tbdavid2019 pushed 888keep</title>
-      <link>https://github.com/tbdavid2019/888keep/compare/6c569b5799...082546f19b</link>
-      <guid isPermaLink="false">github-activity:https://github.com/tbdavid2019/888keep/compare/6c569b5799...082546f19b</guid>
-      <pubDate>Fri, 18 Dec 2026 11:03:17 GMT</pubDate>
-      <category>github</category>
-      <description>tbdavid2019 pushed to main in tbdavid2019/888keep · December 18, 2026 11:03 1 commit to main 082546f Fix Dependabot glob/minimatch/tmp alerts via overrides</description>
     </item>
   </channel>
 </rss>
