@@ -1,44 +1,44 @@
-# Turning Technology Investments into Business Returns; Empowering Engineering Organizations to Drive Enterprise Growth
+# Build technology that actually solves problems—without wasting budget or time.
 
-> Leading 100+ person teams, mastering complex systems, and speaking plain business. A CTO's job goes beyond building software—it is about controlling costs, managing risk, keeping teams shipping, and giving the business peace of mind.
+> Comfortable building from 0 to 1 with lean teams or leading up to 100+ people across regions; open to software platforms, AI, embodied AI, and new technical domains. The goal isn't slide decks—it's shipping things that work.
 
-What enterprises truly lack is a leader who combines large-scale engineering organization management with deep technical mastery—able to make the right strategic calls during critical technology decisions, establish technical baselines, and take full ownership of execution. With over a decade of multinational leadership, I have led multinational commerce platform engineering and vendor teams managing core operations and architectural resilience, as well as integrated multinational consumer electronics CRM/ERP data flows to eliminate organizational silos and accelerate operational delivery.
+Over a decade of engineering leadership and architecture experience. Past work includes leading multinational commerce platform and external vendor teams, plus integrating CRM / ERP data flows for a global consumer electronics brand. Today, I'm open to any team size, schedule, industry, or technical domain—if there's a real technical problem worth solving, let's talk.
 
-## A CTO's 5 Commitments (Addressing the 5 Imperatives of Boards & CEOs)
+## 5 Working Principles
 
-### 1. [Strategic Judgment] Align Technology Investments with Business Growth, Never Stray
-- Business-Driven, No Trend-Chasing: Choosing technology simply because it is fashionable—wasting tens of millions only to scrap it two years later—is the single biggest drag on business expansion. I anchor technical roadmaps strictly to 3–5 year business models, ensuring every foundational investment genuinely enables multi-year scale.
+### 1. [Direction] Pick tech for the business, not hype
+- Practical choices, no hype: Picking the trendiest stack only to scrap it later wastes time and money. Choose technology around real business needs—use proven tools when they fit, and avoid unnecessary complexity.
 
-### 2. [Business Return] Precision ROI Accounting, Eliminating Engineering Waste
-- Fiscal Discipline, Maximizing ROI: Anyone can solve problems by spending more money on servers or mindless hiring—that requires zero technical capability. I rigorously audit architectural compute overhead and developer output, trimming bloated cloud invoices. We talk purely in business returns (reducing fulfillment cost, increasing operational leverage). Spend where needed; burn nothing unnecessarily.
+### 2. [Cost Control] Know what's worth spending on
+- Spend smart, trim waste: Anyone can throw more servers or headcount at a problem. Find the real bottlenecks and cloud waste first, and put budget where it actually pays off.
 
-### 3. [Organizational Leadership] Leading 100+ Person Teams, Engineering High-Delivery Organizations
-- Setting Baselines, Building Autonomous Teams: As engineering orgs scale, delivery efficiency often plummets due to siloed communication. I establish practical engineering standards and technical baselines. Having directly managed 100+ person teams and external vendor partners, I institute clear ownership, robust cadences, and continuous delivery disciplines.
+### 3. [Team Leadership] Any team size, clear ownership
+- Any team size works: Help small teams set up practical workflows from 0 to 1, backed by hands-on experience leading up to 100+ people and external vendor teams across regions.
 
-### 4. [Risk Ownership] Taking Full Command During System Crises & Complex Roadblocks
-- Eliminating SPOF, Total Accountability: When crisis hits, true leadership never passes blame to external vendors or legacy tech debt. Armed with deep architectural penetration, I step directly onto the front line during multi-channel integrations (banking, payments, promos, logistics), single points of failure (SPOF), and tangled data flows—locking down defenses and protecting business continuity.
+### 4. [Ownership] Face hard problems directly
+- Jump in when it breaks: Don't blame vendors or legacy debt. When integrations stall or single points of failure (SPOF) show up, dig into the actual code and architecture to stabilize things first.
 
-### 5. [Execution & Delivery] No Slide-Deck CTOs—Penetrating the Bottom Layer to Deliver Results
-- Deep Grounding, Executing Decisions: Drawing architecture diagrams in boardrooms is easy; the real difficulty is aligning complex strategy into shipping software. I combine executive strategic vision with hands-on technical depth—using technical mastery not to show off, but to validate feasibility, establish baselines, and turn grand roadmaps into tangible business outcomes.
+### 5. [Execution] Don't just talk—ship it
+- Build what you advise: Drawing diagrams is easy; shipping is hard. I still write code, deploy, and maintain live systems so my advice stays grounded and buildable.
 
-## Have a Technical Challenge? Let's Talk Through It
+## Have a Technical Challenge? Let's Talk
 
 ### 1. System Health Check & Tech Assessment
 
-For systems that feel too complex to touch, before deciding whether to refactor, or when evaluating technical health prior to an investment or partnership (including pre-investment Tech DD). Deliver a plain-language audit of architecture, code quality, security settings, and an actionable optimization roadmap.
+For systems that feel too complex to touch, before deciding whether to refactor, or when evaluating technical health prior to an investment or partnership (including pre-investment Tech DD). Deliver a plain-language report on architecture, code quality, security settings, and concrete next steps.
 
 ### 2. Flexible Technical Advisory
 
-No 12-month lock-in required—one-off reviews, monthly/quarterly retainers, project accompaniment, or annual partnerships are all welcome. Scope is domain-agnostic, spanning technical debt cleanup, system integration, cloud cost optimization, AI applications, embodied AI, emerging technologies, and mentoring engineering leads.
+No 12-month lock-in—one-off reviews, monthly/quarterly retainers, project accompaniment, or long-term partnerships all work. Domain-agnostic scope spanning enterprise integration, AI applications, embodied AI, and hiring/mentoring tech leads.
 
 ### 3. CTO / VP of Engineering
 
-Open to full-time technology leadership roles across growing startups, SMEs, listed groups, and multinational companies (any team size). Able to build engineering baselines from 0 to 1 for lean teams, backed by hands-on experience leading up to 100+ person engineering organizations.
+Open to leadership roles across startups, SMEs, and enterprises (any team size or domain). Build workflows from 0 to 1 for lean teams, backed by experience leading up to 100+ people across regions.
 
-## Key Track Record & Live Systems
+## Past Experience & Live Systems
 
-- 100+ Person Engineering & Vendor Leadership: Led multinational commerce platform engineering and external vendor teams, managing core architecture, multi-currency checkout, and operational stability.
-- Multinational CRM / ERP Cross-System Integration: Integrated customer service, Salesforce, HubSpot, RingCentral telephony, and ERP inventory data flows for a global consumer electronics brand—breaking down departmental silos and eliminating manual friction.
-- 180+ GitHub Repositories & Flagship Systems: Beyond enterprise management, actively building, deploying, and maintaining live products. Actively operating 7 flagship platforms: 888 StockBot 2.0 (valuation), 888 StockQuant (time-series forecasting), 888news (tech intelligence & MCP), 2MD (2md.aiurl.tw web/document parser, PP-OCRv4 table reconstruction & PII shield), Store Pulse (storepulse.david888.com Google Maps branch review & anti-hallucination analysis), DAVID888 Daily podcast, and 333 Qi Men Dun Jia calendar system.
+- Engineering & Vendor Leadership (up to 100+): Led multinational commerce platform engineering and external vendor teams covering core architecture and day-to-day stability.
+- Cross-System CRM / ERP Integration: Connected customer service, Salesforce, HubSpot, RingCentral telephony, and ERP inventory flows for a global consumer electronics brand to cut manual handoffs.
+- 180+ GitHub Repositories & 7 Live Systems: Actively building and operating 888 StockBot 2.0, 888 StockQuant, 888news, 2MD (2md.aiurl.tw), Store Pulse (storepulse.david888.com), DAVID888 Daily podcast, and 333 Qi Men Dun Jia.
 
-> Have questions? No need to rush into an engagement—let's talk through the problem first.
+> No need to rush into an engagement—let's talk through the problem first.

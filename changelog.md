@@ -11,6 +11,8 @@
 
 - **精簡去廢話與移除頁首「電商」標籤 (`components/Navbar.tsx`, `components/ExecutiveBriefing.tsx`, `data/capabilities.json`)**：移除頁首副標「大型電商架構」限制，將三張合作卡片全面精簡為短句直白說法，刪除冗長套話。
 
+- **重寫 `data/profile-content.{zh,en}.md`（5 大原則與簡介）**：全面改為短句直白口語，移除「親手建立技術基準」「隻身掌控大局」「拒絕簡報技術長」等企管套話與限制，並同步更新 `ProfileIntroduction.tsx` 卡片樣式比對前綴。
+
 ## [2026-12-20] - Impeccable & EGM Full Audit Remediation (安全性強化、無障礙/對比度修復、文件與規格對齊)
 
 ### Security & Backend Integrity (`vite.config.ts`, `api/contact.ts`, `lib/contact-core.ts`, `lib/crm.ts`, `lib/mailer.ts`, `functions/index.js`, `lib/webmcp.ts`, `scripts/*.mjs`)

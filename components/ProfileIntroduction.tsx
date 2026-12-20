@@ -512,6 +512,16 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
 
             if (block.kind === 'bullet') {
               const isCommitmentAnswer =
+                block.text.startsWith('選對技術') ||
+                block.text.startsWith('算清成本') ||
+                block.text.startsWith('團隊大小都能帶') ||
+                block.text.startsWith('遇到問題直接進場') ||
+                block.text.startsWith('講完要能做出來') ||
+                block.text.startsWith('Practical choices') ||
+                block.text.startsWith('Spend smart') ||
+                block.text.startsWith('Any team size works') ||
+                block.text.startsWith('Jump in when it breaks') ||
+                block.text.startsWith('Build what you advise') ||
                 block.text.startsWith('商業導向') ||
                 block.text.startsWith('開源節流') ||
                 block.text.startsWith('建立基準') ||

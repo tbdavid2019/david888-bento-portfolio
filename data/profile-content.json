@@ -1,55 +1,55 @@
 {
   "zh": {
-    "headline": "讓技術投資產生商業回報，讓研發組織支撐企業成長。",
-    "subHeadline": "百人團隊帶得動，複雜系統搞得定，商業問題講得清。技術長的工作，不只是把系統做出來，更要管得住成本、控制得了風險，讓團隊持續交付，讓企業放心做生意。",
+    "headline": "讓技術真正解決問題，不亂燒錢、也不亂走彎路。",
+    "subHeadline": "小團隊能從 0 到 1 建起來，百人跨區團隊也帶過；軟體系統、AI 應用到具身智能等新領域都能談。重點不是畫漂亮的架構圖，而是把事情做對、做出來。",
     "body": [
       {
         "kind": "paragraph",
-        "text": "企業真正稀缺的，是既有百人大型研發組織的管理經驗，又有足夠的底層技術深度——能在企業面臨重大技術決策與系統危機時做出正確戰略判斷，並親手建立技術基準、負責把決策徹底落地。十多年跨國技術管理與架構實戰，曾帶領跨國大型商務平台工程與外部 Vendor 團隊負責核心營運與架構維護，並整合跨國消費性電子品牌客服與 CRM / ERP 跨系統資料流，打通資訊孤島、提升營運交付效率。"
+        "text": "十多年技術管理與架構實戰經驗。曾帶領跨國商務平台工程與外部 Vendor 團隊，也整合過跨國消費性電子品牌的客服與 CRM / ERP 資料流。現在不限公司規模、不限合作週期，也不限定產業與技術領域——只要有值得解決的技術問題，都歡迎直接聊。"
       },
       {
         "kind": "sectionTitle",
-        "text": "一個 CTO 的 5 大承諾（經營層與董事會最關心的 5 大命題）"
+        "text": "5 個做事原則"
       },
       {
         "kind": "sectionTitle",
-        "text": "1.【戰略判斷】技術投資對齊商業增長，絕不讓架構走錯路"
+        "text": "1.【選對方向】技術跟著業務走，不盲目追新"
       },
       {
         "kind": "bullet",
-        "text": "商業導向、拒絕盲目追新：技術選型若只挑時髦的，砸了幾千萬兩年後全盤作廢，就是業務擴張的最大絆腳石。我始終以未來 3–5 年的商業模型為依歸做技術選型；不為技術而技術，確保每一筆基礎建設投資都能實質承載業務規模化擴張。"
+        "text": "選對技術，不追流行：只挑當下最紅的技術，砸錢做完才發現用不到，是最常見的浪費。技術選型回到業務實際需求，該用成熟的就用成熟的，不為了炫技增加維護負擔。"
       },
       {
         "kind": "sectionTitle",
-        "text": "2.【商業回報】算得清投入產出比（ROI），嚴控研發成本與隱性浪費"
+        "text": "2.【算清成本】該花的錢花，不該燒的別燒"
       },
       {
         "kind": "bullet",
-        "text": "開源節流、精算商業回報：加錢堆機器、盲目擴編誰都會，那毫無技術含金量。全面審視技術架構的冗餘運算與研發人效，清理虛胖的雲端帳單；只用商業回報（降低履約成本、提高運營槓桿）與經營層對話，該花的錢要花，不該浪費的絕不亂燒。"
+        "text": "算清成本，不做無效擴編：靠加機器、加人手硬堆誰都會。先看清楚效能瓶頸與雲端帳單浪費在哪裡，把資源留給真的有回報的地方。"
       },
       {
         "kind": "sectionTitle",
-        "text": "3.【組織領導】百人團隊帶得動，建立高交付力的研發組織"
+        "text": "3.【帶動團隊】不限團隊規模，把流程與分工理順"
       },
       {
         "kind": "bullet",
-        "text": "建立基準、打造自主交付團隊：工程團隊擴大後往往效率腰斬、跨部門各自為政。以實戰標準建立工程文化與技術基準；親自管理過百人規模組織與跨國 Vendor 團隊，懂得立規矩、排權責、抓進度，讓組織具備持續自主交付的硬實力。"
+        "text": "團隊大小都能帶：小團隊可以從 0 到 1 把開發流程與分工理順；也實際帶過 100+ 人跨區工程與外部 Vendor 團隊，清楚怎麼讓大家各自把事做好、準時交付。"
       },
       {
         "kind": "sectionTitle",
-        "text": "4.【風險承擔】在系統危機與複雜僵局面前，敢負全責掌控大局"
+        "text": "4.【敢扛風險】遇到系統問題直接面對，不甩鍋"
       },
       {
         "kind": "bullet",
-        "text": "隻身掌控大局、消除單點故障（SPOF）：關鍵時刻不甩鍋給外部廠商或前人技術債。具備深厚底層技術穿透力，面對銀行/金流/優惠/物流等多方渠道串接、單點故障與複雜商業毛線團時，親臨第一線排查瓶頸、設下防線，在系統面臨挑戰時穩住核心生意。"
+        "text": "遇到問題直接進場：不把責任推給外包廠商或前人技術債。面對跨系統串接、單點故障（SPOF）或突發狀況，直接看底層程式碼與架構找原因，先把系統穩住再談長期改善。"
       },
       {
         "kind": "sectionTitle",
-        "text": "5.【執行落地】拒絕簡報技術長，複雜戰略穿透底層徹底落地"
+        "text": "5.【把事做完】不只開會講簡報，要能真的落地"
       },
       {
         "kind": "bullet",
-        "text": "穿透底層、負責把決策做出來：開會畫架構圖很簡單，真正難的是把複雜戰略咬合交付。懂戰略高度，同時擁有親自動手的技術底氣；技術深度是用來驗證戰略是否可行並為團隊建立基準，把宏大戰略拆解成扎扎實實的交付成果。"
+        "text": "講完要能做出來：畫架構圖很簡單，難的是實際交付。平時自己也持續寫程式、部署與維運線上系統，確保給的建議做得到、能上線。"
       },
       {
         "kind": "sectionTitle",
@@ -69,7 +69,7 @@
       },
       {
         "kind": "paragraph",
-        "text": "不一定需要綁一年——單次諮詢、按月、按季、專案陪跑或長期配合皆可。涵蓋技術債清理、跨系統整合、雲端成本優化、AI 應用到具身智能等跨領域技術選型與架構規劃，也可協助面試與培育技術主管。"
+        "text": "不綁年約——單次諮詢、按月、按季、專案陪跑或長期配合皆可。不限產業與技術領域，從企業系統整合、AI 應用到具身智能等新興技術方向都能談，也可協助面試與培育技術主管。"
       },
       {
         "kind": "sectionTitle",
@@ -77,85 +77,85 @@
       },
       {
         "kind": "paragraph",
-        "text": "開放成長期新創、中小企業、上市櫃與跨國公司的全職技術領導職務（團隊規模不限），從技術策略到實際交付都能參與。小團隊可從 0 到 1 建立工程基準與交付節奏，亦具備實際帶領 100+ 人工程組織的實戰經驗。"
+        "text": "開放新創、中小企業到大型企業的技術領導職務（團隊規模與領域不限）。小團隊可從 0 到 1 建流程，也有帶過 100+ 人跨區團隊的經驗。"
       },
       {
         "kind": "sectionTitle",
-        "text": "說了這麼多，實際做過什麼？"
+        "text": "過往經歷與線上系統"
       },
       {
         "kind": "bullet",
-        "text": "100+ 人研發組織與 Vendor 管理：帶領跨國大型商務平台工程與外部 Vendor 團隊，負責核心架構維護、多幣別結帳與營運穩定性。"
+        "text": "跨國研發與 Vendor 管理（最高 100+ 人）：曾帶領跨國商務平台工程與外部 Vendor 團隊，負責核心架構維護與日常穩定營運。"
       },
       {
         "kind": "bullet",
-        "text": "跨國 CRM / ERP 跨系統整合：串接跨國消費性電子品牌客服、Salesforce、HubSpot、RingCentral 語音系統與 ERP 庫存資料流，打通跨部門資訊孤島，消除人工傳遞摩擦。"
+        "text": "跨系統 CRM / ERP 資料流整合：串接跨國消費性電子品牌客服、Salesforce、HubSpot、RingCentral 語音系統與 ERP 庫存資料，減少人工重複作業。"
       },
       {
         "kind": "bullet",
-        "text": "180+ GitHub 專案與主力線上系統：除了企業管理工作，也持續開發、部署與維護實際上線的產品。技術不是只停留在簡報裡。長期維運 7 大主力線上系統，包含 888 StockBot 2.0、888 StockQuant、888news 科技情報彙整、2MD (2md.aiurl.tw) 網頁與文件解析／PP-OCRv4 表格重建／個資去識別化引擎、Store Pulse (storepulse.david888.com) Google Maps 多分店評價與避雷分析系統、DAVID888 Daily 語音播客與 333 奇門遁甲曆法決策系統。"
+        "text": "180+ GitHub 專案與 7 個線上系統：除了管理工作，也持續開發並維運實際上線的產品，包含 888 StockBot 2.0、888 StockQuant、888news 科技情報彙整、2MD (2md.aiurl.tw)、Store Pulse (storepulse.david888.com)、DAVID888 Daily 播客與 333 奇門遁甲曆法系統。"
       },
       {
         "kind": "note",
-        "text": "有問題，不必急著決定合作。先把問題聊清楚比較重要。"
+        "text": "不必急著決定合作，有問題先把問題聊清楚就好。"
       }
     ]
   },
   "en": {
-    "headline": "Turning Technology Investments into Business Returns; Empowering Engineering Organizations to Drive Enterprise Growth",
-    "subHeadline": "Leading 100+ person teams, mastering complex systems, and speaking plain business. A CTO's job goes beyond building software—it is about controlling costs, managing risk, keeping teams shipping, and giving the business peace of mind.",
+    "headline": "Build technology that actually solves problems—without wasting budget or time.",
+    "subHeadline": "Comfortable building from 0 to 1 with lean teams or leading up to 100+ people across regions; open to software platforms, AI, embodied AI, and new technical domains. The goal isn't slide decks—it's shipping things that work.",
     "body": [
       {
         "kind": "paragraph",
-        "text": "What enterprises truly lack is a leader who combines large-scale engineering organization management with deep technical mastery—able to make the right strategic calls during critical technology decisions, establish technical baselines, and take full ownership of execution. With over a decade of multinational leadership, I have led multinational commerce platform engineering and vendor teams managing core operations and architectural resilience, as well as integrated multinational consumer electronics CRM/ERP data flows to eliminate organizational silos and accelerate operational delivery."
+        "text": "Over a decade of engineering leadership and architecture experience. Past work includes leading multinational commerce platform and external vendor teams, plus integrating CRM / ERP data flows for a global consumer electronics brand. Today, I'm open to any team size, schedule, industry, or technical domain—if there's a real technical problem worth solving, let's talk."
       },
       {
         "kind": "sectionTitle",
-        "text": "A CTO's 5 Commitments (Addressing the 5 Imperatives of Boards & CEOs)"
+        "text": "5 Working Principles"
       },
       {
         "kind": "sectionTitle",
-        "text": "1. [Strategic Judgment] Align Technology Investments with Business Growth, Never Stray"
+        "text": "1. [Direction] Pick tech for the business, not hype"
       },
       {
         "kind": "bullet",
-        "text": "Business-Driven, No Trend-Chasing: Choosing technology simply because it is fashionable—wasting tens of millions only to scrap it two years later—is the single biggest drag on business expansion. I anchor technical roadmaps strictly to 3–5 year business models, ensuring every foundational investment genuinely enables multi-year scale."
+        "text": "Practical choices, no hype: Picking the trendiest stack only to scrap it later wastes time and money. Choose technology around real business needs—use proven tools when they fit, and avoid unnecessary complexity."
       },
       {
         "kind": "sectionTitle",
-        "text": "2. [Business Return] Precision ROI Accounting, Eliminating Engineering Waste"
+        "text": "2. [Cost Control] Know what's worth spending on"
       },
       {
         "kind": "bullet",
-        "text": "Fiscal Discipline, Maximizing ROI: Anyone can solve problems by spending more money on servers or mindless hiring—that requires zero technical capability. I rigorously audit architectural compute overhead and developer output, trimming bloated cloud invoices. We talk purely in business returns (reducing fulfillment cost, increasing operational leverage). Spend where needed; burn nothing unnecessarily."
+        "text": "Spend smart, trim waste: Anyone can throw more servers or headcount at a problem. Find the real bottlenecks and cloud waste first, and put budget where it actually pays off."
       },
       {
         "kind": "sectionTitle",
-        "text": "3. [Organizational Leadership] Leading 100+ Person Teams, Engineering High-Delivery Organizations"
+        "text": "3. [Team Leadership] Any team size, clear ownership"
       },
       {
         "kind": "bullet",
-        "text": "Setting Baselines, Building Autonomous Teams: As engineering orgs scale, delivery efficiency often plummets due to siloed communication. I establish practical engineering standards and technical baselines. Having directly managed 100+ person teams and external vendor partners, I institute clear ownership, robust cadences, and continuous delivery disciplines."
+        "text": "Any team size works: Help small teams set up practical workflows from 0 to 1, backed by hands-on experience leading up to 100+ people and external vendor teams across regions."
       },
       {
         "kind": "sectionTitle",
-        "text": "4. [Risk Ownership] Taking Full Command During System Crises & Complex Roadblocks"
+        "text": "4. [Ownership] Face hard problems directly"
       },
       {
         "kind": "bullet",
-        "text": "Eliminating SPOF, Total Accountability: When crisis hits, true leadership never passes blame to external vendors or legacy tech debt. Armed with deep architectural penetration, I step directly onto the front line during multi-channel integrations (banking, payments, promos, logistics), single points of failure (SPOF), and tangled data flows—locking down defenses and protecting business continuity."
+        "text": "Jump in when it breaks: Don't blame vendors or legacy debt. When integrations stall or single points of failure (SPOF) show up, dig into the actual code and architecture to stabilize things first."
       },
       {
         "kind": "sectionTitle",
-        "text": "5. [Execution & Delivery] No Slide-Deck CTOs—Penetrating the Bottom Layer to Deliver Results"
+        "text": "5. [Execution] Don't just talk—ship it"
       },
       {
         "kind": "bullet",
-        "text": "Deep Grounding, Executing Decisions: Drawing architecture diagrams in boardrooms is easy; the real difficulty is aligning complex strategy into shipping software. I combine executive strategic vision with hands-on technical depth—using technical mastery not to show off, but to validate feasibility, establish baselines, and turn grand roadmaps into tangible business outcomes."
+        "text": "Build what you advise: Drawing diagrams is easy; shipping is hard. I still write code, deploy, and maintain live systems so my advice stays grounded and buildable."
       },
       {
         "kind": "sectionTitle",
-        "text": "Have a Technical Challenge? Let's Talk Through It"
+        "text": "Have a Technical Challenge? Let's Talk"
       },
       {
         "kind": "sectionTitle",
@@ -163,7 +163,7 @@
       },
       {
         "kind": "paragraph",
-        "text": "For systems that feel too complex to touch, before deciding whether to refactor, or when evaluating technical health prior to an investment or partnership (including pre-investment Tech DD). Deliver a plain-language audit of architecture, code quality, security settings, and an actionable optimization roadmap."
+        "text": "For systems that feel too complex to touch, before deciding whether to refactor, or when evaluating technical health prior to an investment or partnership (including pre-investment Tech DD). Deliver a plain-language report on architecture, code quality, security settings, and concrete next steps."
       },
       {
         "kind": "sectionTitle",
@@ -171,7 +171,7 @@
       },
       {
         "kind": "paragraph",
-        "text": "No 12-month lock-in required—one-off reviews, monthly/quarterly retainers, project accompaniment, or annual partnerships are all welcome. Scope is domain-agnostic, spanning technical debt cleanup, system integration, cloud cost optimization, AI applications, embodied AI, emerging technologies, and mentoring engineering leads."
+        "text": "No 12-month lock-in—one-off reviews, monthly/quarterly retainers, project accompaniment, or long-term partnerships all work. Domain-agnostic scope spanning enterprise integration, AI applications, embodied AI, and hiring/mentoring tech leads."
       },
       {
         "kind": "sectionTitle",
@@ -179,27 +179,27 @@
       },
       {
         "kind": "paragraph",
-        "text": "Open to full-time technology leadership roles across growing startups, SMEs, listed groups, and multinational companies (any team size). Able to build engineering baselines from 0 to 1 for lean teams, backed by hands-on experience leading up to 100+ person engineering organizations."
+        "text": "Open to leadership roles across startups, SMEs, and enterprises (any team size or domain). Build workflows from 0 to 1 for lean teams, backed by experience leading up to 100+ people across regions."
       },
       {
         "kind": "sectionTitle",
-        "text": "Key Track Record & Live Systems"
+        "text": "Past Experience & Live Systems"
       },
       {
         "kind": "bullet",
-        "text": "100+ Person Engineering & Vendor Leadership: Led multinational commerce platform engineering and external vendor teams, managing core architecture, multi-currency checkout, and operational stability."
+        "text": "Engineering & Vendor Leadership (up to 100+): Led multinational commerce platform engineering and external vendor teams covering core architecture and day-to-day stability."
       },
       {
         "kind": "bullet",
-        "text": "Multinational CRM / ERP Cross-System Integration: Integrated customer service, Salesforce, HubSpot, RingCentral telephony, and ERP inventory data flows for a global consumer electronics brand—breaking down departmental silos and eliminating manual friction."
+        "text": "Cross-System CRM / ERP Integration: Connected customer service, Salesforce, HubSpot, RingCentral telephony, and ERP inventory flows for a global consumer electronics brand to cut manual handoffs."
       },
       {
         "kind": "bullet",
-        "text": "180+ GitHub Repositories & Flagship Systems: Beyond enterprise management, actively building, deploying, and maintaining live products. Actively operating 7 flagship platforms: 888 StockBot 2.0 (valuation), 888 StockQuant (time-series forecasting), 888news (tech intelligence & MCP), 2MD (2md.aiurl.tw web/document parser, PP-OCRv4 table reconstruction & PII shield), Store Pulse (storepulse.david888.com Google Maps branch review & anti-hallucination analysis), DAVID888 Daily podcast, and 333 Qi Men Dun Jia calendar system."
+        "text": "180+ GitHub Repositories & 7 Live Systems: Actively building and operating 888 StockBot 2.0, 888 StockQuant, 888news, 2MD (2md.aiurl.tw), Store Pulse (storepulse.david888.com), DAVID888 Daily podcast, and 333 Qi Men Dun Jia."
       },
       {
         "kind": "note",
-        "text": "Have questions? No need to rush into an engagement—let's talk through the problem first."
+        "text": "No need to rush into an engagement—let's talk through the problem first."
       }
     ]
   }
