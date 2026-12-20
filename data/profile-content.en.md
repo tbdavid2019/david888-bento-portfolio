@@ -33,7 +33,7 @@ Guiding technical debt cleanup, system integration, cloud cost rationalization, 
 
 ### 3. CTO / VP of Engineering
 
-Open to full-time technology leadership roles for multinational corporations, listed groups, and high-growth technology companies. Overseeing technology strategy, managing 100+ person engineering teams, and elevating platform stability and delivery.
+Open to full-time technology leadership roles across growing startups, SMEs, listed groups, and multinational companies (any team size). Able to build engineering baselines from 0 to 1 for lean teams, backed by hands-on experience leading up to 100+ person engineering organizations.
 
 ## Key Track Record & Live Systems
 

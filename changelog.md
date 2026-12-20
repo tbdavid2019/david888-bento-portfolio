@@ -1,5 +1,10 @@
 # Changelog
 
+## [2026-12-20] - Clarify Engagement Team-Size Flexibility Copy (修正合作方式「100+ 人」易被誤解為接案門檻之文案)
+
+### Copy & UX Conversion (`components/ExecutiveBriefing.tsx`, `data/profile-content.zh.md`, `data/profile-content.en.md`)
+- 將「技術長 / 研發部門負責人 (CTO / VP of Engineering)」卡片與對應個人簡介、合作方式導言及經歷指標由「帶領 100+ 人跨區工程...」調整為「**團隊規模不限**」（小團隊可從 0 到 1 建立工程制度與交付節奏，並保留「最高具備帶領 100+ 人跨區組織的實戰經驗」作為能力上限背書），避免中小企業與新創誤以為門檻過高而不敢洽詢。
+
 ## [2026-12-20] - Impeccable & EGM Full Audit Remediation (安全性強化、無障礙/對比度修復、文件與規格對齊)
 
 ### Security & Backend Integrity (`vite.config.ts`, `api/contact.ts`, `lib/contact-core.ts`, `lib/crm.ts`, `lib/mailer.ts`, `functions/index.js`, `lib/webmcp.ts`, `scripts/*.mjs`)

@@ -55,18 +55,18 @@ export const ExecutiveBriefing: React.FC<ExecutiveBriefingProps> = ({
         ? 'Full-Time CTO / VP of Engineering'
         : '技術長 / 研發部門負責人 (CTO / VP of Engineering)',
       target: isEn
-        ? 'For Multinational Corporations, Retail/E-Commerce Groups & Tech Companies'
-        : '適合：跨國企業、上市櫃公司、零售電商與科技公司',
+        ? 'For Growing Startups, SMEs, Listed Groups & Multinationals (Any Team Size)'
+        : '適合：成長期新創、中小企業、上市櫃與跨國公司（團隊規模不限）',
       deliverables: isEn
         ? [
-            'Lead 100+ person cross-regional engineering, data & product organizations—aligning technology investments with multi-year business growth',
-            'Untangle complex commerce platforms and global CRM/ERP integrations while controlling costs and operational risk',
+            'Any team size welcome: able to build engineering baselines from 0 to 1 for lean teams, backed by hands-on experience leading up to 100+ cross-regional R&D members',
+            'Untangle complex commerce platforms and cross-system CRM/ERP integrations while controlling costs and operational risk',
             'Combine organizational leadership with deep technical judgment: make high-stakes architectural decisions, establish baselines, and drive execution to completion',
           ]
         : [
-            '帶領 100+ 人跨區工程、資料與產品研發組織，確保技術投資方向支撐未來業務成長並產生實際商業回報',
-            '搞定大型電商平台重構與跨國 CRM/ERP 系統整合，管住成本、控制風險，在核心系統面臨挑戰時穩住大局',
-            '兼具大型組織管理與底層技術深度：在重大技術決策時做出精準判斷，親手建立技術基準並負責把戰略徹底落地',
+            '團隊規模不限：小團隊可協助從 0 到 1 建立工程制度與交付節奏；亦具備實際帶領 100+ 人跨區工程、資料與產品組織的實戰經驗',
+            '支援大型電商平台重構與跨系統 CRM/ERP 整合，管住成本、控制風險，在核心系統面臨挑戰時穩住大局',
+            '兼具組織管理與底層技術深度：在重大技術決策時做出精準判斷，親手建立技術基準並負責把戰略徹底落地',
           ],
     },
     {
@@ -150,12 +150,12 @@ export const ExecutiveBriefing: React.FC<ExecutiveBriefingProps> = ({
         : '投資與併購前「技術盡職調查 (Tech Due Diligence)」',
       metrics: isEn
         ? [
-            { label: 'Leadership Scale', value: '100+ Team Scale' },
+            { label: 'Scale Experience', value: 'Up to 100+ Team' },
             { label: 'Review Scope', value: 'Arch · Code · Sec' },
             { label: 'Turnaround', value: 'Within 2 Weeks' },
           ]
         : [
-            { label: '團隊管理規模', value: '100+ 人研發團隊' },
+            { label: '管理經驗規模', value: '最高 100+ 人' },
             { label: '評估範圍', value: '架構 · 程式碼 · 資安' },
             { label: '交付時程', value: '2 週內出件' },
           ],
@@ -208,8 +208,8 @@ export const ExecutiveBriefing: React.FC<ExecutiveBriefingProps> = ({
             </h2>
             <p className="mt-2 max-w-3xl text-base leading-relaxed text-text-muted">
               {isEn
-                ? 'Engagement options for companies, investors, and executive search partners—combining e-commerce architecture, cross-system integration, and 100+ person team management.'
-                : '提供企業經營層、投資人與獵頭夥伴三種合作方式——結合大型電商架構、CRM/ERP 跨系統整合、100+ 人團隊管理與系統開發經驗。'}
+                ? 'Engagement options for companies, investors, and executive search partners of any size—combining e-commerce architecture, cross-system integration, and proven experience leading up to 100+ person teams.'
+                : '提供企業經營層、投資人與獵頭夥伴三種合作方式——不限公司與團隊規模，結合大型電商架構、CRM/ERP 跨系統整合與最高 100+ 人團隊管理實戰經驗。'}
             </p>
           </div>
           <button
@@ -281,8 +281,8 @@ export const ExecutiveBriefing: React.FC<ExecutiveBriefingProps> = ({
           </h2>
           <p className="mt-1.5 text-sm font-semibold text-text-muted sm:text-base">
             {isEn
-              ? 'Proven delivery across global retail e-commerce, Fortune 500 system integration, and technical due diligence'
-              : '大型零售電商架構、跨國企業 CRM/ERP 整合、100+ 人團隊帶領與技術盡職調查'}
+              ? 'Proven delivery across global retail e-commerce, Fortune 500 system integration, teams up to 100+, and technical due diligence'
+              : '大型零售電商架構、跨國企業 CRM/ERP 整合、最高 100+ 人團隊管理實績與技術盡職調查'}
           </p>
         </div>
 
