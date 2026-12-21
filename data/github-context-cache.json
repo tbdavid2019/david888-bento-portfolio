@@ -1,8 +1,84 @@
 {
   "username": "tbdavid2019",
   "syncStatus": "ok",
-  "lastSyncedAt": "2026-12-20T22:58:47.129Z",
+  "lastSyncedAt": "2026-12-21T07:18:43.437Z",
   "repos": [
+    {
+      "id": "github-repo:888keep",
+      "name": "888keep",
+      "fullName": "tbdavid2019/888keep",
+      "description": "可以在 cloudflare 上運行的 Google keep 類似",
+      "url": "https://github.com/tbdavid2019/888keep",
+      "homepage": "https://keep.david888.com",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "fork": true,
+      "featured": true,
+      "pushedAt": "2026-12-21T05:53:44Z"
+    },
+    {
+      "id": "github-repo:moobook-888-launcher",
+      "name": "moobook-888-launcher",
+      "fullName": "tbdavid2019/moobook-888-launcher",
+      "description": "MOMOBOOK 改機 Minimal molauncher — momoBOOK 開放式改機全套方案 & E-Ink 閱讀桌面",
+      "url": "https://github.com/tbdavid2019/moobook-888-launcher",
+      "homepage": "",
+      "language": "Kotlin",
+      "topics": [],
+      "stars": 20,
+      "fork": true,
+      "featured": true,
+      "pushedAt": "2026-12-21T05:33:48Z"
+    },
+    {
+      "id": "github-repo:stockbot",
+      "name": "stockbot",
+      "fullName": "tbdavid2019/stockbot",
+      "description": "直接用聊天介面看股市資訊 bot.david888.com",
+      "url": "https://github.com/tbdavid2019/stockbot",
+      "homepage": "https://bot.david888.com",
+      "language": "TypeScript",
+      "topics": [
+        "chatbot",
+        "stock-market"
+      ],
+      "stars": 1,
+      "fork": false,
+      "featured": true,
+      "pushedAt": "2026-12-21T02:10:11Z"
+    },
+    {
+      "id": "github-repo:chrome-webtalk",
+      "name": "chrome-webtalk",
+      "fullName": "tbdavid2019/chrome-webtalk",
+      "description": "在任何網站上與他人匿名即時聊天！在任何網站使用AI重點摘要！這是一個去中心化、無伺服器的匿名聊天瀏覽器擴充套件程序，利用 WebRTC 進行端到端加密通訊。所有資料都儲存在本地，所一你不用擔心隱私，目的是為每個網站擴展聊天室的功能。https://webtalk-nine.vercel.app/",
+      "url": "https://github.com/tbdavid2019/chrome-webtalk",
+      "homepage": "https://chromewebstore.google.com/detail/webtalk/hhhdloelamldfadfobnhdhpfmbbdppdb",
+      "language": "TypeScript",
+      "topics": [
+        "chrome",
+        "chrome-extension"
+      ],
+      "stars": 1,
+      "fork": false,
+      "featured": true,
+      "pushedAt": "2026-12-21T01:09:04Z"
+    },
+    {
+      "id": "github-repo:david888-bento-portfolio",
+      "name": "david888-bento-portfolio",
+      "fullName": "tbdavid2019/david888-bento-portfolio",
+      "description": "https://david888.com",
+      "url": "https://github.com/tbdavid2019/david888-bento-portfolio",
+      "homepage": "",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": true,
+      "pushedAt": "2026-12-20T22:59:11Z"
+    },
     {
       "id": "github-repo:OpenCCFontGenerator",
       "name": "OpenCCFontGenerator",
@@ -32,37 +108,6 @@
       "pushedAt": "2026-12-20T21:59:24Z"
     },
     {
-      "id": "github-repo:chrome-webtalk",
-      "name": "chrome-webtalk",
-      "fullName": "tbdavid2019/chrome-webtalk",
-      "description": "在任何網站上與他人匿名即時聊天！在任何網站使用AI重點摘要！這是一個去中心化、無伺服器的匿名聊天瀏覽器擴充套件程序，利用 WebRTC 進行端到端加密通訊。所有資料都儲存在本地，所一你不用擔心隱私，目的是為每個網站擴展聊天室的功能。https://webtalk-nine.vercel.app/",
-      "url": "https://github.com/tbdavid2019/chrome-webtalk",
-      "homepage": "https://chromewebstore.google.com/detail/webtalk/hhhdloelamldfadfobnhdhpfmbbdppdb",
-      "language": "TypeScript",
-      "topics": [
-        "chrome",
-        "chrome-extension"
-      ],
-      "stars": 1,
-      "fork": false,
-      "featured": true,
-      "pushedAt": "2026-12-20T21:40:32Z"
-    },
-    {
-      "id": "github-repo:moobook-888-launcher",
-      "name": "moobook-888-launcher",
-      "fullName": "tbdavid2019/moobook-888-launcher",
-      "description": "MOMOBOOK 改機 Minimal molauncher — momoBOOK 開放式改機全套方案 & E-Ink 閱讀桌面",
-      "url": "https://github.com/tbdavid2019/moobook-888-launcher",
-      "homepage": "",
-      "language": "Kotlin",
-      "topics": [],
-      "stars": 20,
-      "fork": true,
-      "featured": true,
-      "pushedAt": "2026-12-20T21:28:47Z"
-    },
-    {
       "id": "github-repo:888CloudSSH",
       "name": "888CloudSSH",
       "fullName": "tbdavid2019/888CloudSSH",
@@ -75,20 +120,6 @@
       "fork": false,
       "featured": true,
       "pushedAt": "2026-12-20T14:00:50Z"
-    },
-    {
-      "id": "github-repo:david888-bento-portfolio",
-      "name": "david888-bento-portfolio",
-      "fullName": "tbdavid2019/david888-bento-portfolio",
-      "description": "https://david888.com",
-      "url": "https://github.com/tbdavid2019/david888-bento-portfolio",
-      "homepage": "",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": true,
-      "pushedAt": "2026-12-20T13:59:47Z"
     },
     {
       "id": "github-repo:888a2a-lite",
@@ -114,23 +145,6 @@
       "pushedAt": "2026-12-20T13:34:08Z"
     },
     {
-      "id": "github-repo:stockbot",
-      "name": "stockbot",
-      "fullName": "tbdavid2019/stockbot",
-      "description": "直接用聊天介面看股市資訊 bot.david888.com",
-      "url": "https://github.com/tbdavid2019/stockbot",
-      "homepage": "https://bot.david888.com",
-      "language": "TypeScript",
-      "topics": [
-        "chatbot",
-        "stock-market"
-      ],
-      "stars": 1,
-      "fork": false,
-      "featured": true,
-      "pushedAt": "2026-12-20T11:20:41Z"
-    },
-    {
       "id": "github-repo:888wiki",
       "name": "888wiki",
       "fullName": "tbdavid2019/888wiki",
@@ -143,20 +157,6 @@
       "fork": false,
       "featured": true,
       "pushedAt": "2026-12-20T11:04:18Z"
-    },
-    {
-      "id": "github-repo:888keep",
-      "name": "888keep",
-      "fullName": "tbdavid2019/888keep",
-      "description": "可以在 cloudflare 上運行的 Google keep 類似",
-      "url": "https://github.com/tbdavid2019/888keep",
-      "homepage": "https://keep.david888.com",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "fork": true,
-      "featured": true,
-      "pushedAt": "2026-12-20T10:29:25Z"
     },
     {
       "id": "github-repo:888news",
@@ -281,6 +281,48 @@
       "fork": false,
       "featured": true,
       "pushedAt": "2026-12-12T11:01:01Z"
+    },
+    {
+      "id": "github-repo:8882fa",
+      "name": "8882fa",
+      "fullName": "tbdavid2019/8882fa",
+      "description": "888 2FA - Two Factor Authenticator using Cloudflare Workers (繁體中文 / 簡體中文 / English)",
+      "url": "https://github.com/tbdavid2019/8882fa",
+      "homepage": "",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-21T07:14:47Z"
+    },
+    {
+      "id": "github-repo:tw_road_fix_map",
+      "name": "tw_road_fix_map",
+      "fullName": "tbdavid2019/tw_road_fix_map",
+      "description": "台灣施工地圖",
+      "url": "https://github.com/tbdavid2019/tw_road_fix_map",
+      "homepage": "https://tbdavid2019.github.io/tw_road_fix_map/",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-21T01:45:04Z"
+    },
+    {
+      "id": "github-repo:chrome-shorturl",
+      "name": "chrome-shorturl",
+      "fullName": "tbdavid2019/chrome-shorturl",
+      "description": "可縮網址/ 可復原關閉網頁的 chrome extension",
+      "url": "https://github.com/tbdavid2019/chrome-shorturl",
+      "homepage": "https://chromewebstore.google.com/detail/short-url-extension-333/cpgihhghfphpbapipfllmlplmfokfhaj?authuser=1&hl=zh-TW",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-21T00:29:05Z"
     },
     {
       "id": "github-repo:888box",
@@ -460,20 +502,6 @@
       "pushedAt": "2026-12-20T11:38:51Z"
     },
     {
-      "id": "github-repo:chrome-shorturl",
-      "name": "chrome-shorturl",
-      "fullName": "tbdavid2019/chrome-shorturl",
-      "description": "可縮網址/ 可復原關閉網頁的 chrome extension",
-      "url": "https://github.com/tbdavid2019/chrome-shorturl",
-      "homepage": "https://chromewebstore.google.com/detail/short-url-extension-333/cpgihhghfphpbapipfllmlplmfokfhaj?authuser=1&hl=zh-TW",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-20T11:34:31Z"
-    },
-    {
       "id": "github-repo:Telegram-bot-cfWorkers",
       "name": "Telegram-bot-cfWorkers",
       "fullName": "tbdavid2019/Telegram-bot-cfWorkers",
@@ -500,34 +528,6 @@
       "fork": false,
       "featured": false,
       "pushedAt": "2026-12-20T10:20:35Z"
-    },
-    {
-      "id": "github-repo:tw_road_fix_map",
-      "name": "tw_road_fix_map",
-      "fullName": "tbdavid2019/tw_road_fix_map",
-      "description": "台灣施工地圖",
-      "url": "https://github.com/tbdavid2019/tw_road_fix_map",
-      "homepage": "https://tbdavid2019.github.io/tw_road_fix_map/",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-20T09:52:18Z"
-    },
-    {
-      "id": "github-repo:8882fa",
-      "name": "8882fa",
-      "fullName": "tbdavid2019/8882fa",
-      "description": "888 2FA - Two Factor Authenticator using Cloudflare Workers (繁體中文 / 簡體中文 / English)",
-      "url": "https://github.com/tbdavid2019/8882fa",
-      "homepage": "",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-20T06:17:01Z"
     },
     {
       "id": "github-repo:ClawDashboard",

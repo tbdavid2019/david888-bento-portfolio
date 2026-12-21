@@ -1,8 +1,64 @@
 {
   "sourceUrl": "https://www.threads.com/@david888.chiang",
-  "syncStatus": "stale",
-  "lastSyncedAt": "2026-11-20T07:08:04.498Z",
+  "syncStatus": "ok",
+  "lastSyncedAt": "2026-12-21T07:18:43.437Z",
   "entries": [
+    {
+      "id": "DhMCGgAk4On",
+      "url": "https://www.threads.com/@david888.chiang/post/DhMCGgAk4On",
+      "text": "廢文模板真讚 Translate abc12369 ru",
+      "publishedAt": "2026-12-20T23:18:43.437Z",
+      "fetchedAt": "2026-12-21T07:18:43.437Z"
+    },
+    {
+      "id": "DhMAHqZE1rB",
+      "url": "https://www.threads.com/@david888.chiang/post/DhMAHqZE1rB",
+      "text": "分享一個我整理上線的免費線上工具：888 字體檔加工台 font.david888.com 以前要把簡體字體轉成繁體、補缺字或調 Kobo 相容命名，都要在電腦裝 Python 跟一堆指令工具。現在直接把 .ttf / .otf / .ttc / .woff2 拖進瀏覽器就能處理，沒有字體檔也可以直接點「雲端字庫」挑 Noto Sans/Serif SC/TC 或霞鶩文楷。 幾個實用設定建議： • 日常看書選 s2tw：簡轉台灣正體字形，不會把原本繁體的「文件→檔案」「支持→支援」亂改掉。 • Kobo 使用者記得勾「Kobo 相容純英數命名」：避免側載後抓不到字型或變亂碼。 • 舊款不支援直排的閱讀器：左側有「90° 直排旋轉」可以用。中文字型轉換大約需要 15–60 秒，送出後右邊會顯示進度跟下載連結，完成後檔案會在伺服器保留一段時間，不用註冊也不用登入。歡迎試用看看，有踩到什麼字體或問題也可以回報！ Translate font.david888.com 888 字體檔加工台｜OpenCC OpenType 簡繁字型轉換工作台",
+      "publishedAt": "2026-12-20T23:18:43.437Z",
+      "fetchedAt": "2026-12-21T07:18:43.437Z"
+    },
+    {
+      "id": "DhKsfqck62d",
+      "url": "https://www.threads.com/@david888.chiang/post/DhKsfqck62d",
+      "text": "找 Google Keep 開源替代品 嗎？試試 888keep！ 像 Google Keep 一樣清爽好用的彩色卡片、清單與標籤介面，支援 Passkey 免密碼登入、個人 / 家庭共享一秒切換，資料完全掌握在自己手上。 │ 線上看看：keep.david888.com │ GitHub：github.com/tbdav… Translate",
+      "publishedAt": "2026-12-20T11:18:43.437Z",
+      "fetchedAt": "2026-12-21T07:18:43.437Z"
+    },
+    {
+      "id": "DhDRy8Wk7jR",
+      "url": "https://www.threads.com/@david888.chiang/post/DhDRy8Wk7jR",
+      "text": "Design Threads",
+      "publishedAt": "2026-12-18T07:18:43.437Z",
+      "fetchedAt": "2026-12-21T07:18:43.437Z"
+    },
+    {
+      "id": "DhDRJdVE236",
+      "url": "https://www.threads.com/@david888.chiang/post/DhDRJdVE236",
+      "text": "Design Threads",
+      "publishedAt": "2026-12-18T07:18:43.437Z",
+      "fetchedAt": "2026-12-21T07:18:43.437Z"
+    },
+    {
+      "id": "Dg_TZ1fk71W",
+      "url": "https://www.threads.com/@david888.chiang/post/Dg_TZ1fk71W",
+      "text": "Post not available",
+      "publishedAt": "2026-12-16T07:18:43.437Z",
+      "fetchedAt": "2026-12-21T07:18:43.437Z"
+    },
+    {
+      "id": "Dg_RwSzk8b4",
+      "url": "https://www.threads.com/@david888.chiang/post/Dg_RwSzk8b4",
+      "text": "wanwan 141414",
+      "publishedAt": "2026-12-16T07:18:43.437Z",
+      "fetchedAt": "2026-12-21T07:18:43.437Z"
+    },
+    {
+      "id": "Dg_Jl3gE_8O",
+      "url": "https://www.threads.com/@david888.chiang/post/Dg_Jl3gE_8O",
+      "text": "我之前公開超級懶人包github rep意外變成momobook二手漲價元兇.. 現在打算變成google nest hub 2代二手市場漲價兇手. 先升級吧。目前台灣版本googel home ai不在智障。之後在做一個懶人包github repo 給大家的ai Translate",
+      "publishedAt": "2026-12-16T07:18:43.437Z",
+      "fetchedAt": "2026-12-21T07:18:43.437Z"
+    },
     {
       "id": "md-2dc6c4f11523",
       "url": "https://www.threads.com/@david888.chiang",
