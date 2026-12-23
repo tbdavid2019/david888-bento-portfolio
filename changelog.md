@@ -1,5 +1,10 @@
 # Changelog
 
+## [2026-12-23] - Consolidate `paper-daily` Entry & Sharpen Engineering Positioning (`data/bento-links.json`, `public/*`)
+
+- **整併 `paper-daily` 重複卡片 (`data/bento-links.json`)**：移除「Web 產品與服務」分類下定位偏學術追蹤的重複條目，集中保留「Skills / Multi-Agent 與知識工作流」中的 **論文雷達 Agent Skill** 作為單一入口，並補上 `每日雷達日報`（`https://tbdavid2019.github.io/paper-daily/`）連結與 `techStack` 標籤，文案改為聚焦多來源增量去重、Jev/Clef 雙軌決策篩選與無人值守研究管線。
+- **同步站內探索檔案 (`public/llms.txt`, `public/llms-full.txt`, `public/site-context.json`, `public/sitemap.xml`)**：重新執行 `npm run prebuild` 與測試驗證一致性。
+
 ## [2026-12-21] - Sync Latest `tbdavid2019` GitHub Projects & Flagship Domains (`font`, `webtalk`, `a2a`, and 15+ Production Repos)
 
 ### Flagship Showcase & Portfolio Catalog (`components/FlagshipShowcase.tsx`, `data/bento-links.json`, `data/github-featured.json`)
