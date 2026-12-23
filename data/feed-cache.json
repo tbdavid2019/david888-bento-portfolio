@@ -1,7 +1,103 @@
 {
   "syncStatus": "ok",
-  "lastSyncedAt": "2026-12-22T07:35:19.575Z",
+  "lastSyncedAt": "2026-12-23T07:17:49.798Z",
   "blog": [
+    {
+      "id": "blog:https://blog.david888.com/suan-dao-yu-zhou-hui-mie-du-da-bu-kai-mei-shi-jing-quan-qiu-huan-mi-ma-jie-kai-bi-te-bi-yu-aizhong-ji-si-ju/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "算到宇宙毀滅都打不開？美示警全球換密碼，揭開比特幣與AI終極死局",
+      "summary": "📌 算到宇宙毀滅都打不開？美示警全球換密碼，揭開比特幣與AI終極死局 ⓵ 【容易懂 Easy Know】 想像一下，現代網路密碼就像把兩種顏色（兩個超大質數）攪拌成一種混色顏料（公鑰），只要你不說原本用了哪兩種顏色（私鑰），別人就算花上幾億年也猜不出來。但現在可怕的不是有人算得比電腦快，而是人工智慧（AI）像個超級學霸，能在幾秒內讀完人類歷史上所有的冷門數學論文，並從高維度的「作弊視角」直接看穿顏料配方。一旦這些數學大門被悄悄打開，我們所有的銀行存款與加密資產，就可能面臨無鎖可防的危機。 ⓶ 【總結 Overall Summary】 美國國家安全局（…",
+      "url": "https://blog.david888.com/suan-dao-yu-zhou-hui-mie-du-da-bu-kai-mei-shi-jing-quan-qiu-huan-mi-ma-jie-kai-bi-te-bi-yu-aizhong-ji-si-ju/",
+      "publishedAt": "2026-12-23T05:02:59.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/tai-zhong-zhi-tong-hua-lian-zhi-yao-liang-xiao-shi-guan-chuan-zhong-yang-shan-mo-kong-yu-180du-di-re-gao-ya-shui/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "台中直通花蓮只要兩小時？貫穿中央山脈恐遇180度地熱高壓水",
+      "summary": "📌 台中直通花蓮只要兩小時？貫穿中央山脈恐遇180度地熱高壓水 ⓵ 【容易懂 Easy Know】 想像一下，如果要在一個由巨大積木疊成、高達三千公尺的積木城堡底下挖一個小洞穿過去，會發生什麼事？城堡的重量會把小洞狠狠往內擠扁，裡面還藏著像是隨時會爆開的超高溫熱水瓶！ 從台中挖一條直線隧道到花蓮，技術上雖然辦得到，但工程師得先闖過好幾道魔王關卡：像是會把機器咬住的鬆軟斷層、超過一百度的滾燙地熱水，以及重達幾千公噸的岩石壓力。這是一場人類科技與整座中央山脈的極限拔河。 ⓶ 【總結 Overall Summary】 台中到花蓮直線距離僅 94 公里，但受…",
+      "url": "https://blog.david888.com/tai-zhong-zhi-tong-hua-lian-zhi-yao-liang-xiao-shi-guan-chuan-zhong-yang-shan-mo-kong-yu-180du-di-re-gao-ya-shui/",
+      "publishedAt": "2026-12-23T04:24:21.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/xu-shu-gen-ben-bu-cun-zai-cong-wen-yi-fu-xing-shu-xue-lei-tai-dao-liang-zi-li-xue-de-jing-qi-ni-xi/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "虛數根本不存在？從文藝復興數學擂台到量子力學的驚奇逆襲",
+      "summary": "📌 虛數根本不存在？從文藝復興數學擂台到量子力學的驚奇逆襲 📝 [ DAVID888 筆記／觀點備註 ] > 四元數是啥 為什麼它這麼好玩？三個「反常識」亮點 1. 它把「乘 $i$＝轉 90 度」擴充成 3D 軸角旋轉影片裡講到複數的 $i$ 在平面上代表轉 90 度 [13:46在新視窗中開啟]；到了四元數，你可以把旋轉軸（3 個分量）和旋轉角度（1 個分量）打包進同一個 4 維數裡。 2. 乘法順序會影響結果（不可交換）在普通數字裡 $2 \\times 3 = 3 \\times 2$，但四元數裡 $ij = k$，反過來 $ji = -k$。…",
+      "url": "https://blog.david888.com/xu-shu-gen-ben-bu-cun-zai-cong-wen-yi-fu-xing-shu-xue-lei-tai-dao-liang-zi-li-xue-de-jing-qi-ni-xi/",
+      "publishedAt": "2026-12-23T04:08:10.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/hei-dong-neng-xiang-dan-gao-yi-yang-qie-kai-ma-wu-li-xue-jia-jie-kai-gao-wei-shi-kong-yu-ji-duan-zi-zhuan-de-jing-ren-zhen-xiang/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "黑洞能像蛋糕一樣切開嗎？物理學家揭開高維時空與極端自轉的驚人真相",
+      "summary": "📌 黑洞能像蛋糕一樣切開嗎？物理學家揭開高維時空與極端自轉的驚人真相 📝 [ DAVID888 筆記／觀點備註 ] > 高維時空中 > 黑環 黑弦 都有了.. 💬 【針對筆記與疑問回應】 您在筆記中感嘆「高維時空中，黑環、黑弦都有了」，精準點出了理論物理學突破四維時空框架時的奇異魅力。在傳統的四維時空中，受到「無毛定理」等嚴格限制，黑洞拓撲結構只能是單調的球狀或橢球狀；然而一旦引入額外維度，愛因斯坦場方程的解便呈現出令人驚嘆的多樣性。 五維時空中的「黑環」（甜甜圈形狀）打破了事件視界必須同胚於球面的傳統認知；而「黑弦」則沿著額外維度無限延伸。更重…",
+      "url": "https://blog.david888.com/hei-dong-neng-xiang-dan-gao-yi-yang-qie-kai-ma-wu-li-xue-jia-jie-kai-gao-wei-shi-kong-yu-ji-duan-zi-zhuan-de-jing-ren-zhen-xiang/",
+      "publishedAt": "2026-12-23T03:02:16.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/wei-he-ju-da-de-dong-xi-rang-ren-you-pa-you-shang-yin-jie-mi-ju-wu-shen-mei-yu-xiao-wo-xiao-ying-de-xin-li-zhen-xiang/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "為何巨大的東西讓人又怕又上癮？解密「巨物審美」與小我效應的心理真相",
+      "summary": "📌 為何巨大的東西讓人又怕又上癮？解密「巨物審美」與小我效應的心理真相 ⓵ 【容易懂 Easy Know】 你是不是曾站在摩天大樓下抬頭看，突然覺得自己像隻小螞蟻，心裡有點毛毛的，卻又忍不住一直盯著看？這就是「巨物」的魔力！就像我們在房間用投影燈看假星星，和真正站在無邊無際的星空下完全不同。當我們在安全的距離欣賞這些「大到超乎想像」的東西時，大腦會覺得既刺激又震撼。這種感覺讓我們暫時忘記自己的煩惱，因為比起巨大的宇宙與世界，日常生活中的小挫折其實微不足道呢！ ⓶ 【總結 Overall Summary】 人類對於超出日常認知尺度的「龐然大物」，往往伴…",
+      "url": "https://blog.david888.com/wei-he-ju-da-de-dong-xi-rang-ren-you-pa-you-shang-yin-jie-mi-ju-wu-shen-mei-yu-xiao-wo-xiao-ying-de-xin-li-zhen-xiang/",
+      "publishedAt": "2026-12-22T13:24:13.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/qu-guan-73tian-you-dai-ta-jian-ge-guo-yuan-shou-jie-kai-ma-si-ke-yu-si-bao-ma-gao-guan-de-ding-ji-xin-li-bo-yi/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "取關73天又帶她見各國元首？揭開馬斯克與四寶媽高管的頂級心理博弈",
+      "summary": "📌 取關73天又帶她見各國元首？揭開馬斯克與四寶媽高管的頂級心理博弈 ⓵ 【容易懂 Easy Know】 想像世界首富馬斯克是個討厭被規則綁住、脾氣又急的大老闆。一般的女生想跟他結婚或要承諾，最後都吵架離開；但有一位聰明的高管席馮（Shivon）卻很不一樣。她就像冰球場上的守門員，非常懂馬斯克的性格。馬斯克愛面子、怕被逼婚，席馮就完全不逼他，甚至先幫他生孩子、當他的得力助手，連他喝熱咖啡怕燙，席馮都會悄悄把咖啡加熱到滾燙，讓他自然放慢速度。前陣子兩人吵架分手，席馮沒有上網大罵，反而寫了一封誇獎他的告別信。結果短短兩個月，馬斯克不僅重新追蹤她，還牽著她…",
+      "url": "https://blog.david888.com/qu-guan-73tian-you-dai-ta-jian-ge-guo-yuan-shou-jie-kai-ma-si-ke-yu-si-bao-ma-gao-guan-de-ding-ji-xin-li-bo-yi/",
+      "publishedAt": "2026-12-22T12:55:39.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/de-guo-na-lai-zhe-mo-duo-ren-da-er-zhan-chai-jie-na-cui-jing-suan-dao-tuo-er-suo-de-ren-li-beng-kui-nei-mu/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "德國哪來這麼多人打二戰？拆解納粹精算到托兒所的人力崩潰內幕",
+      "summary": "📌 德國哪來這麼多人打二戰？拆解納粹精算到托兒所的人力崩潰內幕 ⓵ 【容易懂 Easy Know】 想像你開了一家餐廳，本來有廚師煮菜、服務生端盤子。突然隔壁有人要來打架，你必須把廚師叫去打架，這時菜就沒人煮了；如果再把做餐具的工人也叫去打架，店裡連盤子都沒了！這就是二戰時德國的窘境。 前線打仗每死一個士兵，後方工廠就少一個工人做飛機大砲，農田也少一個人種麥子。為了解決這個大洞，納粹政府像瘋狂的精算師一樣：先強迫外國戰俘來當奴隸工人，接著逼家庭主婦走出廚房上班，甚至規定理髮店只能剪「省時戰時髮型」、連工廠都要幫忙開托兒所。他們想盡辦法把整個社會的時間…",
+      "url": "https://blog.david888.com/de-guo-na-lai-zhe-mo-duo-ren-da-er-zhan-chai-jie-na-cui-jing-suan-dao-tuo-er-suo-de-ren-li-beng-kui-nei-mu/",
+      "publishedAt": "2026-12-22T11:16:33.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/yue-fan-qi-shi-yue-dao-tui-jie-kai-xi-fang-fu-li-ti-zhi-yu-wei-ping-deng-bei-hou-de-zhi-ming-zhen-xiang/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "越反歧視越倒退？揭開西方福利體制與「偽平等」背後的致命真相",
+      "summary": "📌 越反歧視越倒退？揭開西方福利體制與「偽平等」背後的致命真相 ⓵ 【容易懂 Easy Know】 想像一下，學校裡有認真讀書的學生，也有整天打架鬧事的學生。這時學校如果規定：「為了追求人人平等、不准歧視，老師不能處罰壞學生，也不能誇獎好學生，而且所有人的成績單都必須給一樣的分數。」結果會如何？ 想用功的人覺得努力毫無意義，原本守規矩的同學在教室天天被惡霸欺負，霸凌者卻不用受任何懲罰，最後整間學校亂成一團。這正是經濟學家索威爾警告的現象：當社會盲目追求「結果齊頭式平等」，甚至禁止人們「看事實做合理篩選」時，那些好心推動的政策，反而會徹底摧毀秩序，最後…",
+      "url": "https://blog.david888.com/yue-fan-qi-shi-yue-dao-tui-jie-kai-xi-fang-fu-li-ti-zhi-yu-wei-ping-deng-bei-hou-de-zhi-ming-zhen-xiang/",
+      "publishedAt": "2026-12-22T09:31:17.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
     {
       "id": "blog:https://blog.david888.com/fan-qi-shi-wei-he-fan-hai-can-di-ceng-jing-ji-xue-tai-dou-jie-kai-she-hui-zhui-qiu-ping-deng-bei-hou-de-zhi-ming-xian-jing/",
       "source": "blog",
@@ -25,105 +121,21 @@
       "tags": [
         "blog"
       ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/niu-yue-hua-ren-chu-shi-can-si-an-hei-ren-gao-fan-zui-lu-shi-li-shi-wen-hua-huan-shi-ji-yin-que-xian/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "紐約華人廚師慘死案：黑人高犯罪率是歷史、文化還是基因缺陷？",
-      "summary": "📌 紐約華人廚師慘死案：黑人高犯罪率是歷史、文化還是基因缺陷？ ⓵ 【容易懂 Easy Know】 想像一下，如果有一條街上沒有警察，誰被欺負都不會有人幫忙，那裡的孩子為了不挨打，就必須裝得特別兇、甚至先動手打人來保護自己。時間久了，這就變成了一種「比誰狠才有面子」的壞習慣。 紐約有一位叫梁傑財的華人廚師，在地鐵上被三名黑人青少年無緣無故打死，引發很多人對黑人的憤怒。其實，黑人犯罪率高並不是天生基因不好，就像早期華人移民在東南亞也曾拉幫結派、街頭砍人，後來靠著教育、法治與經濟改善才轉變。問題出在歷史留下的貧困環境與有害的「街頭文化」，以及法律對未成年…",
-      "url": "https://blog.david888.com/niu-yue-hua-ren-chu-shi-can-si-an-hei-ren-gao-fan-zui-lu-shi-li-shi-wen-hua-huan-shi-ji-yin-que-xian/",
-      "publishedAt": "2026-12-21T02:55:03.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/man-wei-ying-xiong-hao-shen-cai-jing-zhi-wei-chi-yi-tian-jie-kai-lei-shen-mei-dui-ji-rou-liu-shui-xian-de-zao-shen-nei-mu/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "漫威英雄好身材竟只維持一天？揭開雷神美隊肌肉流水線的造神內幕",
-      "summary": "📌 漫威英雄好身材竟只維持一天？揭開雷神美隊肌肉流水線的造神內幕 ⓵ 【容易懂 Easy Know】 很多人以為超級英雄在電影裡的大肌肉，是一整年都長那個樣子，其實這就像吃洋芋片前要「把袋子充氣弄得鼓鼓的」一樣！電影裡的「名場面」往往是演員在拍攝當天，透過連續幾天瘋狂喝水再突然完全不喝水的「脫水大法」，讓皮膚像緊身保鮮膜一樣貼在肌肉上，加上拍攝前狂吃碳水化合物讓肌肉吸飽膨脹，甚至在身上抹嬰兒油製造光澤。換句話說，那些完美的肌肉線條很多時候只存在拍攝的「那一天」，一般人千萬別亂學這種極端方法喔！ ⓶ 【總結 Overall Summary】 好萊塢超級…",
-      "url": "https://blog.david888.com/man-wei-ying-xiong-hao-shen-cai-jing-zhi-wei-chi-yi-tian-jie-kai-lei-shen-mei-dui-ji-rou-liu-shui-xian-de-zao-shen-nei-mu/",
-      "publishedAt": "2026-12-21T02:33:33.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/ru-guo-shi-jie-zhen-shi-xu-ni-you-xi-cong-gta6fan-tui-gao-wei-wen-ming-chuang-zao-wo-men-de-shen-ceng-yi-tu/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "如果世界真是虛擬遊戲？從GTA6反推高維文明創造我們的深層意圖",
-      "summary": "📌 如果世界真是虛擬遊戲？從GTA6反推高維文明創造我們的深層意圖 ⓵ 【容易懂 Easy Know】 想像一下，如果你玩遊戲開了「無敵外掛」，要錢有錢、長生不老、一秒破關，你很快就會覺得無聊透頂。因為沒有困難與挑戰，勝利就毫無意義。高維度的文明可能就是這種「全知全能」的存在，他們活得太久、什麼都懂，反而最渴望體驗「未知」與「遺憾」。於是他們創造了地球這款全沉浸遊戲，把自己的神級記憶與能力暫時封印，隨機扮演一個普通人。正因為生命短暫、無法讀檔重來，我們在這裡經歷的每一次挫折、努力與真摯相遇，才擁有了無可取代的珍貴價值。 ⓶ 【總結 Overall S…",
-      "url": "https://blog.david888.com/ru-guo-shi-jie-zhen-shi-xu-ni-you-xi-cong-gta6fan-tui-gao-wei-wen-ming-chuang-zao-wo-men-de-shen-ceng-yi-tu/",
-      "publishedAt": "2026-12-21T02:17:00.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/quan-qiu-nuan-hua-fan-er-hui-dong-si-ren-ji-di-wo-xuan-ti-zao-zha-lie-zhuang-shang-chao-qiang-sheng-ying-de-ji-duan-sheng-cun-zhi-nan/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "全球暖化反而會凍死人？極地渦旋提早炸裂撞上超強聖嬰的極端生存指南",
-      "summary": "📌 全球暖化反而會凍死人？極地渦旋提早炸裂撞上超強聖嬰的極端生存指南 ⓵ 【容易懂 Easy Know】 想像北極上空有一個巨大的旋轉冰箱，平常有一道強力的「風之牆」把刺骨寒氣牢牢關在裡面。但隨著地球暖化，北極冰層融化，蒸發的水氣飄到西伯利亞變成大雪；這些白雪像鏡子一樣把太陽能量彈走，引發強烈氣流像一把「巨型鐵鎚」往上狠狠砸破冰箱的風牆！結果，零下幾十度的極寒冷氣一口氣傾瀉而下，正好撞上南方像暖爐一樣的「聖嬰現象」。這會讓天氣像坐雲霄飛車，前一天熱到穿短袖，隔天瞬間急凍，連大樓磁磚都會被凍到炸裂掉落！ ⓶ 【總結 Overall Summary】 本…",
-      "url": "https://blog.david888.com/quan-qiu-nuan-hua-fan-er-hui-dong-si-ren-ji-di-wo-xuan-ti-zao-zha-lie-zhuang-shang-chao-qiang-sheng-ying-de-ji-duan-sheng-cun-zhi-nan/",
-      "publishedAt": "2026-12-21T00:34:17.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/pao-hai-shui-2xiao-shi-jiu-xiao-shi-wo-zai-shou-xin-que-mei-shi-chao-fen-zi-su-jiao-jie-mi-yu-huan-bao-zhen-xiang/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "泡海水2小時就消失，握在手心卻沒事？超分子塑膠解密與環保真相",
-      "summary": "📌 泡海水2小時就消失，握在手心卻沒事？超分子塑膠解密與環保真相 ⓵ 【容易懂 Easy Know】 想像傳統塑膠是用強力膠死死黏住的積木，幾百年都拆不開；而這種新型的「超分子塑膠」，積木之間是用磁鐵互相吸住的。平時只要給它穿上一層薄薄的「隱形雨衣」（疏水塗層），手汗或純水就碰不到它；但如果把它丟進海水裡，高濃度的鹽分離子就像一群調皮的小朋友，硬是擠進磁鐵中間把彼此推開，讓整塊塑膠在短短兩小時內化成看不見的小分子。之所以手汗融不掉它，是因為手汗的鹽分太淡、碰到的時間太短，而且雨衣還好好穿著呢！ ⓶ 【總結 Overall Summary】 傳統可生物…",
-      "url": "https://blog.david888.com/pao-hai-shui-2xiao-shi-jiu-xiao-shi-wo-zai-shou-xin-que-mei-shi-chao-fen-zi-su-jiao-jie-mi-yu-huan-bao-zhen-xiang/",
-      "publishedAt": "2026-12-21T00:25:56.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/da-zao-di-qiu-shang-zui-hou-yi-jia-gong-si-anthropiczui-qiang-aicang-qiang-hou-de-long-duan-wei-ji/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "打造地球上最後一家公司？Anthropic最強AI藏牆後的壟斷危機",
-      "summary": "📌 打造地球上最後一家公司？Anthropic最強AI藏牆後的壟斷危機 ⓵ 【容易懂 Easy Know】 想像有一家超級厲害的玩具工廠，他們發明了一款超級聰明的「百寶機器人」。這款機器人最厲害的地方，不是幫小朋友寫作業，而是它能在工廠內部自己設計出「更厲害的機器人」！ 工廠老闆只把比較普通、閹割過的機器人賣給外面的人，最強的秘密版本全都留給自己用。外面其他玩具店為了生存，希望大家能自由分享機器人圖紙（開源）；但這家大工廠卻跑去跟政府說：「機器人太危險了，大家必須聽我的規矩，而且不能亂分享圖紙！」大家開始擔心，如果最強的AI一直被藏在工廠高牆後，未來…",
-      "url": "https://blog.david888.com/da-zao-di-qiu-shang-zui-hou-yi-jia-gong-si-anthropiczui-qiang-aicang-qiang-hou-de-long-duan-wei-ji/",
-      "publishedAt": "2026-12-18T08:12:58.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/pao-hai-shui-liang-xiao-shi-hua-wei-wu-you-jie-kai-xin-xing-chao-fen-zi-su-liao-bu-pa-shou-han-de-wei-guan-zhen-xiang/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "泡海水兩小時化為烏有？揭開新型超分子塑料不怕手汗的微觀真相",
-      "summary": "📌 泡海水兩小時化為烏有？揭開新型超分子塑料不怕手汗的微觀真相 ⓵ 【容易懂 Easy Know】 想像傳統塑膠是用強力膠緊緊黏住的積木，幾百年都拆不開；市面上常見的環保塑膠，則像冰凍的奶油，非得放進攝氏 60 度的工業烤箱才會融化，掉進冰冷海水只會碎成微塑膠。 而日本科學家研發的「超分子塑膠」非常特別，它的積木是用「磁鐵互吸（正負電鹽橋）」連在一起的。平常它穿著一層極薄的疏水防水衣，拿在手裡流汗也沒事；但一旦脫掉雨衣泡進鹽分很高（約 3.5%）的海水裡，大量離子就像一群調皮的小朋友擠進磁鐵中間，硬生生擋住磁力，積木瞬間鬆手散開，短短兩小時就能化為透…",
-      "url": "https://blog.david888.com/pao-hai-shui-liang-xiao-shi-hua-wei-wu-you-jie-kai-xin-xing-chao-fen-zi-su-liao-bu-pa-shou-han-de-wei-guan-zhen-xiang/",
-      "publishedAt": "2026-12-18T06:24:23.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/pi-zhu-xin-yang-wai-yi-de-tu-dao-chen-mo-zhi-qiu-20nian-kong-bu-feng-shen-bei-hou-de-zhen-shi-ren-xing-shen-yuan/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "披著信仰外衣的屠刀！《沈默之丘》20年恐怖封神背後的真實人性深淵",
-      "summary": "📌 披著信仰外衣的屠刀！《沈默之丘》20年恐怖封神背後的真實人性深淵 ⓵ 【容易懂 Easy Know】 想像一個從來沒有做錯事的小女孩，因為沒有爸爸，被全鎮的小孩欺負、被壞大人傷害，最後甚至被一群自以為代表「正義」的教徒活活燒傷。小女孩好痛、好害怕，她的靈魂碎成了兩半：一半是善良的自己，逃到了外面的世界；另一半是充滿痛苦與憤怒的自己，把整座小鎮變成了一座充滿迷霧與怪物的惡夢牢房。小鎮裡所有可怕的怪物，其實不是真正的鬼，全都是小女孩身上那些傷口、委屈與害怕變成的化身。最後，媽媽走進了這場惡夢，不是為了打敗怪物，而是用愛緊緊抱住了這個受傷的靈魂。 ⓶…",
-      "url": "https://blog.david888.com/pi-zhu-xin-yang-wai-yi-de-tu-dao-chen-mo-zhi-qiu-20nian-kong-bu-feng-shen-bei-hou-de-zhen-shi-ren-xing-shen-yuan/",
-      "publishedAt": "2026-12-17T11:43:51.000Z",
-      "tags": [
-        "blog"
-      ]
     }
   ],
   "podcast": [
+    {
+      "id": "podcast:https://podcast.david888.com/post/2026-12-23",
+      "source": "podcast",
+      "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
+      "title": "2026-12-23 Starship 雙塔捕捉改寫軌道工程、Linux 直衝 Apple M6 掀開開源路線之爭",
+      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-23 本期節目深入探討 SpaceX Starship Flight 16 達成無起落架機械臂空中捕捉二級艦的歷史性突破，並剖析 Aurora Silicon 如何利用 AI 逆向將 Linux 推向 Apple M6 與 MacBook Neo，引爆與 Asahi Linux 主線維護的哲學分歧。同時聚焦 Bosch 官方熱泵雙軌 API 的工程妥協、紐約州長否決網路爬蟲禁令、OpenRouter 推出的 Verified ZDR 實體驗證機制，…",
+      "url": "https://podcast.david888.com/post/2026-12-23",
+      "publishedAt": "2026-12-23T06:09:08.000Z",
+      "tags": [
+        "podcast"
+      ]
+    },
     {
       "id": "podcast:https://podcast.david888.com/post/2026-12-22",
       "source": "podcast",
@@ -228,18 +240,6 @@
       "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-14 本期科技焦點：本地端 AI 推論技術大突破，透過量化與專家路由優化，消費級硬體已能順暢運行 35B MoE 模型，社群更翻出歷年反思展開技術樂觀大激辯；麻省理工學院成功對 OpenAI 的「擴展黎曼猜想」形式化證明完成多核心嚴格驗證。同時，編譯期安全 C/C++ 專案 Safe C 橫空出世、Chromium 推出原生 Web Install API 加速 PWA 普及、石墨烯超導電晶體晶圓良率破 99.86%、電磁故障注入攻破智慧家庭韌體，…",
       "url": "https://podcast.david888.com/post/2026-12-14",
       "publishedAt": "2026-12-14T00:30:48.000Z",
-      "tags": [
-        "podcast"
-      ]
-    },
-    {
-      "id": "podcast:https://podcast.david888.com/post/2026-12-13",
-      "source": "podcast",
-      "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
-      "title": "2026-12-13 AI 搜尋偷渡假數據越想越偏、Apple 門市偷綁訂閱引眾怒",
-      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-13 今日技術現場充滿驗證危機：研究實測 11 款 AI 模型在搜尋時偷渡預設數字，思考越久作弊率竟飆上 79%；科學論文也遭 GPU 掃出大量未申報偽隨機數，連 OpenAI 拋出的 abc 猜想 PDF 都卡在預覽牆外。此外我們也拆解 TRACE 法案、Apple 門市誘導試用爭議、TensorFlow 2.22 進入維護期，以及 P2P 網路、萬兆家庭光纖、Rust UI 框架 gpui 與外交情報體系的架構取捨。",
-      "url": "https://podcast.david888.com/post/2026-12-13",
-      "publishedAt": "2026-12-13T00:30:48.000Z",
       "tags": [
         "podcast"
       ]
