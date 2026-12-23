@@ -186,7 +186,7 @@ test('renders social category in balanced dual columns (md:grid-cols-2) without 
   );
   assert.match(
     bentoGridSource,
-    /<div className="min-w-0 md:col-span-2">\s*<GithubActivityCard locale=\{locale\} \/>\s*<\/div>/,
+    /<GithubActivityCard locale=\{locale\} \/>/,
   );
 });
 
@@ -213,12 +213,12 @@ test('includes one-command npx install snippets and npm package links on package
   assert.match(linkCardSource, /handleCopyInstall/);
 });
 
-test('deep-link routes scroll directly to section-nav-bar instead of remaining hidden below Commitments hero', () => {
+test('subpages (/systems, /media, /playground) render directly at the top without forcing ProfileCard above them', () => {
   assert.match(bentoGridSource, /id="section-nav-bar"/);
-  assert.match(bentoGridSource, /isDirectSectionDeepLink/);
-  assert.match(bentoGridSource, /navRef\.current\?\.scrollIntoView\(\{ behavior: 'auto', block: 'start' \}\)/);
-  // Active tab centering must scroll horizontally inside navRef instead of calling activeEl.scrollIntoView vertically
-  assert.match(bentoGridSource, /navEl\.scrollTo\(/);
+  assert.match(bentoGridSource, /\{\(isExecutiveView \|\| isSearching\) && \(\s*<ProfileCard/);
+  assert.match(bentoGridSource, /href="\/systems"/);
+  assert.match(bentoGridSource, /href="\/media"/);
+  assert.match(bentoGridSource, /href="\/playground"/);
 });
 
 test('groups agent-skills into concise subsections (< 8 cards each), upgrades music URL to HTTPS, and removes dead resources', () => {

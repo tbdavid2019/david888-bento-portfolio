@@ -11,29 +11,31 @@ const bentoGridSource = fs.readFileSync(new URL('../components/BentoGrid.tsx', i
 const nextCategoryGuideSource = fs.readFileSync(new URL('../components/NextCategoryGuide.tsx', import.meta.url), 'utf8');
 const useSwipeCategorySource = fs.readFileSync(new URL('../lib/useSwipeCategory.ts', import.meta.url), 'utf8');
 
-test('CATEGORY_SEQUENCE defines standard 5 canonical routes in exact order', () => {
+test('CATEGORY_SEQUENCE defines standard 4 dedicated pages in exact order', () => {
   assert.deepEqual(CATEGORY_SEQUENCE, [
-    'social',
     'executive',
-    'finance',
-    'agent-skills',
-    'products',
+    'systems',
+    'media',
+    'playground',
   ]);
 });
 
 test('normalizeCategoryForSequence correctly maps aliases to canonical sequence keys', () => {
-  assert.equal(normalizeCategoryForSequence('social'), 'social');
-  assert.equal(normalizeCategoryForSequence('/social/'), 'social');
+  assert.equal(normalizeCategoryForSequence(''), 'executive');
   assert.equal(normalizeCategoryForSequence('executive'), 'executive');
   assert.equal(normalizeCategoryForSequence('commitments'), 'executive');
   assert.equal(normalizeCategoryForSequence('promises'), 'executive');
   assert.equal(normalizeCategoryForSequence('advisory'), 'executive');
-  assert.equal(normalizeCategoryForSequence('finance'), 'finance');
-  assert.equal(normalizeCategoryForSequence('metaphysics'), 'finance');
-  assert.equal(normalizeCategoryForSequence('agent-skills'), 'agent-skills');
-  assert.equal(normalizeCategoryForSequence('products'), 'products');
-  assert.equal(normalizeCategoryForSequence('experiments'), 'products');
-  assert.equal(normalizeCategoryForSequence('unknown-route'), 'social');
+  assert.equal(normalizeCategoryForSequence('systems'), 'systems');
+  assert.equal(normalizeCategoryForSequence('finance'), 'systems');
+  assert.equal(normalizeCategoryForSequence('agent-skills'), 'systems');
+  assert.equal(normalizeCategoryForSequence('products'), 'systems');
+  assert.equal(normalizeCategoryForSequence('media'), 'media');
+  assert.equal(normalizeCategoryForSequence('/social/'), 'media');
+  assert.equal(normalizeCategoryForSequence('playground'), 'playground');
+  assert.equal(normalizeCategoryForSequence('metaphysics'), 'playground');
+  assert.equal(normalizeCategoryForSequence('experiments'), 'playground');
+  assert.equal(normalizeCategoryForSequence('unknown-route'), 'executive');
 });
 
 test('determineSwipeAction correctly identifies valid left and right swipes', () => {
@@ -148,8 +150,8 @@ test('NextCategoryGuide provides explicit chapter advancement and mobile tip', (
   assert.match(nextCategoryGuideSource, /Next Chapter · Continue Reading/);
   assert.match(nextCategoryGuideSource, /提示：在手機上亦可向左滑動隨時切換至下一分類/);
   assert.match(nextCategoryGuideSource, /Tip: Swipe left anytime to advance to the next category/);
-  assert.match(nextCategoryGuideSource, /已探索完 5 大專題分類/);
-  assert.match(nextCategoryGuideSource, /All 5 Categories Explored/);
+  assert.match(nextCategoryGuideSource, /已探索完 4 大獨立專區/);
+  assert.match(nextCategoryGuideSource, /All 4 Sections Explored/);
   assert.match(nextCategoryGuideSource, /onContact/);
 });
 

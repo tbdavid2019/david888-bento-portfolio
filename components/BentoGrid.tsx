@@ -5,13 +5,9 @@ import {
   ArrowUpRight,
   Briefcase,
   ChevronDown,
-  Compass,
-  Cpu,
-  FlaskConical,
+  Gamepad2,
   Layers,
-  LineChart,
   Radio,
-  Rocket,
 } from 'lucide-react';
 import { cn } from '../lib/utils';
 import { ProfileCard } from './ProfileCard';
@@ -28,14 +24,11 @@ import { BlogFeedCard } from './cards/BlogFeedCard';
 import { GithubActivityCard } from './cards/GithubActivityCard';
 import { AnnouncementBar } from './AnnouncementBar';
 import { NextCategoryGuide } from './NextCategoryGuide';
-import { useSwipeCategory } from '../lib/useSwipeCategory';
+import { normalizeCategoryForSequence, useSwipeCategory } from '../lib/useSwipeCategory';
 import {
-  categories,
   getCategoryById,
   getLocalizedCategoryLabel,
-  getLocalizedItemDescription,
   getLocalizedItemSection,
-  getLocalizedItemTitle,
   searchSiteItems,
   siteItems,
 } from '../lib/siteCatalog';
@@ -50,14 +43,15 @@ const renderItem = (item: BentoItem, locale: Locale, onTagClick?: (tag: string) 
   return <BentoLinkCard link={item as any} locale={locale} onTagClick={onTagClick} />;
 };
 
-const categoryIcons: Record<string, React.ComponentType<{ size?: number; className?: string }>> = {
-  social: Radio,
-  finance: LineChart,
-  products: Layers,
-  'agent-skills': Cpu,
-  experiments: FlaskConical,
-  metaphysics: Compass,
-};
+const PLAYGROUND_SECTIONS = new Set([
+  '奇門曆法與人生決策 (Qi & Life Decisions)',
+  '3D 視覺與 WebXR (3D Visuals & WebXR)',
+  '遊戲與互動實驗 (Games & Interactive Experiments)',
+  '生活應用與地圖工具 (Lifestyle & Map Utilities)',
+]);
+
+const isPlaygroundItem = (item: BentoItem): boolean =>
+  PLAYGROUND_SECTIONS.has(item.section || '');
 
 const getSectionAnchorId = (categoryId: string, _section: string, index: number) =>
   `section-${categoryId}-${index}`;
@@ -83,8 +77,23 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
   onContact,
 }) => {
   const contentSectionRef = React.useRef<HTMLElement>(null);
+  const navRef = React.useRef<HTMLElement>(null);
   const [showScrollTop, setShowScrollTop] = React.useState(false);
+  const [systemsFilter, setSystemsFilter] = React.useState<'all' | 'finance' | 'agent-skills' | 'products'>('all');
+  const [playgroundFilter, setPlaygroundFilter] = React.useState<'all' | 'qi' | 'games' | 'lifestyle'>('all');
+  const [expandedSections, setExpandedSections] = React.useState<Record<string, boolean>>({});
   const items = siteItems;
+
+  const toggleSectionExpanded = (key: string) =>
+    setExpandedSections((prev) => ({ ...prev, [key]: !prev[key] }));
+
+  // Sync legacy sub-routes (/finance, /agent-skills, /products) into systems sub-filter
+  React.useEffect(() => {
+    if (activeCategoryId === 'finance') setSystemsFilter('finance');
+    else if (activeCategoryId === 'agent-skills') setSystemsFilter('agent-skills');
+    else if (activeCategoryId === 'products') setSystemsFilter('products');
+    else if (activeCategoryId === 'systems') setSystemsFilter('all');
+  }, [activeCategoryId]);
 
   const handleTagClick = (tag: string) => {
     onSearchChange?.(tag);
@@ -94,35 +103,28 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
     contentSectionRef.current?.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'start' });
   };
 
-  const groupedItems = React.useMemo(() => {
-    return items.reduce(
-      (acc, item) => {
-        const tag = item.tag || 'others';
-        if (!acc[tag]) acc[tag] = [];
-        acc[tag].push(item);
-        return acc;
-      },
-      {} as Record<string, BentoItem[]>,
-    );
-  }, [items]);
+  const mediaItems = React.useMemo(
+    () => items.filter((item) => item.tag === 'social'),
+    [items],
+  );
 
-  const visibleCategories = categories.filter((category) => groupedItems[category.id]?.length);
+  const playgroundItems = React.useMemo(
+    () => items.filter((item) => isPlaygroundItem(item)),
+    [items],
+  );
 
-  React.useEffect(() => {
-    if (
-      activeCategoryId !== 'executive' &&
-      activeCategoryId !== 'commitments' &&
-      activeCategoryId !== 'flagships' &&
-      !visibleCategories.some((category) => category.id === activeCategoryId)
-    ) {
-      onCategoryChange(visibleCategories[0]?.id ?? 'social');
-    }
-  }, [activeCategoryId, onCategoryChange, visibleCategories]);
+  const systemItems = React.useMemo(
+    () => items.filter((item) => item.tag !== 'social' && !isPlaygroundItem(item)),
+    [items],
+  );
 
   const normalizedSearchQuery = searchQuery.trim().toLowerCase();
   const isSearching = normalizedSearchQuery.length > 0;
-  const isExecutiveView =
-    (activeCategoryId === 'executive' || activeCategoryId === 'commitments') && !isSearching;
+  const activePage = normalizeCategoryForSequence(activeCategoryId);
+  const isExecutiveView = activePage === 'executive' && !isSearching;
+  const isSystemsView = activePage === 'systems' && !isSearching;
+  const isMediaView = activePage === 'media' && !isSearching;
+  const isPlaygroundView = activePage === 'playground' && !isSearching;
   const isFlagshipsView = activeCategoryId === 'flagships' && !isSearching;
 
   const handleCategorySelect = (categoryId: string) => {
@@ -135,20 +137,12 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
       const prefersReduced =
         typeof window !== 'undefined' &&
         window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-      contentSectionRef.current?.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'start' });
-    }, 40);
+      window.scrollTo({ top: 0, behavior: prefersReduced ? 'auto' : 'smooth' });
+    }, 30);
   };
 
-  const [expandedSections, setExpandedSections] = React.useState<Record<string, boolean>>({});
-  const toggleSectionExpanded = (key: string) =>
-    setExpandedSections((prev) => ({ ...prev, [key]: !prev[key] }));
-
-  const activeCategory =
-    visibleCategories.find((category) => category.id === activeCategoryId) ?? visibleCategories[0];
-  const activeItems = activeCategory ? groupedItems[activeCategory.id] ?? [] : [];
-
   useSwipeCategory({
-    activeCategoryId: isExecutiveView ? 'executive' : activeCategory?.id ?? activeCategoryId,
+    activeCategoryId: activePage,
     onCategoryChange: handleCategorySelect,
     isSearching,
     enabled: true,
@@ -173,16 +167,35 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
     return [...grouped.entries()];
   }, [locale, searchMatches]);
 
-  const shouldShowPodcastFeed = activeCategory?.id === 'social' && !isSearching && !isFlagshipsView;
-  const featuredItem = !isSearching
-    ? (activeCategory?.featuredUrl
-        ? activeItems.find((item) => 'url' in item && item.url === activeCategory.featuredUrl)
-        : null) ??
-      activeItems.find((item) => item.flagship) ??
-      activeItems.find((item) => item.featured || item.colSpan === 2)
-    : null;
+  const filteredSystemItems = React.useMemo(() => {
+    if (systemsFilter === 'all') return systemItems;
+    return systemItems.filter((item) => item.tag === systemsFilter);
+  }, [systemItems, systemsFilter]);
 
-  const groupedActiveSections = activeItems.reduce(
+  const filteredPlaygroundItems = React.useMemo(() => {
+    if (playgroundFilter === 'all') return playgroundItems;
+    if (playgroundFilter === 'qi') {
+      return playgroundItems.filter((item) => item.section === '奇門曆法與人生決策 (Qi & Life Decisions)');
+    }
+    if (playgroundFilter === 'games') {
+      return playgroundItems.filter(
+        (item) =>
+          item.section === '3D 視覺與 WebXR (3D Visuals & WebXR)' ||
+          item.section === '遊戲與互動實驗 (Games & Interactive Experiments)',
+      );
+    }
+    return playgroundItems.filter((item) => item.section === '生活應用與地圖工具 (Lifestyle & Map Utilities)');
+  }, [playgroundItems, playgroundFilter]);
+
+  const activeListItems = isSystemsView
+    ? filteredSystemItems
+    : isPlaygroundView
+      ? filteredPlaygroundItems
+      : isMediaView
+        ? mediaItems
+        : [];
+
+  const groupedActiveSections = activeListItems.reduce(
     (acc, item) => {
       const section = locale === 'en' ? item.sectionEn || item.section || '' : item.section || '';
       if (!acc[section]) acc[section] = [];
@@ -194,130 +207,57 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
   const activeSections: Array<[string, BentoItem[]]> = Object.entries(groupedActiveSections);
   const sectionsToRender = isSearching ? searchSections : activeSections;
   const tocSections = sectionsToRender.filter(([section]) => section);
-  const navigationCategoryId = isSearching ? 'search' : activeCategory?.id ?? activeCategoryId;
-  const navRef = React.useRef<HTMLElement>(null);
+  const navigationCategoryId = isSearching ? 'search' : activePage;
+
+  const systemsCounts = React.useMemo(
+    () => ({
+      all: systemItems.length,
+      finance: systemItems.filter((item) => item.tag === 'finance').length,
+      'agent-skills': systemItems.filter((item) => item.tag === 'agent-skills').length,
+      products: systemItems.filter((item) => item.tag === 'products').length,
+    }),
+    [systemItems],
+  );
+
+  const playgroundCounts = React.useMemo(
+    () => ({
+      all: playgroundItems.length,
+      qi: playgroundItems.filter((item) => item.section === '奇門曆法與人生決策 (Qi & Life Decisions)').length,
+      games: playgroundItems.filter(
+        (item) =>
+          item.section === '3D 視覺與 WebXR (3D Visuals & WebXR)' ||
+          item.section === '遊戲與互動實驗 (Games & Interactive Experiments)',
+      ).length,
+      lifestyle: playgroundItems.filter((item) => item.section === '生活應用與地圖工具 (Lifestyle & Map Utilities)').length,
+    }),
+    [playgroundItems],
+  );
 
   React.useEffect(() => {
     const handleScroll = () => setShowScrollTop(window.scrollY > 600);
-    handleScroll();
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  // Horizontally center active tab inside the nav container without hijacking vertical window scroll
-  React.useEffect(() => {
-    const navEl = navRef.current;
-    if (!navEl) return;
-    const activeEl = navEl.querySelector<HTMLElement>('[aria-current="location"]');
-    if (activeEl && typeof navEl.scrollTo === 'function') {
-      const targetLeft =
-        activeEl.offsetLeft - navEl.clientWidth / 2 + activeEl.offsetWidth / 2;
-      const prefersReduced =
-        typeof window !== 'undefined' &&
-        window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-      navEl.scrollTo({
-        left: Math.max(0, targetLeft),
-        behavior: prefersReduced ? 'auto' : 'smooth',
-      });
-    }
-  }, [activeCategory?.id, isExecutiveView, isFlagshipsView]);
-
-  // When landing directly on a canonical category URL (e.g. /agent-skills, /executive, /flagships),
-  // scroll straight past the hero dossier to the category navigation bar & cards above the fold.
-  const hasScrolledInitialRouteRef = React.useRef(false);
-  React.useEffect(() => {
-    if (hasScrolledInitialRouteRef.current || typeof window === 'undefined') return;
-    const cleanPath = window.location.pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
-    const isDirectSectionDeepLink =
-      Boolean(cleanPath) &&
-      cleanPath !== 'commitments' &&
-      cleanPath !== 'promises' &&
-      cleanPath !== 'contact' &&
-      cleanPath !== 'contact/form' &&
-      !cleanPath.startsWith('contact/');
-    if (!isDirectSectionDeepLink) return;
-
-    hasScrolledInitialRouteRef.current = true;
-    const scrollToSectionNav = () => {
-      navRef.current?.scrollIntoView({ behavior: 'auto', block: 'start' });
-    };
-    window.requestAnimationFrame(scrollToSectionNav);
-    const timer = window.setTimeout(scrollToSectionNav, 120);
-    return () => window.clearTimeout(timer);
-  }, []);
-
   return (
-    <main className="dossier-shell space-y-6 pb-[calc(6.5rem+env(safe-area-inset-bottom))] sm:pb-[calc(7.5rem+env(safe-area-inset-bottom))] pt-6">
-      {/* 1. Single-Axis Executive Hero Dossier */}
-      <ProfileCard
-        locale={locale}
-        activeCategoryId={activeCategoryId}
-        onContact={onContact}
-        onSelectRoute={(routeId) => handleCategorySelect(routeId)}
-        isSearching={isSearching}
-        searchQuery={searchQuery}
-        searchMatchesCount={searchMatches.length}
-        onClearSearch={onClearSearch}
-        onScrollToResults={() => {
-          const prefersReduced =
-            typeof window !== 'undefined' &&
-            window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-          contentSectionRef.current?.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'start' });
-        }}
-      />
-
-      {/* 2. 2md.david888.com Sticky Deep-Blue Canonical Route Navigation Bar: 5 Clean Categories */}
+    <main className="dossier-shell space-y-6 pb-[calc(6.5rem+env(safe-area-inset-bottom))] sm:pb-[calc(7.5rem+env(safe-area-inset-bottom))] pt-5">
+      {/* 1. 4-Page Top Navigation Bar (Multi-Page Architecture) */}
       <nav
         id="section-nav-bar"
         ref={navRef}
-        aria-label={locale === 'en' ? 'Primary portfolio routes' : '主要路由導覽'}
+        aria-label={locale === 'en' ? 'Primary site pages' : '網站獨立分頁導覽'}
         className="section-nav-bar scroll-mt-4"
       >
-        {/* Tab 1: 最新動態 (social) */}
-        {(() => {
-          const isActive = !isExecutiveView && !isFlagshipsView && activeCategory?.id === 'social';
-          const count = groupedItems['social']?.length ?? 0;
-          return (
-            <a
-              href="/social"
-              onClick={(e) => {
-                e.preventDefault();
-                handleCategorySelect('social');
-              }}
-              aria-current={isActive ? 'location' : undefined}
-              className={cn(
-                'flex min-h-[44px] shrink-0 items-center justify-center gap-1.5 rounded-[9px] px-3.5 py-1.5 text-xs sm:text-sm md:text-base font-bold transition-colors no-underline whitespace-nowrap md:w-full md:min-w-0 md:px-1.5',
-                isActive
-                  ? 'bg-[#ffb010] text-[#2b251a] shadow-xs'
-                  : 'text-[#fff9e8] hover:bg-[#ffb010]/20 hover:text-[#ffb010]',
-              )}
-            >
-              <Radio size={15} className="shrink-0" />
-              <span className="min-w-0 text-center leading-tight">
-                {locale === 'en' ? 'Latest' : '最新動態'}
-              </span>
-              <span
-                className={cn(
-                  'inline-flex h-5 min-w-4.5 shrink-0 items-center justify-center rounded-md px-1.5 font-mono text-[10px] font-extrabold leading-none sm:min-w-5 sm:text-[11px]',
-                  isActive ? 'bg-[#17324d] text-[#fff9e8]' : 'bg-white/15 text-[#fff9e8]',
-                )}
-              >
-                {count}
-              </span>
-            </a>
-          );
-        })()}
-
-        {/* Tab 2: 合作方式 (executive) */}
+        {/* Page 1: 首頁 · 企業合作 (/) */}
         <a
-          href="/executive"
+          href="/"
           onClick={(e) => {
             e.preventDefault();
             handleCategorySelect('executive');
           }}
-          aria-current={isExecutiveView ? 'location' : undefined}
+          aria-current={isExecutiveView ? 'page' : undefined}
           className={cn(
-            'flex min-h-[44px] shrink-0 items-center justify-center gap-1.5 rounded-[9px] px-3.5 py-1.5 text-xs sm:text-sm md:text-base font-bold transition-colors no-underline whitespace-nowrap md:w-full md:min-w-0 md:px-1.5',
+            'flex min-h-[44px] shrink-0 items-center justify-center gap-1.5 rounded-[9px] px-3.5 py-1.5 text-xs sm:text-sm md:text-base font-bold transition-colors no-underline whitespace-nowrap md:w-full md:min-w-0 md:px-2',
             isExecutiveView
               ? 'bg-[#ffb010] text-[#2b251a] shadow-xs'
               : 'text-[#fff9e8] hover:bg-[#ffb010]/20 hover:text-[#ffb010]',
@@ -325,7 +265,7 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
         >
           <Briefcase size={15} className="shrink-0" />
           <span className="min-w-0 text-center leading-tight">
-            {locale === 'en' ? 'Ways to Work' : '合作方式'}
+            {locale === 'en' ? 'Executive' : '企業合作'}
           </span>
           <span
             className={cn(
@@ -337,135 +277,135 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
           </span>
         </a>
 
-        {/* Tab 3: 財經命理 (finance) */}
-        {(() => {
-          const isActive = !isExecutiveView && !isFlagshipsView && activeCategory?.id === 'finance';
-          const count = groupedItems['finance']?.length ?? 0;
-          return (
-            <a
-              href="/finance"
-              onClick={(e) => {
-                e.preventDefault();
-                handleCategorySelect('finance');
-              }}
-              aria-current={isActive ? 'location' : undefined}
-              className={cn(
-                'flex min-h-[44px] shrink-0 items-center justify-center gap-1.5 rounded-[9px] px-3.5 py-1.5 text-xs sm:text-sm md:text-base font-bold transition-colors no-underline whitespace-nowrap md:w-full md:min-w-0 md:px-1.5',
-                isActive
-                  ? 'bg-[#ffb010] text-[#2b251a] shadow-xs'
-                  : 'text-[#fff9e8] hover:bg-[#ffb010]/20 hover:text-[#ffb010]',
-              )}
-            >
-              <LineChart size={15} className="shrink-0" />
-              <span className="min-w-0 text-center leading-tight">
-                {locale === 'en' ? 'Finance & Qi' : '財經命理'}
-              </span>
-              <span
-                className={cn(
-                  'inline-flex h-5 min-w-4.5 shrink-0 items-center justify-center rounded-md px-1.5 font-mono text-[10px] font-extrabold leading-none sm:min-w-5 sm:text-[11px]',
-                  isActive ? 'bg-[#17324d] text-[#fff9e8]' : 'bg-white/15 text-[#fff9e8]',
-                )}
-              >
-                {count}
-              </span>
-            </a>
-          );
-        })()}
+        {/* Page 2: 技術系統 (/systems) */}
+        <a
+          href="/systems"
+          onClick={(e) => {
+            e.preventDefault();
+            handleCategorySelect('systems');
+          }}
+          aria-current={isSystemsView ? 'page' : undefined}
+          className={cn(
+            'flex min-h-[44px] shrink-0 items-center justify-center gap-1.5 rounded-[9px] px-3.5 py-1.5 text-xs sm:text-sm md:text-base font-bold transition-colors no-underline whitespace-nowrap md:w-full md:min-w-0 md:px-2',
+            isSystemsView
+              ? 'bg-[#ffb010] text-[#2b251a] shadow-xs'
+              : 'text-[#fff9e8] hover:bg-[#ffb010]/20 hover:text-[#ffb010]',
+          )}
+        >
+          <Layers size={15} className="shrink-0" />
+          <span className="min-w-0 text-center leading-tight">
+            {locale === 'en' ? 'Systems' : '技術系統'}
+          </span>
+          <span
+            className={cn(
+              'inline-flex h-5 min-w-5 shrink-0 items-center justify-center rounded-md px-1.5 font-mono text-[10px] font-extrabold leading-none sm:text-[11px]',
+              isSystemsView ? 'bg-[#17324d] text-[#fff9e8]' : 'bg-white/15 text-[#fff9e8]',
+            )}
+          >
+            {systemItems.length}
+          </span>
+        </a>
 
-        {/* Tab 4: Skills (agent-skills) */}
-        {(() => {
-          const isActive = !isExecutiveView && !isFlagshipsView && activeCategory?.id === 'agent-skills';
-          const count = groupedItems['agent-skills']?.length ?? 0;
-          return (
-            <a
-              href="/agent-skills"
-              onClick={(e) => {
-                e.preventDefault();
-                handleCategorySelect('agent-skills');
-              }}
-              aria-current={isActive ? 'location' : undefined}
-              className={cn(
-                'flex min-h-[44px] shrink-0 items-center justify-center gap-1.5 rounded-[9px] px-3.5 py-1.5 text-xs sm:text-sm md:text-base font-bold transition-colors no-underline whitespace-nowrap md:w-full md:min-w-0 md:px-1.5',
-                isActive
-                  ? 'bg-[#ffb010] text-[#2b251a] shadow-xs'
-                  : 'text-[#fff9e8] hover:bg-[#ffb010]/20 hover:text-[#ffb010]',
-              )}
-            >
-              <Cpu size={15} className="shrink-0" />
-              <span className="min-w-0 text-center leading-tight">
-                Skills
-              </span>
-              <span
-                className={cn(
-                  'inline-flex h-5 min-w-4.5 shrink-0 items-center justify-center rounded-md px-1.5 font-mono text-[10px] font-extrabold leading-none sm:min-w-5 sm:text-[11px]',
-                  isActive ? 'bg-[#17324d] text-[#fff9e8]' : 'bg-white/15 text-[#fff9e8]',
-                )}
-              >
-                {count}
-              </span>
-            </a>
-          );
-        })()}
+        {/* Page 3: 媒體 & Podcast (/media) */}
+        <a
+          href="/media"
+          onClick={(e) => {
+            e.preventDefault();
+            handleCategorySelect('media');
+          }}
+          aria-current={isMediaView ? 'page' : undefined}
+          className={cn(
+            'flex min-h-[44px] shrink-0 items-center justify-center gap-1.5 rounded-[9px] px-3.5 py-1.5 text-xs sm:text-sm md:text-base font-bold transition-colors no-underline whitespace-nowrap md:w-full md:min-w-0 md:px-2',
+            isMediaView
+              ? 'bg-[#ffb010] text-[#2b251a] shadow-xs'
+              : 'text-[#fff9e8] hover:bg-[#ffb010]/20 hover:text-[#ffb010]',
+          )}
+        >
+          <Radio size={15} className="shrink-0" />
+          <span className="min-w-0 text-center leading-tight">
+            {locale === 'en' ? 'Media & Podcast' : '媒體 & Podcast'}
+          </span>
+          <span
+            className={cn(
+              'inline-flex h-5 shrink-0 items-center justify-center rounded-md px-1.5 font-mono text-[10px] font-extrabold leading-none sm:text-[11px]',
+              isMediaView ? 'bg-[#17324d] text-[#fff9e8]' : 'bg-white/15 text-[#fff9e8]',
+            )}
+          >
+            Blog
+          </span>
+        </a>
 
-        {/* Tab 5: 其他應用 (products) */}
-        {(() => {
-          const isActive = !isExecutiveView && !isFlagshipsView && activeCategory?.id === 'products';
-          const count = groupedItems['products']?.length ?? 0;
-          return (
-            <a
-              href="/products"
-              onClick={(e) => {
-                e.preventDefault();
-                handleCategorySelect('products');
-              }}
-              aria-current={isActive ? 'location' : undefined}
-              className={cn(
-                'flex min-h-[44px] shrink-0 items-center justify-center gap-1.5 rounded-[9px] px-3.5 py-1.5 text-xs sm:text-sm md:text-base font-bold transition-colors no-underline whitespace-nowrap md:w-full md:min-w-0 md:px-1.5',
-                isActive
-                  ? 'bg-[#ffb010] text-[#2b251a] shadow-xs'
-                  : 'text-[#fff9e8] hover:bg-[#ffb010]/20 hover:text-[#ffb010]',
-              )}
-            >
-              <Layers size={15} className="shrink-0" />
-              <span className="min-w-0 text-center leading-tight">
-                {locale === 'en' ? 'Other Apps' : '其他應用'}
-              </span>
-              <span
-                className={cn(
-                  'inline-flex h-5 min-w-4.5 shrink-0 items-center justify-center rounded-md px-1.5 font-mono text-[10px] font-extrabold leading-none sm:min-w-5 sm:text-[11px]',
-                  isActive ? 'bg-[#17324d] text-[#fff9e8]' : 'bg-white/15 text-[#fff9e8]',
-                )}
-              >
-                {count}
-              </span>
-            </a>
-          );
-        })()}
+        {/* Page 4: 娛樂實驗室 (/playground) */}
+        <a
+          href="/playground"
+          onClick={(e) => {
+            e.preventDefault();
+            handleCategorySelect('playground');
+          }}
+          aria-current={isPlaygroundView ? 'page' : undefined}
+          className={cn(
+            'flex min-h-[44px] shrink-0 items-center justify-center gap-1.5 rounded-[9px] px-3.5 py-1.5 text-xs sm:text-sm md:text-base font-bold transition-colors no-underline whitespace-nowrap md:w-full md:min-w-0 md:px-2',
+            isPlaygroundView
+              ? 'bg-[#ffb010] text-[#2b251a] shadow-xs'
+              : 'text-[#fff9e8] hover:bg-[#ffb010]/20 hover:text-[#ffb010]',
+          )}
+        >
+          <Gamepad2 size={15} className="shrink-0" />
+          <span className="min-w-0 text-center leading-tight">
+            {locale === 'en' ? 'Playground' : '娛樂實驗室'}
+          </span>
+          <span
+            className={cn(
+              'inline-flex h-5 min-w-5 shrink-0 items-center justify-center rounded-md px-1.5 font-mono text-[10px] font-extrabold leading-none sm:text-[11px]',
+              isPlaygroundView ? 'bg-[#17324d] text-[#fff9e8]' : 'bg-white/15 text-[#fff9e8]',
+            )}
+          >
+            {playgroundItems.length}
+          </span>
+        </a>
       </nav>
 
-      {/* 3. Main Content Surface */}
+      {/* 2. Executive Hero Dossier — Dedicated to Home (/) and Search Context */}
+      {(isExecutiveView || isSearching) && (
+        <ProfileCard
+          locale={locale}
+          activeCategoryId={activeCategoryId}
+          onContact={onContact}
+          onSelectRoute={(routeId) => handleCategorySelect(routeId)}
+          isSearching={isSearching}
+          searchQuery={searchQuery}
+          searchMatchesCount={searchMatches.length}
+          onClearSearch={onClearSearch}
+          onScrollToResults={() => {
+            const prefersReduced =
+              typeof window !== 'undefined' &&
+              window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+            contentSectionRef.current?.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'start' });
+          }}
+        />
+      )}
+
+      {/* 3. Main Page Content Surface */}
       <section
         id="search-results"
         ref={contentSectionRef}
         className="min-w-0 scroll-mt-24 space-y-6"
       >
-        <AnnouncementBar />
+        {isExecutiveView && <AnnouncementBar />}
 
         {isExecutiveView ? (
-          <ExecutiveBriefing
-            locale={locale}
-            onContact={onContact || (() => {})}
-            onSwitchToCatalog={() => handleCategorySelect('finance')}
-          />
+          <>
+            <ExecutiveBriefing
+              locale={locale}
+              onContact={onContact || (() => {})}
+              onSwitchToCatalog={() => handleCategorySelect('systems')}
+            />
+            <GithubActivityCard locale={locale} />
+          </>
         ) : isFlagshipsView ? (
           <FlagshipShowcase locale={locale} />
         ) : (
           <>
-            {/* Always surface Flagship High-Difficulty Systems at the top of the default landing flow so employers never miss them */}
-            {!isSearching && activeCategory?.id === 'social' && (
-              <FlagshipShowcase locale={locale} />
-            )}
-
             {isSearching ? (
               <div className="dossier-card flex flex-col gap-3 p-5 md:flex-row md:items-center md:justify-between">
                 <div>
@@ -489,41 +429,132 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
                   {locale === 'en' ? 'Clear search' : '清除搜尋'}
                 </button>
               </div>
-            ) : (
-              activeCategory && (
-                <div className="dossier-card flex flex-col gap-3 p-5 md:flex-row md:items-center md:justify-between">
+            ) : isSystemsView ? (
+              <div className="dossier-card space-y-4 p-5 sm:p-6">
+                <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
                   <div className="min-w-0">
                     <div className="flex flex-col gap-1.5 md:flex-row md:items-baseline md:gap-4">
-                      <h2 className="shrink-0 text-2xl font-extrabold text-text-main md:text-3xl">
-                        {locale === 'en' ? activeCategory.titleEn : activeCategory.title}
-                      </h2>
+                      <h1 className="shrink-0 text-2xl font-extrabold text-text-main md:text-3xl">
+                        {locale === 'en' ? 'Enterprise, Quant & AI Systems' : '技術與金融系統總覽'}
+                      </h1>
                       <span className="font-mono text-xs font-bold text-[#a9471d] dark:text-[#ffb010]">
-                        /{activeCategory.id}
+                        /systems
                       </span>
                     </div>
                     <p className="mt-1 max-w-3xl text-base leading-relaxed text-text-muted">
-                      {locale === 'en' ? activeCategory.summaryEn : activeCategory.summary}
+                      {locale === 'en'
+                        ? 'Production quantitative finance platforms, reusable AI Agent Skills & MCP engines, and cloud-native productivity systems.'
+                        : '收錄台美股量化與估值平台、AI Agent Skills 與遠端 MCP 工具，以及實際上線運營的雲端生產力與開發者系統。'}
                     </p>
                   </div>
-
-                  {featuredItem && 'url' in featuredItem && featuredItem.url && (
-                    <a
-                      href={featuredItem.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="btn-saffron inline-flex h-11 shrink-0 items-center gap-2 px-4 text-sm no-underline"
-                      title={
-                        locale === 'en'
-                          ? `Featured: ${('titleEn' in featuredItem && featuredItem.titleEn) || ('title' in featuredItem ? featuredItem.title : '')}`
-                          : `代表作品：${'title' in featuredItem ? featuredItem.title : ''}`
-                      }
-                    >
-                      <span>{locale === 'en' ? 'Featured System' : '代表作品'}</span>
-                      <ArrowUpRight size={16} />
-                    </a>
-                  )}
+                  <a
+                    href="https://stockdata.david888.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-saffron inline-flex h-11 shrink-0 items-center justify-center gap-1.5 px-4 text-sm no-underline"
+                  >
+                    <span>{locale === 'en' ? 'Featured System' : '主力系統'}</span>
+                    <ArrowUpRight size={16} />
+                  </a>
                 </div>
-              )
+                <div className="flex flex-wrap gap-2 border-t border-border pt-4">
+                  {(
+                    [
+                      { id: 'all', labelZh: '全部系統', labelEn: 'All Systems', count: systemsCounts.all },
+                      { id: 'finance', labelZh: '金融量化', labelEn: 'Quant Finance', count: systemsCounts.finance },
+                      { id: 'agent-skills', labelZh: 'AI Skills & MCP', labelEn: 'AI Skills & MCP', count: systemsCounts['agent-skills'] },
+                      { id: 'products', labelZh: '雲端與生產力工具', labelEn: 'Cloud & Productivity', count: systemsCounts.products },
+                    ] as const
+                  ).map((tab) => (
+                    <button
+                      key={tab.id}
+                      type="button"
+                      onClick={() => setSystemsFilter(tab.id)}
+                      className={cn(
+                        'inline-flex min-h-[38px] cursor-pointer items-center gap-1.5 rounded-lg border px-3.5 py-1.5 text-xs sm:text-sm font-extrabold transition-colors',
+                        systemsFilter === tab.id
+                          ? 'border-[#17324d] bg-[#17324d] text-[#fff9e8] dark:border-[#ffb010] dark:bg-[#ffb010] dark:text-[#2b251a]'
+                          : 'border-border bg-bg-elevated text-text-main hover:border-[#17324d] dark:hover:border-[#ffb010]',
+                      )}
+                    >
+                      <span>{locale === 'en' ? tab.labelEn : tab.labelZh}</span>
+                      <span className="font-mono text-[11px] opacity-80">{tab.count}</span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            ) : isMediaView ? (
+              <div className="dossier-card flex flex-col gap-3 p-5 sm:p-6 md:flex-row md:items-center md:justify-between">
+                <div className="min-w-0">
+                  <div className="flex flex-col gap-1.5 md:flex-row md:items-baseline md:gap-4">
+                    <h1 className="shrink-0 text-2xl font-extrabold text-text-main md:text-3xl">
+                      {locale === 'en' ? 'Media, Blog & Podcast' : '媒體、Blog & Podcast'}
+                    </h1>
+                    <span className="font-mono text-xs font-bold text-[#a9471d] dark:text-[#ffb010]">
+                      /media
+                    </span>
+                  </div>
+                  <p className="mt-1 max-w-3xl text-base leading-relaxed text-text-muted">
+                    {locale === 'en'
+                      ? 'Auto-synced DAVID888 Daily podcast episodes, engineering essays, YouTube broadcasts, and Threads updates.'
+                      : '集中收錄自動更新的 DAVID888 Daily 播客、技術與架構部落格文章、YouTube 頻道與 Threads 動態。'}
+                  </p>
+                </div>
+                <a
+                  href="https://podcast.david888.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-saffron inline-flex h-11 shrink-0 items-center justify-center gap-1.5 px-4 text-sm no-underline"
+                >
+                  <span>{locale === 'en' ? 'Listen to Podcast' : '收聽每日播客'}</span>
+                  <ArrowUpRight size={16} />
+                </a>
+              </div>
+            ) : (
+              <div className="dossier-card space-y-4 p-5 sm:p-6">
+                <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
+                  <div className="min-w-0">
+                    <div className="flex flex-col gap-1.5 md:flex-row md:items-baseline md:gap-4">
+                      <h1 className="shrink-0 text-2xl font-extrabold text-text-main md:text-3xl">
+                        {locale === 'en' ? 'Playground: Games, Lifestyle & Metaphysics' : '娛樂、生活與玄學實驗室'}
+                      </h1>
+                      <span className="font-mono text-xs font-bold text-[#a9471d] dark:text-[#ffb010]">
+                        /playground
+                      </span>
+                    </div>
+                    <p className="mt-1 max-w-3xl text-base leading-relaxed text-text-muted">
+                      {locale === 'en'
+                        ? 'Independent playground for 3D WebXR visuals, interactive games, Taiwan lifestyle map utilities, and Qi/metaphysics systems.'
+                        : '獨立收錄 3D 視覺與 WebXR 互動實驗、遊戲原型、台灣生活地圖工具，以及奇門曆法與玄學決策系統——好玩有趣的 side projects 都在這頁。'}
+                    </p>
+                  </div>
+                </div>
+                <div className="flex flex-wrap gap-2 border-t border-border pt-4">
+                  {(
+                    [
+                      { id: 'all', labelZh: '全部作品', labelEn: 'All', count: playgroundCounts.all },
+                      { id: 'qi', labelZh: '奇門曆法與玄學', labelEn: 'Qi & Metaphysics', count: playgroundCounts.qi },
+                      { id: 'games', labelZh: '3D 視覺與遊戲', labelEn: '3D & Games', count: playgroundCounts.games },
+                      { id: 'lifestyle', labelZh: '生活與地圖工具', labelEn: 'Lifestyle & Maps', count: playgroundCounts.lifestyle },
+                    ] as const
+                  ).map((tab) => (
+                    <button
+                      key={tab.id}
+                      type="button"
+                      onClick={() => setPlaygroundFilter(tab.id)}
+                      className={cn(
+                        'inline-flex min-h-[38px] cursor-pointer items-center gap-1.5 rounded-lg border px-3.5 py-1.5 text-xs sm:text-sm font-extrabold transition-colors',
+                        playgroundFilter === tab.id
+                          ? 'border-[#17324d] bg-[#17324d] text-[#fff9e8] dark:border-[#ffb010] dark:bg-[#ffb010] dark:text-[#2b251a]'
+                          : 'border-border bg-bg-elevated text-text-main hover:border-[#17324d] dark:hover:border-[#ffb010]',
+                      )}
+                    >
+                      <span>{locale === 'en' ? tab.labelEn : tab.labelZh}</span>
+                      <span className="font-mono text-[11px] opacity-80">{tab.count}</span>
+                    </button>
+                  ))}
+                </div>
+              </div>
             )}
 
             {tocSections.length > 1 && (
@@ -570,30 +601,24 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
                     )}
 
                     <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-                      {shouldShowPodcastFeed && !section && (
+                      {isMediaView && !section && (
                         <div className="min-w-0 h-full">
                           <PodcastFeedCard locale={locale} />
                         </div>
                       )}
 
-                      {shouldShowPodcastFeed && !section && (
+                      {isMediaView && !section && (
                         <div className="min-w-0 h-full">
                           <BlogFeedCard locale={locale} />
                         </div>
                       )}
 
-                      {shouldShowPodcastFeed && !section && (
-                        <div className="min-w-0 md:col-span-2">
-                          <GithubActivityCard locale={locale} />
-                        </div>
-                      )}
-
                       {(() => {
                         const filteredItems = sectionItems;
-                        const sectionKey = `${activeCategory?.id}-${section || 'main'}`;
+                        const sectionKey = `${activePage}-${section || 'main'}`;
                         const isExpanded = !!expandedSections[sectionKey];
                         const shouldLimit =
-                          filteredItems.length > 8 && !isSearching && !shouldShowPodcastFeed;
+                          filteredItems.length > 8 && !isSearching && !isMediaView;
                         const displayedItems =
                           shouldLimit && !isExpanded ? filteredItems.slice(0, 8) : filteredItems;
 
@@ -604,7 +629,7 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
 
                               return (
                                 <div
-                                  key={`${activeCategory?.id}-${section}-${index}`}
+                                  key={`${activePage}-${section}-${index}`}
                                   className={cn('min-w-0 h-full', colSpanClass)}
                                 >
                                   {renderItem(item, locale, handleTagClick)}
@@ -649,10 +674,10 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
           </>
         )}
 
-        {/* 方案 A: 下一章節接續探索卡片 (Next Category Exploration Guide) */}
-        {!isSearching && !isExecutiveView && !isFlagshipsView && (
+        {/* Next Page Exploration Guide */}
+        {!isSearching && !isFlagshipsView && (
           <NextCategoryGuide
-            currentCategoryId={activeCategory?.id ?? activeCategoryId}
+            currentCategoryId={activePage}
             locale={locale}
             onSelectCategory={handleCategorySelect}
             onContact={onContact}

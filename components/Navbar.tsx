@@ -20,6 +20,8 @@ interface NavbarProps {
   onSearchChange: (query: string) => void;
   isSearchOpen: boolean;
   onToggleSearch: () => void;
+  activeCategoryId?: string;
+  onNavigatePage?: (pageId: string) => void;
 }
 
 export const Navbar: React.FC<NavbarProps> = ({
@@ -32,6 +34,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   onSearchChange,
   isSearchOpen,
   onToggleSearch,
+  onNavigatePage,
 }) => {
   const searchInputRef = useRef<HTMLInputElement>(null);
   const searchContainerRef = useRef<HTMLDivElement>(null);
@@ -79,6 +82,12 @@ export const Navbar: React.FC<NavbarProps> = ({
       >
         <a
           href="/"
+          onClick={(e) => {
+            if (onNavigatePage) {
+              e.preventDefault();
+              onNavigatePage('executive');
+            }
+          }}
           className="group flex min-w-0 flex-1 items-center gap-3 text-left text-[#2b251a] no-underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#17324d]"
         >
           <div className="flex min-h-[54px] min-w-[74px] shrink-0 flex-col items-center justify-center rounded-[10px] border-2 border-[#2b251a] bg-[#fff9e8] px-2.5 py-1.5 leading-none text-[#2b251a] shadow-[0_2px_6px_rgba(43,37,26,0.16)] transition-transform group-hover:-translate-y-0.5">
@@ -91,8 +100,8 @@ export const Navbar: React.FC<NavbarProps> = ({
             </div>
             <div className="mt-0.5 truncate text-xs font-bold text-[#2b251a]/85 sm:text-sm">
               {locale === 'en'
-                ? 'CTO & Technical Advisor · Architecture · Integration · AI'
-                : 'CTO & 技術顧問 ｜ 系統架構 · 跨系統整合 · AI 與新興技術'}
+                ? 'CTO & Technical Strategy Partner · Scale · Architecture · AI'
+                : 'CTO & 企業技術策略顧問 ｜ 規模化架構 · 系統整併 · AI 落地'}
             </div>
           </div>
         </a>

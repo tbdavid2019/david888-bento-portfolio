@@ -1,30 +1,29 @@
 import React, { useEffect, useRef } from 'react';
 
 export const CATEGORY_SEQUENCE = [
-  'social',
   'executive',
-  'finance',
-  'agent-skills',
-  'products',
+  'systems',
+  'media',
+  'playground',
 ] as const;
 
 export type CategorySequenceId = (typeof CATEGORY_SEQUENCE)[number];
 
 export const normalizeCategoryForSequence = (categoryId: string): CategorySequenceId => {
   const cleaned = categoryId.replace(/^\/+|\/+$/g, '').toLowerCase();
-  if (cleaned === 'commitments' || cleaned === 'promises' || cleaned === 'advisory') {
+  if (cleaned === '' || cleaned === 'executive' || cleaned === 'commitments' || cleaned === 'promises' || cleaned === 'advisory') {
     return 'executive';
   }
-  if (cleaned === 'metaphysics') {
-    return 'finance';
+  if (cleaned === 'systems' || cleaned === 'finance' || cleaned === 'agent-skills' || cleaned === 'products' || cleaned === 'flagships') {
+    return 'systems';
   }
-  if (cleaned === 'experiments') {
-    return 'products';
+  if (cleaned === 'media' || cleaned === 'social') {
+    return 'media';
   }
-  if ((CATEGORY_SEQUENCE as readonly string[]).includes(cleaned)) {
-    return cleaned as CategorySequenceId;
+  if (cleaned === 'playground' || cleaned === 'metaphysics' || cleaned === 'experiments' || cleaned === 'fun') {
+    return 'playground';
   }
-  return 'social';
+  return 'executive';
 };
 
 export interface SwipeDecisionParams {

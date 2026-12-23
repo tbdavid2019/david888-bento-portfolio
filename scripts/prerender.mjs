@@ -87,8 +87,8 @@ async function run() {
     let html = await fs.readFile(indexPath, 'utf8');
 
     // 1. Generate SEO Description & Keywords
-    const description = `${content.zh.headline}。小團隊 0 到 1 與百人跨區團隊都帶過，不限規模、合作週期或技術領域（軟體系統、AI 應用到具身智能等皆可談）。`;
-    const descriptionEn = `${content.en.headline}. A CTO & Technical Advisor specializing in transforming complexity into execution and business value.`;
+    const description = `${content.zh.headline} 曾帶領 100+ 人跨區工程與外部供應商團隊，專注企業架構升級、CRM/ERP 系統整併、AI 產品化落地與技術盡調（Tech DD）。`;
+    const descriptionEn = `${content.en.headline} A hands-on enterprise CTO & technical strategy partner scaling platforms, production AI, and 100+ person engineering organizations.`;
     const combinedDesc = `${description} ${descriptionEn}`;
     const metaDescription = `${description} ${descriptionEn}`;
     const keywords = "David Chiang, David888, CTO, Technical Advisor, 技術顧問, 系統架構, 軟體開發, 跨系統整合, AI 應用, 具身智能, 瀏覽器外掛, Telegram Bots";
@@ -238,40 +238,56 @@ ${safeJsonLd(schemaJson)}
 
     const routeMetadata = {
       contact: {
-        title: `Contact & Advisory Inquiry | ${profile.name}`,
-        description: 'Direct contact concierge and double opt-in inquiry form for CTO advisory, technical due diligence, and architecture collaboration.',
+        title: `預約經營層合作對焦 | ${profile.name}`,
+        description: 'Direct executive concierge and verified inquiry form for CTO leadership, enterprise architecture transformation, AI commercialization, and Tech DD.',
       },
       'contact/form': {
-        title: `Direct Contact Form | ${profile.name}`,
-        description: 'Submit an executive technical advisory, CTO hiring, or collaboration inquiry directly to David Chiang.',
+        title: `直接預約合作表單 | ${profile.name}`,
+        description: 'Submit an executive technical advisory, CTO leadership, or strategic partnership inquiry directly to David Chiang.',
       },
       commitments: {
-        title: `5 個做事原則 (5 Working Principles) | ${profile.name}`,
-        description: '選對方向、算清成本、團隊大小都能帶、遇到問題直接進場不甩鍋、講完要能做出來。',
+        title: `5 個交付標準 (5 Standards of Execution) | ${profile.name}`,
+        description: '商業對齊、高槓桿投資、百人級組織治理、核心系統韌性、實戰落地。',
       },
       promises: {
-        title: `5 個做事原則 (5 Working Principles) | ${profile.name}`,
-        description: '選對方向、算清成本、團隊大小都能帶、遇到問題直接進場不甩鍋、講完要能做出來。',
+        title: `5 個交付標準 (5 Standards of Execution) | ${profile.name}`,
+        description: '商業對齊、高槓桿投資、百人級組織治理、核心系統韌性、實戰落地。',
       },
       executive: {
-        title: `合作方式與經歷 | ${profile.name}`,
-        description: '彈性技術顧問合作、CTO / 研發主管（團隊規模與領域不限）、系統體檢與技術風險評估（含投資前 Tech DD）。',
+        title: `企業合作與 CTO 實績 | ${profile.name}`,
+        description: '企業技術策略顧問 / Fractional CTO、技術長 / 研發副總、企業架構體檢與投資前技術盡調（Tech DD）。',
       },
       advisory: {
-        title: `合作方式與經歷 | ${profile.name}`,
-        description: '彈性技術顧問合作、CTO / 研發主管（團隊規模與領域不限）、系統體檢與技術風險評估（含投資前 Tech DD）。',
+        title: `企業合作與 CTO 實績 | ${profile.name}`,
+        description: '企業技術策略顧問 / Fractional CTO、技術長 / 研發副總、企業架構體檢與投資前技術盡調（Tech DD）。',
+      },
+      systems: {
+        title: `技術與金融系統總覽 (Enterprise, Quant & AI Systems) | ${profile.name}`,
+        description: '台美股量化與估值平台、AI Agent Skills & MCP 工具與雲端生產力產品總覽。',
+      },
+      media: {
+        title: `媒體、Blog & Podcast (Media Hub) | ${profile.name}`,
+        description: '自動同步 DAVID888 Daily 播客、技術與架構部落格文章、YouTube 頻道與 Threads 動態。',
+      },
+      playground: {
+        title: `娛樂、生活與玄學實驗室 (Playground) | ${profile.name}`,
+        description: '獨立收錄 3D 視覺與 WebXR 互動實驗、遊戲原型、台灣生活地圖工具與奇門曆法玄學系統。',
+      },
+      fun: {
+        title: `娛樂、生活與玄學實驗室 (Playground) | ${profile.name}`,
+        description: '獨立收錄 3D 視覺與 WebXR 互動實驗、遊戲原型、台灣生活地圖工具與奇門曆法玄學系統。',
       },
       flagships: {
-        title: `7 Flagship Production Systems | ${profile.name}`,
-        description: 'Showcase of 7 live enterprise-grade production platforms: Quant Finance, Multi-Agent RAG, Security & MCP Engines.',
+        title: `主力技術系統 (Flagship Production Systems) | ${profile.name}`,
+        description: 'Showcase of live enterprise-grade production platforms: Quant Finance, Multi-Agent RAG, Security & MCP Engines.',
       },
-      experiments: categoryMetaById.products || {
-        title: `Products & Experiments | ${profile.name}`,
-        description: metaDescription,
+      experiments: {
+        title: `娛樂、生活與玄學實驗室 (Playground) | ${profile.name}`,
+        description: '3D WebXR experiments, interactive games, lifestyle maps, and Qi/metaphysics systems.',
       },
-      metaphysics: categoryMetaById.finance || {
-        title: `Quant Finance & Calendar Systems | ${profile.name}`,
-        description: metaDescription,
+      metaphysics: {
+        title: `娛樂、生活與玄學實驗室 (Playground) | ${profile.name}`,
+        description: 'Qi & metaphysics systems, 3D WebXR visuals, interactive games, and lifestyle tools.',
       },
       ...categoryMetaById,
     };
@@ -284,6 +300,10 @@ ${safeJsonLd(schemaJson)}
         'promises',
         'executive',
         'advisory',
+        'systems',
+        'media',
+        'playground',
+        'fun',
         'flagships',
         'experiments',
         'metaphysics',

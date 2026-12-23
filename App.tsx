@@ -22,6 +22,10 @@ export const VALID_CANONICAL_ROUTES = new Set([
   'promises',
   'executive',
   'advisory',
+  'systems',
+  'media',
+  'playground',
+  'fun',
   'flagships',
   'social',
   'finance',
@@ -35,8 +39,8 @@ const normalizeRouteAlias = (raw: string): string => {
   const cleaned = raw.replace(/^\/+|\/+$/g, '').toLowerCase();
   if (cleaned === 'promises') return 'commitments';
   if (cleaned === 'advisory') return 'executive';
-  if (cleaned === 'metaphysics') return 'finance';
-  if (cleaned === 'experiments') return 'products';
+  if (cleaned === 'social') return 'media';
+  if (cleaned === 'metaphysics' || cleaned === 'experiments' || cleaned === 'fun') return 'playground';
   return cleaned;
 };
 
@@ -99,7 +103,7 @@ const getInitialCategory = (): string => {
     return hashSegment;
   }
 
-  return defaultCategoryId;
+  return 'executive';
 };
 
 const getInitialDarkMode = (): boolean => {
@@ -216,13 +220,22 @@ function PortfolioApp() {
   }, []);
 
   useEffect(() => {
+    const allowedPages = new Set([
+      'executive',
+      'commitments',
+      'systems',
+      'media',
+      'playground',
+      'flagships',
+      'finance',
+      'agent-skills',
+      'products',
+    ]);
     if (
-      activeCategoryId !== 'executive' &&
-      activeCategoryId !== 'commitments' &&
-      activeCategoryId !== 'flagships' &&
+      !allowedPages.has(activeCategoryId) &&
       !visibleCategories.some((category) => category.id === activeCategoryId)
     ) {
-      setActiveCategoryId(visibleCategories[0]?.id ?? defaultCategoryId);
+      setActiveCategoryId('executive');
     }
   }, [activeCategoryId, visibleCategories]);
 
@@ -257,19 +270,34 @@ function PortfolioApp() {
     if (contactOpen) {
       document.title =
         locale === 'en'
-          ? 'Contact David Chiang (David888) | CTO & Technical Advisor'
-          : '聯繫 David Chiang (David888) | CTO & 技術顧問';
+          ? 'Schedule Executive Briefing | David Chiang (David888)'
+          : '預約經營層合作對焦 | David Chiang (David888)';
+    } else if (activeCategoryId === 'systems' || activeCategoryId === 'finance' || activeCategoryId === 'agent-skills' || activeCategoryId === 'products' || activeCategoryId === 'flagships') {
+      document.title =
+        locale === 'en'
+          ? 'Enterprise, Quant & AI Systems | David Chiang (David888)'
+          : '技術與金融系統 | David Chiang (David888)';
+    } else if (activeCategoryId === 'media' || activeCategoryId === 'social') {
+      document.title =
+        locale === 'en'
+          ? 'Media, Blog & Podcast | David Chiang (David888)'
+          : '媒體、Blog & Podcast | David Chiang (David888)';
+    } else if (activeCategoryId === 'playground') {
+      document.title =
+        locale === 'en'
+          ? 'Playground: Games, Lifestyle & Metaphysics | David Chiang (David888)'
+          : '娛樂、生活與玄學實驗室 | David Chiang (David888)';
     } else {
       document.title =
         locale === 'en'
-          ? 'David Chiang (David888) | CTO & Technical Advisor'
-          : 'David Chiang (David888) | CTO & 技術顧問';
+          ? 'David Chiang (David888) | CTO & Technical Strategy Partner'
+          : 'David Chiang (David888) | CTO & 企業技術策略顧問';
     }
     const canonicalPath = contactOpen
       ? contactInitialTab === 'form'
         ? '/contact/form'
         : '/contact'
-      : activeCategoryId === defaultCategoryId
+      : activeCategoryId === 'executive'
         ? '/'
         : `/${activeCategoryId}`;
     const canonicalLink = document.querySelector('link[rel="canonical"]');
@@ -292,7 +320,7 @@ function PortfolioApp() {
     params.delete('category');
 
     const canonicalPath =
-      nextCategory === defaultCategoryId ? '/' : `/${nextCategory}`;
+      nextCategory === 'executive' ? '/' : `/${nextCategory}`;
     const queryStr = params.toString();
     const nextUrl = queryStr ? `${canonicalPath}?${queryStr}` : canonicalPath;
     window.history.pushState(null, '', nextUrl);
@@ -400,6 +428,13 @@ function PortfolioApp() {
           } else {
             setIsSearchOpen(true);
           }
+        }}
+        activeCategoryId={activeCategoryId}
+        onNavigatePage={(pageId) => {
+          setSearchQuery('');
+          setIsSearchOpen(false);
+          changeCategory(pageId);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
         }}
       />
       <BentoGrid

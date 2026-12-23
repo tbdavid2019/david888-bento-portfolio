@@ -3,9 +3,8 @@ import {
   ArrowRight,
   Briefcase,
   CheckCircle2,
-  Cpu,
+  Gamepad2,
   Layers,
-  LineChart,
   Radio,
   RotateCcw,
   Smartphone,
@@ -36,55 +35,45 @@ interface GuideMetadata {
 }
 
 const CATEGORY_GUIDES: Record<CategorySequenceId, GuideMetadata> = {
-  social: {
-    id: 'social',
-    title: '最新內容與動態',
-    titleEn: 'Latest Updates & Broadcasts',
-    summary: '自動更新科技播客、Blog 深入分析與 GitHub 每日活動。',
-    summaryEn: 'Auto-updated podcast feeds, architecture blogs, and GitHub commits.',
-    actionText: '前往最新動態',
-    actionTextEn: 'Go to Latest',
-    icon: Radio,
-  },
   executive: {
     id: 'executive',
-    title: '合作方式與高階技術顧問完整實績',
-    titleEn: 'Ways to Work & Executive Dossier',
-    summary: '了解技術長 5 大承諾、彈性技術顧問合作與系統體檢方案。',
-    summaryEn: 'Review a CTO’s 5 commitments, flexible advisory model, and system health checks.',
-    actionText: '前往合作方式',
-    actionTextEn: 'Explore Ways to Work',
+    title: '首頁 · 企業合作與 CTO 實績',
+    titleEn: 'Home · Executive Partnership & CTO Track Record',
+    summary: '查看 5 個交付標準、策略合作模式、百人級跨國專案實績與主力系統。',
+    summaryEn: 'Review the 5 standards of execution, partnership models, enterprise track record, and flagship systems.',
+    actionText: '回到首頁',
+    actionTextEn: 'Back to Home',
     icon: Briefcase,
   },
-  finance: {
-    id: 'finance',
-    title: '財經命理系統與量化平台',
-    titleEn: 'Finance, Quant & Metaphysics Systems',
-    summary: '888 Stock Quant 時序預測、台美股估值機器人與人生 K 線圖。',
-    summaryEn: '888 Stock Quant timeseries forecasting, equity valuation bots, and life candlestick visualization.',
-    actionText: '前往財經命理',
-    actionTextEn: 'Explore Finance & Qi',
-    icon: LineChart,
-  },
-  'agent-skills': {
-    id: 'agent-skills',
-    title: 'AI Agent Skills 與遠端 MCP 工具',
-    titleEn: 'Skills & MCP Tools for LLMs & AI Agents',
-    summary: '開源 AI Agent 技能、遠端 MCP 工具與自動化代理實戰。',
-    summaryEn: 'Battle-tested agent skills, remote MCP endpoints, and edge orchestration.',
-    actionText: '前往 Agent Skills',
-    actionTextEn: 'Explore Skills',
-    icon: Cpu,
-  },
-  products: {
-    id: 'products',
-    title: '其他應用、生活工具與視覺實驗',
-    titleEn: 'Productivity Apps, Tools & Visuals',
-    summary: '小濃縮網頁 AI 摘要、生活工具、瀏覽器套件與 3D 視覺實驗。',
-    summaryEn: 'Quick summary browser extensions, productivity tools, and 3D WebXR experiments.',
-    actionText: '前往其他應用',
-    actionTextEn: 'Explore Other Apps',
+  systems: {
+    id: 'systems',
+    title: '技術與金融系統總覽',
+    titleEn: 'Enterprise, Quant & AI Systems',
+    summary: '完整收錄台美股量化平台、AI Agent Skills & MCP 工具與雲端生產力產品。',
+    summaryEn: 'Explore quant finance platforms, AI Agent Skills & MCP tools, and cloud productivity apps.',
+    actionText: '前往技術系統',
+    actionTextEn: 'Explore Systems',
     icon: Layers,
+  },
+  media: {
+    id: 'media',
+    title: '媒體中心：Podcast、Blog 與社群頻道',
+    titleEn: 'Media Hub: Podcast, Blog & Channels',
+    summary: '自動同步 DAVID888 Daily 播客、技術部落格文章、YouTube 與 Threads 動態。',
+    summaryEn: 'Auto-synced DAVID888 Daily podcast episodes, architecture blogs, YouTube, and Threads updates.',
+    actionText: '前往媒體 & Podcast',
+    actionTextEn: 'Explore Media & Podcast',
+    icon: Radio,
+  },
+  playground: {
+    id: 'playground',
+    title: '娛樂、生活與玄學實驗室',
+    titleEn: 'Playground: Games, Lifestyle & Metaphysics',
+    summary: '3D 視覺與 WebXR 互動實驗、遊戲原型、台灣生活地圖工具與奇門曆法系統。',
+    summaryEn: '3D & WebXR experiments, interactive games, lifestyle map utilities, and Qi/metaphysics systems.',
+    actionText: '前往娛樂實驗室',
+    actionTextEn: 'Explore Playground',
+    icon: Gamepad2,
   },
 };
 
@@ -102,7 +91,7 @@ export const NextCategoryGuide: React.FC<NextCategoryGuideProps> = ({
   if (isLastCategory) {
     return (
       <aside
-        aria-label={isEn ? 'Portfolio exploration completed' : '專案總覽探索完畢'}
+        aria-label={isEn ? 'All pages explored' : '全站頁面探索完畢'}
         className="dossier-card mt-8 flex flex-col justify-between gap-5 border-2 border-[#17324d] p-6 transition-all sm:p-7 md:flex-row md:items-center dark:border-[#ffb010]/60"
       >
         <div className="flex items-start gap-4">
@@ -111,7 +100,7 @@ export const NextCategoryGuide: React.FC<NextCategoryGuideProps> = ({
           </div>
           <div className="space-y-1">
             <div className="inline-flex items-center gap-1.5 font-mono text-xs font-bold text-emerald-700 dark:text-emerald-400">
-              <span>{isEn ? 'All 5 Categories Explored' : '已探索完 5 大專題分類'}</span>
+              <span>{isEn ? 'All 4 Sections Explored' : '已探索完 4 大獨立專區'}</span>
             </div>
             <h3 className="text-xl font-extrabold text-text-main sm:text-2xl">
               {isEn ? 'Ready to Scale Your Technology and Engineering Organization?' : '準備好把技術與團隊推向下一階段？'}
@@ -137,11 +126,11 @@ export const NextCategoryGuide: React.FC<NextCategoryGuideProps> = ({
           )}
           <button
             type="button"
-            onClick={() => onSelectCategory('social')}
+            onClick={() => onSelectCategory('executive')}
             className="inline-flex min-h-[44px] shrink-0 items-center justify-center gap-2 rounded-[10px] border border-[#17324d] bg-bg-elevated px-4 py-2.5 text-sm font-bold text-text-main transition-colors hover:bg-[#fff0cc] dark:border-[#ffb010]/50 dark:hover:bg-[#17324d]"
           >
             <RotateCcw size={15} />
-            <span>{isEn ? 'Back to Latest' : '回到最新動態'}</span>
+            <span>{isEn ? 'Back to Home' : '回到企業首頁'}</span>
           </button>
         </div>
       </aside>

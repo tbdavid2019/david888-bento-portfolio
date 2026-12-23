@@ -6,11 +6,11 @@ const categoryConfig = JSON.parse(fs.readFileSync(new URL('../data/bento-categor
 const links = JSON.parse(fs.readFileSync(new URL('../data/bento-links.json', import.meta.url), 'utf8'));
 const bentoGridSource = fs.readFileSync(new URL('../components/BentoGrid.tsx', import.meta.url), 'utf8');
 
-test('keeps the auto-updating content feed as the default homepage category', () => {
+test('preserves auto-updating Podcast, Blog, and GitHub feeds across dedicated pages', () => {
   assert.equal(categoryConfig.defaultCategoryId, 'social');
   assert.equal(categoryConfig.categories[0].id, 'social');
   assert.equal(categoryConfig.categories[0].label, '最新動態');
-  assert.match(bentoGridSource, /activeCategory\?\.id === 'social'/);
+  assert.match(bentoGridSource, /isMediaView/);
   assert.match(bentoGridSource, /<PodcastFeedCard locale=\{locale\} \/>/);
   assert.match(bentoGridSource, /<BlogFeedCard locale=\{locale\} \/>/);
   assert.match(bentoGridSource, /<GithubActivityCard locale=\{locale\} \/>/);
