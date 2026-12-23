@@ -294,12 +294,12 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
                   <Sparkles size={12} className="shrink-0" />
                   <span>
                     {locale === 'en'
-                      ? 'PLAIN TALK · NO JARGON'
-                      : '白話版 · 直接看重點'}
+                      ? 'EXECUTIVE STANDARDS'
+                      : '經營層交付標準'}
                   </span>
                 </span>
                 <span className="text-xs font-bold text-[#8a6b10] dark:text-[#fcd34d]">
-                  {locale === 'en' ? '5 Working Principles' : '5 個做事原則'}
+                  {locale === 'en' ? '5 Standards of Execution' : '5 個交付標準'}
                 </span>
                 <span className="rounded-md border border-[#17324d]/20 bg-[#17324d]/10 px-1.5 py-0.5 font-mono text-[10px] font-extrabold text-[#17324d] dark:border-[#ffb010]/30 dark:bg-[#ffb010]/15 dark:text-[#fcd34d]">
                   /commitments
@@ -308,36 +308,36 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
 
               <h3 className="mt-1.5 text-lg font-black tracking-tight text-[#17324d] sm:text-2xl dark:text-[#fff9e8]">
                 {locale === 'en'
-                  ? '5 Working Principles (How I Help Teams)'
-                  : '我的 5 個做事原則（怎麼幫團隊解決問題）'}
+                  ? '5 Standards of Execution (How We Scale Companies & Teams)'
+                  : '5 個交付標準（如何把公司與技術團隊做大做強）'}
               </h3>
 
               <p className="mt-1 text-xs font-semibold leading-relaxed text-[#5c4a30] sm:text-sm dark:text-[#d3e3f5]">
                 {locale === 'en'
                   ? expanded
-                    ? 'Right direction, cost control, any team size, ownership, and shipping. Click to collapse ➔'
-                    : 'Right direction, cost control, any team size, ownership, and shipping. Click to expand ➔'
+                    ? 'Commercial alignment, high-leverage ROI, 100+ team velocity, mission-critical resilience, and hands-on shipping. Click to collapse ➔'
+                    : 'Commercial alignment, high-leverage ROI, 100+ team velocity, mission-critical resilience, and hands-on shipping. Click to expand ➔'
                   : expanded
-                    ? '選對方向、算清成本、帶動團隊、敢扛風險、把事做完。點擊收起 ➔'
-                    : '選對方向、算清成本、帶動團隊、敢扛風險、把事做完。點擊展開 ➔'}
+                    ? '商業對齊、高槓桿投資、百人級組織治理、核心系統韌性、實戰落地。點擊收起 ➔'
+                    : '商業對齊、高槓桿投資、百人級組織治理、核心系統韌性、實戰落地。點擊展開 ➔'}
               </p>
 
               {/* 5 Quick Feature Chips */}
               <div className="mt-2.5 flex flex-wrap gap-1.5 text-[11px] font-extrabold sm:text-xs">
                 <span className="rounded-md border border-[#f59e0b]/40 bg-[#fffdfa]/95 px-2 py-0.5 text-[#854d0e] dark:border-[#ffb010]/30 dark:bg-[#0b1a29]/80 dark:text-[#fcd34d]">
-                  {locale === 'en' ? '✓ 1. No Hype' : '✓ 1. 不盲目追新'}
+                  {locale === 'en' ? '✓ 1. Commercial Alignment' : '✓ 1. 商業對齊'}
                 </span>
                 <span className="rounded-md border border-[#f59e0b]/40 bg-[#fffdfa]/95 px-2 py-0.5 text-[#854d0e] dark:border-[#ffb010]/30 dark:bg-[#0b1a29]/80 dark:text-[#fcd34d]">
-                  {locale === 'en' ? '✓ 2. Cost Control' : '✓ 2. 算清成本'}
+                  {locale === 'en' ? '✓ 2. High-Leverage ROI' : '✓ 2. 高槓桿投資'}
                 </span>
                 <span className="rounded-md border border-[#f59e0b]/40 bg-[#fffdfa]/95 px-2 py-0.5 text-[#854d0e] dark:border-[#ffb010]/30 dark:bg-[#0b1a29]/80 dark:text-[#fcd34d]">
-                  {locale === 'en' ? '✓ 3. Any Team Size' : '✓ 3. 團隊大小都能帶'}
+                  {locale === 'en' ? '✓ 3. 100+ Team Velocity' : '✓ 3. 百人級組織治理'}
                 </span>
                 <span className="rounded-md border border-[#f59e0b]/40 bg-[#fffdfa]/95 px-2 py-0.5 text-[#854d0e] dark:border-[#ffb010]/30 dark:bg-[#0b1a29]/80 dark:text-[#fcd34d]">
-                  {locale === 'en' ? '✓ 4. Direct Ownership' : '✓ 4. 出事不甩鍋'}
+                  {locale === 'en' ? '✓ 4. Core Resilience' : '✓ 4. 核心系統韌性'}
                 </span>
                 <span className="rounded-md border border-[#f59e0b]/40 bg-[#fffdfa]/95 px-2 py-0.5 text-[#854d0e] dark:border-[#ffb010]/30 dark:bg-[#0b1a29]/80 dark:text-[#fcd34d]">
-                  {locale === 'en' ? '✓ 5. Ship It' : '✓ 5. 講完要能做出來'}
+                  {locale === 'en' ? '✓ 5. Hands-On Delivery' : '✓ 5. 實戰落地'}
                 </span>
               </div>
             </div>
@@ -357,12 +357,12 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
                 title={
                   locale === 'en'
                     ? 'Copy direct URL (https://david888.com/commitments) to share with executives'
-                    : '複製直達網址 (https://david888.com/commitments)，一鍵分享給老闆'
+                    : '複製直達網址 (https://david888.com/commitments)，一鍵分享給經營層'
                 }
                 aria-label={
                   locale === 'en'
-                    ? 'Copy direct link to 5 working principles'
-                    : '複製 5 個做事原則直達網址'
+                    ? 'Copy direct link to 5 standards of execution'
+                    : '複製 5 個交付標準直達網址'
                 }
               >
                 {copied ? (
@@ -394,8 +394,8 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
                       ? 'Collapse'
                       : '收起'
                     : locale === 'en'
-                      ? 'Read 5 Principles'
-                      : '展開 5 個原則'}
+                      ? 'Read 5 Standards'
+                      : '展開 5 個標準'}
                 </span>
                 <ChevronDown
                   size={16}
@@ -414,7 +414,7 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
               <span>
                 {locale === 'en'
                   ? 'Canonical URL https://david888.com/commitments copied to clipboard. Ready to paste in LINE / Email / Chat!'
-                  : '直達網址 https://david888.com/commitments 已複製！可直接貼在 LINE、Telegram、信件中發送給老闆與合作夥伴。'}
+                  : '直達網址 https://david888.com/commitments 已複製！可直接貼在 LINE、Telegram、信件中發送給經營層與合作夥伴。'}
               </span>
             </span>
           </div>
@@ -430,6 +430,8 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
           {content.body.slice(1).map((block, index) => {
             if (block.kind === 'sectionTitle') {
               const isExecutiveSection =
+                block.text.includes('5 個交付標準') ||
+                block.text.includes('5 Standards of Execution') ||
                 block.text.includes('5 個做事原則') ||
                 block.text.includes('5 Working Principles') ||
                 block.text.includes('5 大承諾') ||
@@ -471,7 +473,7 @@ export const ProfileIntroduction: React.FC<ProfileIntroductionProps> = ({
                         ★
                       </span>
                       <span className="text-xs font-black uppercase tracking-wider text-[#17324d] dark:text-[#ffb010]">
-                        {locale === 'en' ? 'Working Principle' : '做事原則'}
+                        {locale === 'en' ? 'Execution Standard' : '交付標準'}
                       </span>
                     </div>
                     <h3 className="m-0 text-base font-black leading-snug text-[#0f2338] sm:text-xl dark:text-[#fff9e8]">
