@@ -305,13 +305,16 @@ export const ExecutiveBriefing: React.FC<ExecutiveBriefingProps> = ({
                 </div>
 
                 {/* Metrics Banner */}
-                <div className="my-4 grid grid-cols-1 gap-2.5 rounded-lg border border-border bg-bg-surface p-3 text-left sm:grid-cols-3 sm:gap-2 sm:text-center">
+                <div className="my-4 grid grid-cols-1 divide-y divide-border/80 rounded-lg border border-border bg-bg-surface text-left sm:grid-cols-3 sm:divide-x sm:divide-y-0 sm:text-center">
                   {item.metrics.map((metric, idx) => (
-                    <div key={idx} className="min-w-0 flex items-center justify-between gap-2 sm:block">
+                    <div
+                      key={idx}
+                      className="min-w-0 flex items-center justify-between gap-2 px-3 py-2.5 sm:flex-col sm:justify-center sm:px-3 sm:py-3"
+                    >
                       <div className="break-words font-mono text-xs font-extrabold tabular-nums text-text-main sm:text-sm">
                         {metric.value}
                       </div>
-                      <div className="mt-0.5 break-words text-[11px] font-bold text-text-muted">
+                      <div className="break-words text-[11px] font-bold text-text-muted sm:mt-0.5">
                         {metric.label}
                       </div>
                     </div>
