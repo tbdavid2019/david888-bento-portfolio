@@ -81,27 +81,27 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({
       numberValue: heroMetrics.team,
       suffix: isEn ? '+ Team' : '+ 人團隊',
       label: isEn
-        ? 'Lean teams to 100+ cross-regional R&D experience'
-        : '小團隊到最高 100+ 人跨區研發團隊都帶過',
+        ? 'Proven leading 100+ cross-regional engineering & vendor teams'
+        : '曾帶領最高 100+ 人跨區工程與外部 Vendor 團隊',
     },
     {
       prefix: '',
       numberValue: heroMetrics.repos,
       suffix: '+ Repos',
-      label: isEn ? 'GitHub Repos & Live Systems' : 'GitHub 開源專案與多套線上系統',
+      label: isEn ? 'Open-Source Track Record & Live AI / Data Systems' : 'GitHub 開源實績與多套線上 AI / 數據系統',
       href: 'https://github.com/tbdavid2019?tab=repositories',
     },
   ];
   const engagementPills = isEn
     ? [
-        { icon: Briefcase, text: 'Flexible Technical Advisor' },
-        { icon: Users, text: 'CTO / VP of Engineering (Any Size)' },
-        { icon: ShieldCheck, text: 'System Health Check & Tech Review' },
+        { icon: Briefcase, text: 'Technical Strategy Advisor / Fractional CTO' },
+        { icon: Users, text: 'CTO / VP of Engineering Leadership' },
+        { icon: ShieldCheck, text: 'Architecture Audit & Technical Due Diligence' },
       ]
     : [
-        { icon: Briefcase, text: '彈性技術顧問（按月／專案／年度皆可）' },
-        { icon: Users, text: '技術長 / 研發主管（團隊規模不限）' },
-        { icon: ShieldCheck, text: '系統體檢與技術風險評估' },
+        { icon: Briefcase, text: '企業技術策略顧問 / Fractional CTO' },
+        { icon: Users, text: '技術長 / 研發副總（CTO / VP of Eng）' },
+        { icon: ShieldCheck, text: '企業架構體檢與投資前技術盡調（Tech DD）' },
       ];
 
   const content = profileContent[locale];
@@ -209,7 +209,7 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({
                 onClick={onContact}
                 className="btn-saffron inline-flex h-[42px] w-full shrink-0 cursor-pointer items-center justify-center gap-2 whitespace-nowrap px-4 text-sm font-extrabold sm:w-auto"
               >
-                <span>{isEn ? 'Contact for Advisory / CTO' : '洽談顧問合作 / 技術管理職缺'}</span>
+                <span>{isEn ? 'Schedule Executive Briefing' : '預約經營層合作對焦'}</span>
                 <ArrowRight size={15} className="shrink-0" />
               </button>
             )}

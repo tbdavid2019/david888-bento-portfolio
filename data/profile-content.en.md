@@ -1,44 +1,44 @@
 # Turn technology into a growth engine—so every engineering investment drives real business returns.
 
-> Comfortable building from 0 to 1 with lean teams or leading up to 100+ people across regions; open to software platforms, AI, embodied AI, and new technical domains. The goal isn't slide decks—it's shipping things that work.
+> A hands-on CTO and technical strategy partner working alongside founders and executives—proven leading 100+ cross-regional engineering and vendor teams to scale enterprise platforms, ship production AI, and build high-performing organizations.
 
-Over a decade of engineering leadership and architecture experience. Past work includes leading multinational commerce platform and external vendor teams, plus integrating CRM / ERP data flows for a global consumer electronics brand. Today, I'm open to any team size, schedule, industry, or technical domain—if there's a real technical problem worth solving, let's talk.
+Over a decade of enterprise engineering leadership and architecture execution. I have led multinational retail commerce platforms (SAP Commerce) across in-house and external vendor teams, and unified five mission-critical CRM, ERP, and voice systems for a global consumer electronics brand. I enter as a strategic partner to align technical roadmaps, delivery cadence, and commercial expansion—helping companies and teams scale to the next tier.
 
-## 5 Working Principles
+## 5 Standards of Execution
 
-### 1. [Direction] Pick tech for the business, not hype
-- Practical choices, no hype: Picking the trendiest stack only to scrap it later wastes time and money. Choose technology around real business needs—use proven tools when they fit, and avoid unnecessary complexity.
+### 1. [Commercial Alignment] Architecture built for scale and revenue
+- Business outcomes first: Align technology roadmaps directly with revenue growth, time-to-market, and margin expansion—focusing engineering horsepower on capabilities that create lasting market separation.
 
-### 2. [High-Leverage ROI] Put resources where they compound
-- Invest with leverage, not blind headcount: Anyone can throw more servers or people at a problem. Identify the real bottlenecks and growth drivers first, and focus engineering budget where it delivers the highest business return.
+### 2. [High-Leverage Investment] Concentrate resources on your moat
+- Compounding ROI over blind expansion: Identify the highest-leverage bottlenecks and growth drivers first, directing engineering budget and talent into platforms and AI capabilities that multiply business output.
 
-### 3. [Team Leadership] Any team size, clear ownership
-- Any team size works: Help small teams set up practical workflows from 0 to 1, backed by hands-on experience leading up to 100+ people and external vendor teams across regions.
+### 3. [Enterprise Team Velocity] Repeatable cross-regional delivery
+- Engineering as a reliable growth engine: From building core founding teams to governing 100+ cross-regional engineers and external vendors, establish clear ownership, engineering standards, and predictable delivery.
 
-### 4. [Ownership] Face hard problems directly
-- Jump in when it breaks: Don't blame vendors or legacy debt. When integrations stall or single points of failure (SPOF) show up, dig into the actual code and architecture to stabilize things first.
+### 4. [Mission-Critical Resilience] Zero-disruption integration & scale
+- Built for enterprise complexity: Lead multi-region commerce stability, CRM / ERP cross-system data integration, and architectural modernization while keeping core revenue operations running smoothly.
 
-### 5. [Execution] Don't just talk—ship it
-- Build what you advise: Drawing diagrams is easy; shipping is hard. I still write code, deploy, and maintain live systems so my advice stays grounded and buildable.
+### 5. [Hands-On Execution] From boardroom strategy to live production
+- Zero gap between strategy and code: Beyond executive planning, I actively architect, ship, and operate live AI and data systems—ensuring every strategic recommendation is battle-tested and deployable.
 
-## Have a Technical Challenge? Let's Talk
+## Executive Partnership Models
 
-### 1. System Health Check & Tech Assessment
+### 1. Technical Strategy Advisor / Fractional CTO
 
-For systems that feel too complex to touch, before deciding whether to refactor, or when evaluating technical health prior to an investment or partnership (including pre-investment Tech DD). Deliver a plain-language report on architecture, code quality, security settings, and concrete next steps.
+Partner directly with founders, CEOs, and leadership teams on multi-year technical roadmaps, production AI adoption, major architecture decisions, and cultivating senior engineering leaders.
 
-### 2. Flexible Technical Advisory
+### 2. CTO / VP of Engineering
 
-No 12-month lock-in—one-off reviews, monthly/quarterly retainers, project accompaniment, or long-term partnerships all work. Domain-agnostic scope spanning enterprise integration, AI applications, embodied AI, and hiring/mentoring tech leads.
+Own end-to-end engineering organization building, cross-regional and external vendor governance, core platform modernization, and predictable delivery to support enterprise-scale growth.
 
-### 3. CTO / VP of Engineering
+### 3. Architecture Audit & Technical Due Diligence (Tech DD)
 
-Open to leadership roles across startups, SMEs, and enterprises (any team size or domain). Build workflows from 0 to 1 for lean teams, backed by experience leading up to 100+ people across regions.
+Deliver board-ready architecture, security, engineering velocity, and scaling roadmap assessments within 1–2 weeks for enterprise transformations, M&A, or pre-investment decisions.
 
-## Past Experience & Live Systems
+## Track Record & Live Systems
 
-- Engineering & Vendor Leadership (up to 100+): Led multinational commerce platform engineering and external vendor teams covering core architecture and day-to-day stability.
-- Cross-System CRM / ERP Integration: Connected customer service, Salesforce, HubSpot, RingCentral telephony, and ERP inventory flows for a global consumer electronics brand to cut manual handoffs.
-- 180+ GitHub Repositories & Live Systems: Actively building and operating 888 StockBot 2.0, 888 StockQuant, 888news, 2MD (2md.david888.com), Store Pulse (storepulse.david888.com), 888 Font Workbench (font.david888.com), WebTalk 333 (webtalk.david888.com), 888a2a-lite (a2a.david888.com), DAVID888 Daily podcast, and 333 Qi Men Dun Jia.
+- Multinational Retail Commerce & 100+ Team Governance: Led in-house engineering and external vendor teams operating SAP Commerce Cloud platforms, high-volume peak resilience, and cross-regional release governance.
+- Global Consumer Electronics 5-System Enterprise Integration: Unified Salesforce Service Cloud, HubSpot, RingCentral voice, and ERP inventory data flows into a single real-time operational backbone.
+- 180+ Open-Source & Live AI / Data Systems: Stay sharp at the code level by continuously shipping and operating production systems including 888 StockBot 2.0, 888 StockQuant, 888news Intelligence Radar, 2MD (2md.david888.com), Store Pulse (storepulse.david888.com), and cloud-native developer tools.
 
-> No need to rush into an engagement—let's talk through the problem first.
+> Schedule a 30-minute executive technical briefing—focused directly on your next stage of growth, platform architecture, or engineering scale-up.

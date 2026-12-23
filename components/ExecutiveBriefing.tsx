@@ -31,63 +31,63 @@ export const ExecutiveBriefing: React.FC<ExecutiveBriefingProps> = ({
       id: 'flexible-advisory',
       icon: Briefcase,
       title: isEn
-        ? 'Flexible Technical Advisory'
-        : '彈性技術顧問合作',
+        ? 'Technical Strategy Advisor / Fractional CTO'
+        : '企業技術策略顧問 / Fractional CTO',
       target: isEn
-        ? 'Any stage & schedule (one-off, monthly, quarterly, project, or annual)'
-        : '適合：各階段企業與新創（單次、按月、按季、專案或長期皆可）',
+        ? 'For CEOs, founders, and executive teams scaling technology & AI'
+        : '適合：推動規模擴張、系統轉型或 AI 商業落地的企業經營層',
       deliverables: isEn
         ? [
-            'Flexible schedule: architecture review, tech selection, and cloud cost control',
-            'Any industry or tech stack: enterprise integration, AI, embodied AI, or new domains',
-            'Help interview, evaluate, and coach tech leads or core engineers',
+            'Align multi-year technical roadmaps, architecture evolution, and high-ROI engineering investment',
+            'Drive enterprise system integration, production AI adoption, and new technology commercialization',
+            'Recruit, evaluate, and mentor engineering directors, architects, and core technical leaders',
           ]
         : [
-            '單次諮詢、按月／按季或專案配合皆可，協助架構檢視、技術選型與雲端成本控管',
-            '不限產業與技術：企業系統整合、AI 應用、具身智能或其他新技術方向都能談',
-            '協助面試、評估與培育技術主管或核心工程師',
+            '制定年度技術藍圖、重大架構決策與高回報的研發資源配置策略',
+            '主導企業核心系統整併、AI 產品化落地與新興技術商業變現',
+            '協助招募、評估與培育研發主管、核心架構師與關鍵技術梯隊',
           ],
     },
     {
       id: 'fulltime-cto',
       icon: Users,
       title: isEn
-        ? 'Full-Time CTO / VP of Engineering'
-        : '技術長 / 研發部門負責人 (CTO / VP of Engineering)',
+        ? 'CTO / VP of Engineering'
+        : '技術長 / 研發副總（CTO / VP of Engineering）',
       target: isEn
-        ? 'Startups, SMEs, or enterprises (any team size)'
-        : '適合：新創、中小企業到大型企業（團隊規模不限）',
+        ? 'For growth-stage enterprises & multinational organizations scaling R&D'
+        : '適合：準備將業務與研發組織推進下一規模層級的企業與集團',
       deliverables: isEn
         ? [
-            'Any team size: build from 0 to 1 for lean teams; proven leading up to 100+ across regions',
-            'Any domain: software platforms, AI systems, embodied AI, or legacy integration & rework',
-            'Hands-on execution: jump directly into hard architectural and technical blockers instead of just talking',
+            'Proven leadership scaling from core teams to 100+ cross-regional engineers and external vendors',
+            'Own end-to-end delivery across enterprise commerce platforms, CRM/ERP integration, and AI systems',
+            'Hands-on executive execution: step directly into mission-critical architecture and delivery bottlenecks',
           ]
         : [
-            '團隊規模不限：小團隊可從 0 到 1 建流程，也有帶過 100+ 人跨區團隊的經驗',
-            '不限領域：軟體平台、AI 系統、具身智能或既有系統重整與整合都能接',
-            '不只開會給建議，遇到關鍵架構與技術卡點直接進場把問題解掉',
+            '具備百人級跨國研發與外部 Vendor 治理實戰，建立可複製的高效能交付組織',
+            '全面承接核心商務平台、CRM/ERP 跨系統整併與 AI 產品化落地交付',
+            '戰略與實戰並進：遇到關鍵架構決策或高風險技術卡點直接進場破局',
           ],
     },
     {
       id: 'tech-dd',
       icon: ShieldCheck,
       title: isEn
-        ? 'System Health Check & Tech Assessment'
-        : '系統體檢與技術風險評估',
+        ? 'Architecture Audit & Technical Due Diligence'
+        : '企業架構體檢與投資前技術盡調（Tech DD）',
       target: isEn
-        ? 'Founders, executives, or pre-investment reviews'
-        : '適合：想看清系統現況的老闆、主管，或投資／併購前評估',
+        ? 'For boards, executives, M&A teams, and institutional investors'
+        : '適合：董事會、企業經營層、併購團隊與機構投資人',
       deliverables: isEn
         ? [
-            '~1–2 weeks for a plain-language report on architecture, code quality, and security (also covers Tech DD)',
-            'Clarify real delivery progress, technical debt, and ongoing maintenance costs',
-            'Spot broken data flows, bottlenecks, single points of failure (SPOF), and wasted spend',
+            '1–2 week board-ready report covering architecture, security, engineering velocity, and scaling roadmap',
+            'Clarify true platform scalability, technical debt exposure, and post-deal integration readiness',
+            'Pinpoint operational bottlenecks, single points of failure (SPOF), and highest-leverage upgrades',
           ]
         : [
-            '視資料完整度約 1–2 週交付報告，白話說明架構、程式碼品質與資安風險（亦適用投資前 Tech DD）',
-            '幫老闆或投資人看清實際進度、技術債與後續維護成本',
-            '排查資料流斷點、效能瓶頸與單點故障（SPOF），找出浪費資源的地方',
+            '1–2 週交付董事會與經營層可直接決策的架構、資安、組織效能與擴張評估報告',
+            '看清系統真實擴充能力、技術債風險與併購／轉型後的整合準備度',
+            '精準定位營運瓶頸、單點故障（SPOF）與最具商業回報的優先升級路徑',
           ],
     },
   ];
@@ -203,13 +203,13 @@ export const ExecutiveBriefing: React.FC<ExecutiveBriefingProps> = ({
           <div>
             <h2 className="text-2xl font-extrabold tracking-tight text-text-main sm:text-3xl">
               {isEn
-                ? 'CTO & Technical Advisory'
-                : '合作方式：企業技術顧問 ＆ 技術管理'}
+                ? 'Executive Partnership & Technical Leadership'
+                : '策略合作：企業技術顧問 ＆ CTO 領導'}
             </h2>
             <p className="mt-2 max-w-3xl text-base leading-relaxed text-text-muted">
               {isEn
-                ? 'Flexible ways to work together for companies, founders, investors, and executive search partners—any team size, any domain (from enterprise systems & AI to embodied AI), backed by hands-on experience leading up to 100+ person teams.'
-                : '提供企業主、新創團隊、投資人與獵頭夥伴三種彈性合作方式——不限公司規模、合作週期或技術領域（從企業系統整合、AI 應用到具身智能等皆可聊），並具備最高 100+ 人團隊管理實戰經驗。'}
+                ? 'Three high-leverage partnership models for CEOs, boards, investors, and executive search partners—backed by proven experience leading 100+ cross-regional engineering and vendor teams to scale platforms and ship production AI.'
+                : '專為企業經營層、董事會、機構投資人與高階獵頭設計的三種策略合作模式——憑藉百人級跨國研發與供應商治理實戰，協助企業打通核心系統、落地 AI 應用，把業務與團隊做大做強。'}
             </p>
           </div>
           <button
@@ -217,7 +217,7 @@ export const ExecutiveBriefing: React.FC<ExecutiveBriefingProps> = ({
             onClick={onContact}
             className="btn-saffron inline-flex min-h-[44px] w-full shrink-0 items-center justify-center gap-2 px-5 py-2.5 text-sm md:w-auto"
           >
-            <span>{isEn ? 'Discuss Advisory / CTO Role' : '預約顧問合作 / 職缺洽談'}</span>
+            <span>{isEn ? 'Schedule Executive Briefing' : '預約經營層合作對焦'}</span>
             <ArrowRight size={16} />
           </button>
         </div>

@@ -1,205 +1,205 @@
 {
   "zh": {
     "headline": "把技術做成增長引擎，讓每一筆研發投入都換成商業回報。",
-    "subHeadline": "小團隊能從 0 到 1 建起來，百人跨區團隊也帶過；軟體系統、AI 應用到具身智能等新領域都能談。重點不是畫漂亮的架構圖，而是把事情做對、做出來。",
+    "subHeadline": "與企業經營層並肩作戰的實戰派 CTO 與技術策略顧問——帶過 100+ 人跨國研發與供應商團隊，擅長企業系統整併、AI 產品化落地與研發組織升級，協助公司把業務與團隊做大做強。",
     "body": [
       {
         "kind": "paragraph",
-        "text": "十多年技術管理與架構實戰經驗。曾帶領跨國商務平台工程與外部 Vendor 團隊，也整合過跨國消費性電子品牌的客服與 CRM / ERP 資料流。現在不限公司規模、不限合作週期，也不限定產業與技術領域——只要有值得解決的技術問題，都歡迎直接聊。"
+        "text": "十多年大型企業技術管理與架構實戰經驗。曾主導跨國零售集團核心商務平台（SAP Commerce）與外部 Vendor 治理，並打通跨國消費性電子品牌五大 CRM / ERP / 通訊核心資料流。我以策略合夥人的角色進場，把技術藍圖、組織交付節奏與商業成長目標對齊，陪企業拿下下一階段的規模優勢。"
       },
       {
         "kind": "sectionTitle",
-        "text": "5 個做事原則"
+        "text": "5 個交付標準"
       },
       {
         "kind": "sectionTitle",
-        "text": "1.【選對方向】技術跟著業務走，不盲目追新"
+        "text": "1.【商業對齊】架構直接服務營收與規模擴張"
       },
       {
         "kind": "bullet",
-        "text": "選對技術，不追流行：只挑當下最紅的技術，砸錢做完才發現用不到，是最常見的浪費。技術選型回到業務實際需求，該用成熟的就用成熟的，不為了炫技增加維護負擔。"
+        "text": "以商業成果定義技術藍圖：技術選型與架構演進直接對應營收成長、上市速度與長期毛利，將工程能量集中在真正拉開市場差距的核心能力上。"
       },
       {
         "kind": "sectionTitle",
-        "text": "2.【看準回報】把資源砸在最有槓桿的地方"
+        "text": "2.【高槓桿投資】把研發資源集中在護城河上"
       },
       {
         "kind": "bullet",
-        "text": "追求有效投入，而非盲目擴編：靠加機器、加人手硬堆誰都會。先看清楚關鍵效能瓶頸與業務成長點，把研發預算與團隊戰力集中在回報最高的刀口上。"
+        "text": "追求最高投資報酬的資源配置：精準識別系統瓶頸與業務成長槓桿，將預算與人力投向可複利累積的平台與 AI 能力，讓每一筆研發投入都能放大產出。"
       },
       {
         "kind": "sectionTitle",
-        "text": "3.【帶動團隊】不限團隊規模，把流程與分工理順"
+        "text": "3.【百人級組織治理】建立可複製的跨區交付節奏"
       },
       {
         "kind": "bullet",
-        "text": "團隊大小都能帶：小團隊可以從 0 到 1 把開發流程與分工理順；也實際帶過 100+ 人跨區工程與外部 Vendor 團隊，清楚怎麼讓大家各自把事做好、準時交付。"
+        "text": "把研發團隊打造成高執行力引擎：從早期核心班底建制到 100+ 人跨區工程與外部 Vendor 協作，建立清晰的權責分工、工程標準與可預期的版本交付節奏。"
       },
       {
         "kind": "sectionTitle",
-        "text": "4.【敢扛風險】遇到系統問題直接面對，不甩鍋"
+        "text": "4.【核心系統韌性】高風險整併與轉型零中斷推進"
       },
       {
         "kind": "bullet",
-        "text": "遇到問題直接進場：不把責任推給外包廠商或前人技術債。面對跨系統串接、單點故障（SPOF）或突發狀況，直接看底層程式碼與架構找原因，先把系統穩住再談長期改善。"
+        "text": "扛得住大型企業複雜度：面對跨國多幣別交易、CRM / ERP 多系統資料流整併與關鍵單點風險，深入底層架構設計平滑演進方案，在業務持續成長下穩健完成升級。"
       },
       {
         "kind": "sectionTitle",
-        "text": "5.【把事做完】不只開會講簡報，要能真的落地"
+        "text": "5.【實戰落地】從董事會策略到線上系統親自驗證"
       },
       {
         "kind": "bullet",
-        "text": "講完要能做出來：畫架構圖很簡單，難的是實際交付。平時自己也持續寫程式、部署與維運線上系統，確保給的建議做得到、能上線。"
+        "text": "戰略與實作零斷層：不只提供高階策略規劃，更持續親手開發與維運線上 AI 與數據系統，確保每一項架構決策在技術、時程與商業上皆能紮實落地。"
       },
       {
         "kind": "sectionTitle",
-        "text": "有技術問題，歡迎直接談"
+        "text": "策略合作模式"
       },
       {
         "kind": "sectionTitle",
-        "text": "1. 系統體檢與技術風險評估"
+        "text": "1. 企業技術策略顧問 / Fractional CTO"
       },
       {
         "kind": "paragraph",
-        "text": "系統太複雜、不知道該不該重構，或投資／合作前想看清技術團隊的真實狀況，可以先做一次白話易懂的架構、程式碼品質與資安風險盤點（亦涵蓋投資前評估，即一般常稱的 Tech DD），並提供具體可執行的改善方向。"
+        "text": "與創辦人、CEO 及經營層長期並肩，主導年度技術藍圖、AI 商業化落地、重大架構決策與關鍵技術主管培育，將技術團隊升級為企業的核心增長動能。"
       },
       {
         "kind": "sectionTitle",
-        "text": "2. 彈性技術顧問合作"
+        "text": "2. 技術長 / 研發副總（CTO / VP of Engineering）"
       },
       {
         "kind": "paragraph",
-        "text": "不綁年約——單次諮詢、按月、按季、專案陪跑或長期配合皆可。不限產業與技術領域，從企業系統整合、AI 應用到具身智能等新興技術方向都能談，也可協助面試與培育技術主管。"
+        "text": "全面承接研發組織建設、跨區工程與外部供應商治理、核心平台重整與產品交付，帶領團隊突破成長瓶頸，建立能支撐百億級業務規模的技術底座。"
       },
       {
         "kind": "sectionTitle",
-        "text": "3. 技術長 / 研發部門負責人（CTO / VP of Engineering）"
+        "text": "3. 企業架構體檢與投資前技術盡調（Architecture Audit & Tech DD）"
       },
       {
         "kind": "paragraph",
-        "text": "開放新創、中小企業到大型企業的技術領導職務（團隊規模與領域不限）。小團隊可從 0 到 1 建流程，也有帶過 100+ 人跨區團隊的經驗。"
+        "text": "針對企業轉型、併購或投資前評估，於 1–2 週內交付經營層與董事會可直接決策的架構、資安、研發效能與擴張路徑報告，讓重大商業決策有據可依。"
       },
       {
         "kind": "sectionTitle",
-        "text": "過往經歷與線上系統"
+        "text": "代表實績與實戰系統"
       },
       {
         "kind": "bullet",
-        "text": "跨國研發與 Vendor 管理（最高 100+ 人）：曾帶領跨國商務平台工程與外部 Vendor 團隊，負責核心架構維護與日常穩定營運。"
+        "text": "跨國零售集團百人級研發與 Vendor 治理：主導 SAP Commerce 跨區商務平台架構演進、高流量大促穩定性與多廠商交付治理，支撐跨國多幣別交易持續擴張。"
       },
       {
         "kind": "bullet",
-        "text": "跨系統 CRM / ERP 資料流整合：串接跨國消費性電子品牌客服、Salesforce、HubSpot、RingCentral 語音系統與 ERP 庫存資料，減少人工重複作業。"
+        "text": "跨國消費性電子五大核心系統整併：串接 Salesforce Service Cloud、HubSpot、RingCentral 與 ERP 庫存資料流，建立即時一致的企業營運數據底座，全面提升跨部門營運效率。"
       },
       {
         "kind": "bullet",
-        "text": "180+ GitHub 專案與線上系統：除了管理工作，也持續開發並維運實際上線的產品，包含 888 StockBot 2.0、888 StockQuant、888news 科技情報彙整、2MD (2md.david888.com)、Store Pulse (storepulse.david888.com)、888 字體檔加工台 (font.david888.com)、WebTalk 333 (webtalk.david888.com)、888a2a-lite (a2a.david888.com)、DAVID888 Daily 播客與 333 奇門遁甲曆法系統。"
+        "text": "180+ 開源與線上 AI / 數據系統：長期保持一線技術銳度，持續打造並維運實際上線的系統與工具，包含 888 StockBot 2.0、888 StockQuant、888news 情報雷達、2MD (2md.david888.com)、Store Pulse (storepulse.david888.com) 與多套企業級雲端應用。"
       },
       {
         "kind": "note",
-        "text": "不必急著決定合作，有問題先把問題聊清楚就好。"
+        "text": "預約 30 分鐘經營層技術對焦——直接針對您下一階段的成長目標、系統瓶頸或組織升級，交換具體可行的推進方案。"
       }
     ]
   },
   "en": {
     "headline": "Turn technology into a growth engine—so every engineering investment drives real business returns.",
-    "subHeadline": "Comfortable building from 0 to 1 with lean teams or leading up to 100+ people across regions; open to software platforms, AI, embodied AI, and new technical domains. The goal isn't slide decks—it's shipping things that work.",
+    "subHeadline": "A hands-on CTO and technical strategy partner working alongside founders and executives—proven leading 100+ cross-regional engineering and vendor teams to scale enterprise platforms, ship production AI, and build high-performing organizations.",
     "body": [
       {
         "kind": "paragraph",
-        "text": "Over a decade of engineering leadership and architecture experience. Past work includes leading multinational commerce platform and external vendor teams, plus integrating CRM / ERP data flows for a global consumer electronics brand. Today, I'm open to any team size, schedule, industry, or technical domain—if there's a real technical problem worth solving, let's talk."
+        "text": "Over a decade of enterprise engineering leadership and architecture execution. I have led multinational retail commerce platforms (SAP Commerce) across in-house and external vendor teams, and unified five mission-critical CRM, ERP, and voice systems for a global consumer electronics brand. I enter as a strategic partner to align technical roadmaps, delivery cadence, and commercial expansion—helping companies and teams scale to the next tier."
       },
       {
         "kind": "sectionTitle",
-        "text": "5 Working Principles"
+        "text": "5 Standards of Execution"
       },
       {
         "kind": "sectionTitle",
-        "text": "1. [Direction] Pick tech for the business, not hype"
+        "text": "1. [Commercial Alignment] Architecture built for scale and revenue"
       },
       {
         "kind": "bullet",
-        "text": "Practical choices, no hype: Picking the trendiest stack only to scrap it later wastes time and money. Choose technology around real business needs—use proven tools when they fit, and avoid unnecessary complexity."
+        "text": "Business outcomes first: Align technology roadmaps directly with revenue growth, time-to-market, and margin expansion—focusing engineering horsepower on capabilities that create lasting market separation."
       },
       {
         "kind": "sectionTitle",
-        "text": "2. [High-Leverage ROI] Put resources where they compound"
+        "text": "2. [High-Leverage Investment] Concentrate resources on your moat"
       },
       {
         "kind": "bullet",
-        "text": "Invest with leverage, not blind headcount: Anyone can throw more servers or people at a problem. Identify the real bottlenecks and growth drivers first, and focus engineering budget where it delivers the highest business return."
+        "text": "Compounding ROI over blind expansion: Identify the highest-leverage bottlenecks and growth drivers first, directing engineering budget and talent into platforms and AI capabilities that multiply business output."
       },
       {
         "kind": "sectionTitle",
-        "text": "3. [Team Leadership] Any team size, clear ownership"
+        "text": "3. [Enterprise Team Velocity] Repeatable cross-regional delivery"
       },
       {
         "kind": "bullet",
-        "text": "Any team size works: Help small teams set up practical workflows from 0 to 1, backed by hands-on experience leading up to 100+ people and external vendor teams across regions."
+        "text": "Engineering as a reliable growth engine: From building core founding teams to governing 100+ cross-regional engineers and external vendors, establish clear ownership, engineering standards, and predictable delivery."
       },
       {
         "kind": "sectionTitle",
-        "text": "4. [Ownership] Face hard problems directly"
+        "text": "4. [Mission-Critical Resilience] Zero-disruption integration & scale"
       },
       {
         "kind": "bullet",
-        "text": "Jump in when it breaks: Don't blame vendors or legacy debt. When integrations stall or single points of failure (SPOF) show up, dig into the actual code and architecture to stabilize things first."
+        "text": "Built for enterprise complexity: Lead multi-region commerce stability, CRM / ERP cross-system data integration, and architectural modernization while keeping core revenue operations running smoothly."
       },
       {
         "kind": "sectionTitle",
-        "text": "5. [Execution] Don't just talk—ship it"
+        "text": "5. [Hands-On Execution] From boardroom strategy to live production"
       },
       {
         "kind": "bullet",
-        "text": "Build what you advise: Drawing diagrams is easy; shipping is hard. I still write code, deploy, and maintain live systems so my advice stays grounded and buildable."
+        "text": "Zero gap between strategy and code: Beyond executive planning, I actively architect, ship, and operate live AI and data systems—ensuring every strategic recommendation is battle-tested and deployable."
       },
       {
         "kind": "sectionTitle",
-        "text": "Have a Technical Challenge? Let's Talk"
+        "text": "Executive Partnership Models"
       },
       {
         "kind": "sectionTitle",
-        "text": "1. System Health Check & Tech Assessment"
+        "text": "1. Technical Strategy Advisor / Fractional CTO"
       },
       {
         "kind": "paragraph",
-        "text": "For systems that feel too complex to touch, before deciding whether to refactor, or when evaluating technical health prior to an investment or partnership (including pre-investment Tech DD). Deliver a plain-language report on architecture, code quality, security settings, and concrete next steps."
+        "text": "Partner directly with founders, CEOs, and leadership teams on multi-year technical roadmaps, production AI adoption, major architecture decisions, and cultivating senior engineering leaders."
       },
       {
         "kind": "sectionTitle",
-        "text": "2. Flexible Technical Advisory"
+        "text": "2. CTO / VP of Engineering"
       },
       {
         "kind": "paragraph",
-        "text": "No 12-month lock-in—one-off reviews, monthly/quarterly retainers, project accompaniment, or long-term partnerships all work. Domain-agnostic scope spanning enterprise integration, AI applications, embodied AI, and hiring/mentoring tech leads."
+        "text": "Own end-to-end engineering organization building, cross-regional and external vendor governance, core platform modernization, and predictable delivery to support enterprise-scale growth."
       },
       {
         "kind": "sectionTitle",
-        "text": "3. CTO / VP of Engineering"
+        "text": "3. Architecture Audit & Technical Due Diligence (Tech DD)"
       },
       {
         "kind": "paragraph",
-        "text": "Open to leadership roles across startups, SMEs, and enterprises (any team size or domain). Build workflows from 0 to 1 for lean teams, backed by experience leading up to 100+ people across regions."
+        "text": "Deliver board-ready architecture, security, engineering velocity, and scaling roadmap assessments within 1–2 weeks for enterprise transformations, M&A, or pre-investment decisions."
       },
       {
         "kind": "sectionTitle",
-        "text": "Past Experience & Live Systems"
+        "text": "Track Record & Live Systems"
       },
       {
         "kind": "bullet",
-        "text": "Engineering & Vendor Leadership (up to 100+): Led multinational commerce platform engineering and external vendor teams covering core architecture and day-to-day stability."
+        "text": "Multinational Retail Commerce & 100+ Team Governance: Led in-house engineering and external vendor teams operating SAP Commerce Cloud platforms, high-volume peak resilience, and cross-regional release governance."
       },
       {
         "kind": "bullet",
-        "text": "Cross-System CRM / ERP Integration: Connected customer service, Salesforce, HubSpot, RingCentral telephony, and ERP inventory flows for a global consumer electronics brand to cut manual handoffs."
+        "text": "Global Consumer Electronics 5-System Enterprise Integration: Unified Salesforce Service Cloud, HubSpot, RingCentral voice, and ERP inventory data flows into a single real-time operational backbone."
       },
       {
         "kind": "bullet",
-        "text": "180+ GitHub Repositories & Live Systems: Actively building and operating 888 StockBot 2.0, 888 StockQuant, 888news, 2MD (2md.david888.com), Store Pulse (storepulse.david888.com), 888 Font Workbench (font.david888.com), WebTalk 333 (webtalk.david888.com), 888a2a-lite (a2a.david888.com), DAVID888 Daily podcast, and 333 Qi Men Dun Jia."
+        "text": "180+ Open-Source & Live AI / Data Systems: Stay sharp at the code level by continuously shipping and operating production systems including 888 StockBot 2.0, 888 StockQuant, 888news Intelligence Radar, 2MD (2md.david888.com), Store Pulse (storepulse.david888.com), and cloud-native developer tools."
       },
       {
         "kind": "note",
-        "text": "No need to rush into an engagement—let's talk through the problem first."
+        "text": "Schedule a 30-minute executive technical briefing—focused directly on your next stage of growth, platform architecture, or engineering scale-up."
       }
     ]
   }

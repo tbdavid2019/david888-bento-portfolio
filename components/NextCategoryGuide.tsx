@@ -114,12 +114,12 @@ export const NextCategoryGuide: React.FC<NextCategoryGuideProps> = ({
               <span>{isEn ? 'All 5 Categories Explored' : '已探索完 5 大專題分類'}</span>
             </div>
             <h3 className="text-xl font-extrabold text-text-main sm:text-2xl">
-              {isEn ? 'Need Technical Leadership or a System Health Check?' : '面臨系統重構、技術債或想找顧問聊聊？'}
+              {isEn ? 'Ready to Scale Your Technology and Engineering Organization?' : '準備好把技術與團隊推向下一階段？'}
             </h3>
             <p className="max-w-2xl text-sm leading-relaxed text-text-muted">
               {isEn
-                ? 'Send an inquiry directly or initiate a confidential advisory conversation. Verified inquiries reach David directly.'
-                : '團隊大小都能帶，不限領域與合作週期。歡迎直接聊聊，完成信箱驗證後訊息就會寄到 David 信箱。'}
+                ? 'For enterprise architecture transformation, production AI, technical due diligence, or CTO leadership—verified inquiries reach David directly.'
+                : '無論是企業架構轉型、AI 商業落地、投資前技術盡調或核心技術領導合作，完成信箱驗證後訊息將直送 David 本人。'}
             </p>
           </div>
         </div>
@@ -131,7 +131,7 @@ export const NextCategoryGuide: React.FC<NextCategoryGuideProps> = ({
               onClick={onContact}
               className="btn-saffron inline-flex min-h-[44px] shrink-0 items-center justify-center gap-2 px-5 py-2.5 text-sm font-bold no-underline"
             >
-              <span>{isEn ? 'Get in Touch' : '立即聯繫洽談'}</span>
+              <span>{isEn ? 'Schedule Executive Briefing' : '預約經營層對焦'}</span>
               <ArrowRight size={16} />
             </button>
           )}

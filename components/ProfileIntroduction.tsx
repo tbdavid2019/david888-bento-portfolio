@@ -145,7 +145,7 @@ const ExecutiveCommitmentSeal: React.FC<{ locale: Locale }> = ({ locale }) => {
           fill="#0B1A29"
           letterSpacing={locale === 'en' ? '0.8' : '2'}
         >
-          {locale === 'en' ? 'PRINCIPLES' : '做事原則'}
+          {locale === 'en' ? 'STANDARDS' : '交付標準'}
         </text>
       </svg>
     </div>
