@@ -1,79 +1,7 @@
 {
   "syncStatus": "ok",
-  "lastSyncedAt": "2026-12-23T14:39:49.284Z",
+  "lastSyncedAt": "2026-12-23T07:17:49.798Z",
   "blog": [
-    {
-      "id": "blog:https://blog.david888.com/xiao-xue-zhi-shi-jing-shi-zui-man-cheng-fa-aida-po-ban-shi-ji-ji-xian-shu-xue-jia-beng-kui-hou-de-hui-ji/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "小學直式竟是最慢乘法？AI打破半世紀極限，數學家崩潰後的回擊",
-      "summary": "📌 小學直式竟是最慢乘法？AI打破半世紀極限，數學家崩潰後的回擊 ⓵ 【容易懂 Easy Know】 我們小學學的直式乘法，算大數字時其實超級慢！想像有兩盒很大的巧克力，直式乘法就像把每一顆都單獨拿出來配對，數字翻倍，計算量就變成四倍。 1960 年有位年輕學生發明了「卡拉楚巴算法」，用加減法巧妙偷懶，把四次乘法縮成三次；後來科學家又發明了像雷達訊號處理一樣快的「快速傅立葉變換（FFT）」，大家以為這已經是宇宙最快極限（$n \\log n$）。沒想到，OpenAI 的人工智慧竟然在極限邊緣又「咬下一口」，打破了人類守了半世紀的紀錄！ ⓶ 【總結 Ov…",
-      "url": "https://blog.david888.com/xiao-xue-zhi-shi-jing-shi-zui-man-cheng-fa-aida-po-ban-shi-ji-ji-xian-shu-xue-jia-beng-kui-hou-de-hui-ji/",
-      "publishedAt": "2026-12-23T13:56:07.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/zou-jin-fa-ting-cai-jing-jue-zi-ji-shi-zhen-xiong-jie-kai-er-hao-pei-shen-yuan-ren-xing-yu-si-fa-de-can-ku-zhen-xiang/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "走進法庭才驚覺自己是真兇？揭開《二號陪審員》人性與司法的殘酷真相",
-      "summary": "📌 走進法庭才驚覺自己是真兇？揭開《二號陪審員》人性與司法的殘酷真相 ⓵ 【容易懂 Easy Know】 想像一下，你有一天走進法庭當裁判（陪審員），要決定一個涉嫌撞死女友的男生有沒有罪。可是聽著聽著，你驚恐地發現：案發那天晚上、那座橋、那場大雨……撞死那個女生的，居然不是台上的被告，而是你自己！當時你還以為自己只是撞到了一隻鹿。現在你面臨一個恐怖的難題：如果說實話，你自己會被抓去關幾十年，剛出生的寶寶和幸福家庭全毀；如果裝作不知道，這個無辜但名聲不好的男生就會替你坐一輩子牢。這部電影就是在講這場良心與自私之間的殘酷拔河。 ⓶ 【總結 Overall…",
-      "url": "https://blog.david888.com/zou-jin-fa-ting-cai-jing-jue-zi-ji-shi-zhen-xiong-jie-kai-er-hao-pei-shen-yuan-ren-xing-yu-si-fa-de-can-ku-zhen-xiang/",
-      "publishedAt": "2026-12-23T13:45:14.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/zhao-yi-zhang-zhao-pian-ying-die-jing-yao-du-shi-ci-jie-kai-lian-shu-da-zao-bai-yi-ji-xiang-pian-chu-cun-jia-gou-de-di-ceng-nei-mu/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "找一張照片硬碟竟要讀十次？揭開臉書打造百億級相片儲存架構的底層內幕",
-      "summary": "📌 找一張照片硬碟竟要讀十次？揭開臉書打造百億級相片儲存架構的底層內幕 ⓵ 【容易懂 Easy Know】 想像一下，你走進一間超級大圖書館想找一張照片。以前的做法是：館員先在一大疊目錄卡片裡翻來翻去，找了七、八張卡片才知道在「哪一層樓」，接著又查了一張卡片確定在「哪一個書架」，最後才走到書架前抽出照片——為了一張照片，館員來回跑了十次！ Facebook 遇到的就是這個窘境。他們的解決辦法很聰明：不再把每張照片當成單獨的小卡片，而是把幾百萬張照片裝訂成一本超厚的「相片大百科」。電腦只要在記憶體裡掃一眼頁碼，磁頭直接翻到那頁，一口氣就能把照片拿出來，…",
-      "url": "https://blog.david888.com/zhao-yi-zhang-zhao-pian-ying-die-jing-yao-du-shi-ci-jie-kai-lian-shu-da-zao-bai-yi-ji-xiang-pian-chu-cun-jia-gou-de-di-ceng-nei-mu/",
-      "publishedAt": "2026-12-23T13:29:06.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/huang-ren-xun-bi-gong-feng-bo-shi-tong-ye-bei-ci-jie-mi-hui-da-yu-anthropicde-aisha-che-da-zhan/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "黃仁勳逼宮風波是同業背刺？揭密輝達與Anthropic的AI煞車大戰",
-      "summary": "📌 黃仁勳逼宮風波是同業背刺？揭密輝達與Anthropic的AI煞車大戰 ⓵ 【容易懂 Easy Know】 想像一下，人工智慧（AI）是一輛正在極速狂飆的超級跑車。輝達的黃仁勳就像是引擎製造商，他主張踩大油門、跑得越快越好，還想把引擎賣給全世界；但打造 Claude 模型的 Anthropic 執行長阿莫代卻認為，車子太快隨時可能失控撞毀，必須立刻裝上強制煞車，甚至要求政府派檢驗員上車盯著。 圍繞著這場「到底該狂飆還是該踩煞車」的路線爭奪，背後更爆出了間諜疑雲、情報外洩以逼宮黃仁勳的政治陰謀，以及美國白宮與國會互相拉扯的權力大戲。 ⓶ 【總結 Ov…",
-      "url": "https://blog.david888.com/huang-ren-xun-bi-gong-feng-bo-shi-tong-ye-bei-ci-jie-mi-hui-da-yu-anthropicde-aisha-che-da-zhan/",
-      "publishedAt": "2026-12-23T13:14:41.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/si-hou-50nian-lun-wen-huan-fa-bu-wan-jie-kai-shu-xue-zhi-shen-ou-la-dian-fu-ke-xue-jie-de-kong-bu-chan-neng/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "死後50年論文還發不完？揭開數學之神歐拉顛覆科學界的恐怖產能",
-      "summary": "📌 死後50年論文還發不完？揭開數學之神歐拉顛覆科學界的恐怖產能 ⓵ 【容易懂 Easy Know】 如果把全體科學家比喻成正在玩線上遊戲的玩家，歐拉就像是個「超級課金＋開外掛」的大神。一般人13歲還在為國中數學頭痛，歐拉13歲就考進大學、16歲拿到碩士。他就像一台永不停機的超級電腦，別人解了兩千年的數學難題，他隨手就能丟出幾十種答案；甚至到晚年雙眼失明，他依舊靠著大腦超強的心算與記憶力「盲打」，順手解決了月球運行的複雜軌道。我們今天手機導航、外送路線規劃，全都要歸功於他當年散步時隨手發明的新數學！ ⓶ 【總結 Overall Summary】 本篇…",
-      "url": "https://blog.david888.com/si-hou-50nian-lun-wen-huan-fa-bu-wan-jie-kai-shu-xue-zhi-shen-ou-la-dian-fu-ke-xue-jie-de-kong-bu-chan-neng/",
-      "publishedAt": "2026-12-23T13:12:02.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/gai-liao-zhuang-tai-que-bian-bu-hui-lian-ai-zhong-jie-mi-lian-shu-kua-yue-mei-zhou-da-lu-de-kuai-qu-tong-bu-hei-ke-ji/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "改了狀態卻變不回戀愛中？揭秘臉書跨越美洲大陸的快取同步黑科技",
-      "summary": "📌 改了狀態卻變不回戀愛中？揭秘臉書跨越美洲大陸的快取同步黑科技 ⓵ 【容易懂 Easy Know】 想像一下，你在美西加州把感情狀態改成「戀愛中」，而美東紐約的朋友正在滑你的頁面。如果紐約機房還沒收到加州的通知，這時朋友的電腦跑去查資料，就會拿到舊的「單身」狀態，並順手把它寫在黑板（快取）上。等加州的新通知終於送到時，大家卻都只看黑板，結果你明明戀愛了，朋友卻永遠看到你「單身」！ Facebook 解決這個問題的方法很聰明：改由美東的資料庫更新完畢後，自己去擦黑板；寫資料時發一張「號碼牌」，號碼過期就不能亂寫；並給修改資料的人一張 20 秒通行證，…",
-      "url": "https://blog.david888.com/gai-liao-zhuang-tai-que-bian-bu-hui-lian-ai-zhong-jie-mi-lian-shu-kua-yue-mei-zhou-da-lu-de-kuai-qu-tong-bu-hei-ke-ji/",
-      "publishedAt": "2026-12-23T13:02:06.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
     {
       "id": "blog:https://blog.david888.com/suan-dao-yu-zhou-hui-mie-du-da-bu-kai-mei-shi-jing-quan-qiu-huan-mi-ma-jie-kai-bi-te-bi-yu-aizhong-ji-si-ju/",
       "source": "blog",
@@ -118,6 +46,78 @@
       "summary": "📌 黑洞能像蛋糕一樣切開嗎？物理學家揭開高維時空與極端自轉的驚人真相 📝 [ DAVID888 筆記／觀點備註 ] > 高維時空中 > 黑環 黑弦 都有了.. 💬 【針對筆記與疑問回應】 您在筆記中感嘆「高維時空中，黑環、黑弦都有了」，精準點出了理論物理學突破四維時空框架時的奇異魅力。在傳統的四維時空中，受到「無毛定理」等嚴格限制，黑洞拓撲結構只能是單調的球狀或橢球狀；然而一旦引入額外維度，愛因斯坦場方程的解便呈現出令人驚嘆的多樣性。 五維時空中的「黑環」（甜甜圈形狀）打破了事件視界必須同胚於球面的傳統認知；而「黑弦」則沿著額外維度無限延伸。更重…",
       "url": "https://blog.david888.com/hei-dong-neng-xiang-dan-gao-yi-yang-qie-kai-ma-wu-li-xue-jia-jie-kai-gao-wei-shi-kong-yu-ji-duan-zi-zhuan-de-jing-ren-zhen-xiang/",
       "publishedAt": "2026-12-23T03:02:16.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/wei-he-ju-da-de-dong-xi-rang-ren-you-pa-you-shang-yin-jie-mi-ju-wu-shen-mei-yu-xiao-wo-xiao-ying-de-xin-li-zhen-xiang/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "為何巨大的東西讓人又怕又上癮？解密「巨物審美」與小我效應的心理真相",
+      "summary": "📌 為何巨大的東西讓人又怕又上癮？解密「巨物審美」與小我效應的心理真相 ⓵ 【容易懂 Easy Know】 你是不是曾站在摩天大樓下抬頭看，突然覺得自己像隻小螞蟻，心裡有點毛毛的，卻又忍不住一直盯著看？這就是「巨物」的魔力！就像我們在房間用投影燈看假星星，和真正站在無邊無際的星空下完全不同。當我們在安全的距離欣賞這些「大到超乎想像」的東西時，大腦會覺得既刺激又震撼。這種感覺讓我們暫時忘記自己的煩惱，因為比起巨大的宇宙與世界，日常生活中的小挫折其實微不足道呢！ ⓶ 【總結 Overall Summary】 人類對於超出日常認知尺度的「龐然大物」，往往伴…",
+      "url": "https://blog.david888.com/wei-he-ju-da-de-dong-xi-rang-ren-you-pa-you-shang-yin-jie-mi-ju-wu-shen-mei-yu-xiao-wo-xiao-ying-de-xin-li-zhen-xiang/",
+      "publishedAt": "2026-12-22T13:24:13.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/qu-guan-73tian-you-dai-ta-jian-ge-guo-yuan-shou-jie-kai-ma-si-ke-yu-si-bao-ma-gao-guan-de-ding-ji-xin-li-bo-yi/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "取關73天又帶她見各國元首？揭開馬斯克與四寶媽高管的頂級心理博弈",
+      "summary": "📌 取關73天又帶她見各國元首？揭開馬斯克與四寶媽高管的頂級心理博弈 ⓵ 【容易懂 Easy Know】 想像世界首富馬斯克是個討厭被規則綁住、脾氣又急的大老闆。一般的女生想跟他結婚或要承諾，最後都吵架離開；但有一位聰明的高管席馮（Shivon）卻很不一樣。她就像冰球場上的守門員，非常懂馬斯克的性格。馬斯克愛面子、怕被逼婚，席馮就完全不逼他，甚至先幫他生孩子、當他的得力助手，連他喝熱咖啡怕燙，席馮都會悄悄把咖啡加熱到滾燙，讓他自然放慢速度。前陣子兩人吵架分手，席馮沒有上網大罵，反而寫了一封誇獎他的告別信。結果短短兩個月，馬斯克不僅重新追蹤她，還牽著她…",
+      "url": "https://blog.david888.com/qu-guan-73tian-you-dai-ta-jian-ge-guo-yuan-shou-jie-kai-ma-si-ke-yu-si-bao-ma-gao-guan-de-ding-ji-xin-li-bo-yi/",
+      "publishedAt": "2026-12-22T12:55:39.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/de-guo-na-lai-zhe-mo-duo-ren-da-er-zhan-chai-jie-na-cui-jing-suan-dao-tuo-er-suo-de-ren-li-beng-kui-nei-mu/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "德國哪來這麼多人打二戰？拆解納粹精算到托兒所的人力崩潰內幕",
+      "summary": "📌 德國哪來這麼多人打二戰？拆解納粹精算到托兒所的人力崩潰內幕 ⓵ 【容易懂 Easy Know】 想像你開了一家餐廳，本來有廚師煮菜、服務生端盤子。突然隔壁有人要來打架，你必須把廚師叫去打架，這時菜就沒人煮了；如果再把做餐具的工人也叫去打架，店裡連盤子都沒了！這就是二戰時德國的窘境。 前線打仗每死一個士兵，後方工廠就少一個工人做飛機大砲，農田也少一個人種麥子。為了解決這個大洞，納粹政府像瘋狂的精算師一樣：先強迫外國戰俘來當奴隸工人，接著逼家庭主婦走出廚房上班，甚至規定理髮店只能剪「省時戰時髮型」、連工廠都要幫忙開托兒所。他們想盡辦法把整個社會的時間…",
+      "url": "https://blog.david888.com/de-guo-na-lai-zhe-mo-duo-ren-da-er-zhan-chai-jie-na-cui-jing-suan-dao-tuo-er-suo-de-ren-li-beng-kui-nei-mu/",
+      "publishedAt": "2026-12-22T11:16:33.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/yue-fan-qi-shi-yue-dao-tui-jie-kai-xi-fang-fu-li-ti-zhi-yu-wei-ping-deng-bei-hou-de-zhi-ming-zhen-xiang/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "越反歧視越倒退？揭開西方福利體制與「偽平等」背後的致命真相",
+      "summary": "📌 越反歧視越倒退？揭開西方福利體制與「偽平等」背後的致命真相 ⓵ 【容易懂 Easy Know】 想像一下，學校裡有認真讀書的學生，也有整天打架鬧事的學生。這時學校如果規定：「為了追求人人平等、不准歧視，老師不能處罰壞學生，也不能誇獎好學生，而且所有人的成績單都必須給一樣的分數。」結果會如何？ 想用功的人覺得努力毫無意義，原本守規矩的同學在教室天天被惡霸欺負，霸凌者卻不用受任何懲罰，最後整間學校亂成一團。這正是經濟學家索威爾警告的現象：當社會盲目追求「結果齊頭式平等」，甚至禁止人們「看事實做合理篩選」時，那些好心推動的政策，反而會徹底摧毀秩序，最後…",
+      "url": "https://blog.david888.com/yue-fan-qi-shi-yue-dao-tui-jie-kai-xi-fang-fu-li-ti-zhi-yu-wei-ping-deng-bei-hou-de-zhi-ming-zhen-xiang/",
+      "publishedAt": "2026-12-22T09:31:17.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/fan-qi-shi-wei-he-fan-hai-can-di-ceng-jing-ji-xue-tai-dou-jie-kai-she-hui-zhui-qiu-ping-deng-bei-hou-de-zhi-ming-xian-jing/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "反歧視為何反害慘底層？經濟學泰斗揭開社會追求平等背後的致命陷阱",
+      "summary": "📌 反歧視為何反害慘底層？經濟學泰斗揭開社會追求平等背後的致命陷阱 ⓵ 【容易懂 Easy Know】 想像學校老師為了追求「絕對平等」，規定考試不能看分數、也不能處罰在課堂上打架鬧事的人，甚至認為處罰壞學生就是「歧視弱者」。結果會怎樣？認真讀書的學生被霸凌、想好好上課的人不敢去學校，最後整間學校變得一團混亂。 美國經濟學家湯瑪斯·索威爾指出，歐美半世紀以來的反歧視運動就犯了這種錯誤。他們把正常的「看能力挑人」當成歧視，甚至不准企業查應徵者的犯罪紀錄、無條件發放救濟金。本意是想拯救弱者，卻打破了守規矩的底線，反倒把原本治安良好、努力向上的底層社區，變…",
+      "url": "https://blog.david888.com/fan-qi-shi-wei-he-fan-hai-can-di-ceng-jing-ji-xue-tai-dou-jie-kai-she-hui-zhui-qiu-ping-deng-bei-hou-de-zhi-ming-xian-jing/",
+      "publishedAt": "2026-12-21T12:43:24.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/han-guo-gu-mu-wa-chu-72jian-yi-wu-yu-ren-fa-cao-xie-jie-kai-400nian-qian-shen-qing-mu-nai-yi-bei-hou-de-li-shi-fan-zhuan/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "韓國古墓挖出72件衣物與人髮草鞋？揭開400年前深情木乃伊背後的歷史反轉",
+      "summary": "📌 韓國古墓挖出72件衣物與人髮草鞋？揭開400年前深情木乃伊背後的歷史反轉 ⓵ 【容易懂 Easy Know】 想像一下，考古學家在韓國挖出一具四百年前的木乃伊，外表像極了恐怖電影：堅硬如水泥的外殼、身體竟然沒有腐爛，身上還層層包裹了整整 72 件女人和嬰兒的衣服，甚至旁邊還放了一雙用「真實人髮」編織而成的奇異草鞋與寫滿怪異字跡的信！ 大家一開始以為這是古代殘酷的降術或封印儀式，結果仔細翻譯信件與查驗後才發現，完全是一場天大的誤會。這不是詛咒，而是一位年輕孕婦寫給因急病驟逝丈夫的情書。草鞋上的頭髮是妻子割下來的，代表「我想陪你一起走」；那些衣服則是…",
+      "url": "https://blog.david888.com/han-guo-gu-mu-wa-chu-72jian-yi-wu-yu-ren-fa-cao-xie-jie-kai-400nian-qian-shen-qing-mu-nai-yi-bei-hou-de-li-shi-fan-zhuan/",
+      "publishedAt": "2026-12-21T12:37:59.000Z",
       "tags": [
         "blog"
       ]

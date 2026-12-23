@@ -1,31 +1,31 @@
 {
   "entries": [
     {
-      "title": "tbdavid2019 pushed 888wiki",
-      "url": "https://github.com/tbdavid2019/888wiki/compare/0c11950407...031bb4242b",
-      "updated": "2026-12-23 06:21:37 UTC",
-      "summary": "feat: add 888box to 888 Suite Switcher"
+      "title": "tbdavid2019 pushed fe-3d-xmastree",
+      "url": "https://github.com/tbdavid2019/fe-3d-xmastree/compare/b034fab77d...e4cedbd978",
+      "updated": "2026-12-22 13:04:25 UTC",
+      "summary": "fix: preflight camera permission to avoid camera_utils alert duplicat…"
     },
     {
-      "title": "tbdavid2019 pushed daily-podcast",
-      "url": "https://github.com/tbdavid2019/daily-podcast/compare/0c09c4b212...17632f6b7e",
-      "updated": "2026-12-23 05:59:15 UTC",
-      "summary": "feat(workflow): add semantic LLM topic clustering and multi-day coold…"
+      "title": "tbdavid2019 pushed 888keep",
+      "url": "https://github.com/tbdavid2019/888keep/compare/e0459ce017...d96a78e14e",
+      "updated": "2026-12-22 12:12:11 UTC",
+      "summary": "perf: GPU-composite note open/close morph and fix SortableNoteCard me…"
     },
     {
-      "title": "tbdavid2019 pushed 888news",
-      "url": "https://github.com/tbdavid2019/888news/compare/857fec452e...f12c294ad8",
-      "updated": "2026-12-23 06:10:40 UTC",
-      "summary": "feat(taxonomy): align Meta/Muse, add AMD, Memory/HBM, Mistral and 202…"
+      "title": "tbdavid2019 pushed moobook-888-launcher",
+      "url": "https://github.com/tbdavid2019/moobook-888-launcher/compare/d1f837e34c...3c24adfbc5",
+      "updated": "2026-12-21 02:52:51 UTC",
+      "summary": "feat(ui): trim Daily Prophet copy with lunar date and add 3-tab Theme…"
     },
     {
-      "title": "tbdavid2019 pushed 888-url2md",
-      "url": "https://github.com/tbdavid2019/888-url2md/compare/8691b7a833...12202a73e8",
-      "updated": "2026-12-23 05:54:29 UTC",
-      "summary": "chore(moli): update upstream to v1.1.34 and fix release updater [2026…"
+      "title": "tbdavid2019 pushed stockbot",
+      "url": "https://github.com/tbdavid2019/stockbot/compare/2b763c7cfa...a344c56f09",
+      "updated": "2026-12-21 02:10:12 UTC",
+      "summary": "fix(deps): override semver 7 to 7.8.6 (Dependabot #44)"
     }
   ],
-  "lastSyncedAt": "2026-12-23T14:39:49.284Z",
+  "lastSyncedAt": "2026-12-23T02:43:20.193Z",
   "syncStatus": "ok",
   "excludedRepositories": [
     "david888-bento-portfolio"
