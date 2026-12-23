@@ -174,7 +174,8 @@ test('renders social category in balanced dual columns (md:grid-cols-2) without 
   assert.doesNotMatch(bentoGridSource, /isStackedSocialItem/);
   assert.doesNotMatch(bentoGridSource, /stackedSocialTitles/);
 
-  // Verify podcast, blog, and github cards are individual 1-column cells without md:col-span-2
+  // Verify podcast and blog cards pair in row 1, while GithubActivityCard spans full width (md:col-span-2)
+  // so the 4 channel link cards below form a balanced 2x2 grid without tall empty whitespace.
   assert.match(
     bentoGridSource,
     /<div className="min-w-0 h-full">\s*<PodcastFeedCard locale=\{locale\} \/>\s*<\/div>/,
@@ -185,7 +186,7 @@ test('renders social category in balanced dual columns (md:grid-cols-2) without 
   );
   assert.match(
     bentoGridSource,
-    /<div className="min-w-0 h-full">\s*<GithubActivityCard locale=\{locale\} \/>\s*<\/div>/,
+    /<div className="min-w-0 md:col-span-2">\s*<GithubActivityCard locale=\{locale\} \/>\s*<\/div>/,
   );
 });
 

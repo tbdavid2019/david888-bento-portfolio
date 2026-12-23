@@ -31,20 +31,50 @@ export function isExcludedGithubActivity(entry) {
   return EXCLUDED_REPOSITORIES.some((repository) => searchable.includes(repository.toLowerCase()));
 }
 
-export function parseGithubAtomFeed(xml, { limit = 5 } = {}) {
-  return Array.from(xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g))
+function extractRepoKey(entry) {
+  const urlMatch = String(entry.url || '').match(/github\.com\/([^/]+\/[^/]+)/i);
+  if (urlMatch) {
+    return urlMatch[1].toLowerCase();
+  }
+  return String(entry.title || '').trim().toLowerCase();
+}
+
+export function cleanGithubActivitySummary(summary) {
+  const text = String(summary || '').replace(/\s+/g, ' ').trim();
+  if (!text) return '';
+  // Strip redundant GitHub Atom push prefix like:
+  // "tbdavid2019 pushed to main in tbdavid2019/repo · December 22, 2026 13:04 1 commit to main e4cedbd "
+  const cleaned = text
+    .replace(/^[^·]+·\s*[A-Z][a-z]+\s+\d{1,2},\s+\d{4}\s+\d{1,2}:\d{2}\s+\d+\s+commits?\s+to\s+\S+\s+[0-9a-f]{7,40}\s+/i, '')
+    .replace(/^\S+\s+pushed\s+to\s+\S+\s+in\s+\S+\s*/i, '')
+    .trim();
+  return cleaned || text;
+}
+
+export function parseGithubAtomFeed(xml, { limit = 4 } = {}) {
+  const seenRepos = new Set();
+  const parsed = Array.from(xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g))
     .map((match) => {
       const entry = match[1];
       return {
         title: extractTagValue(entry, 'title'),
         url: extractAlternateLink(entry),
         updated: extractTagValue(entry, 'updated'),
-        summary: extractTagValue(entry, 'content') || extractTagValue(entry, 'summary'),
+        summary: cleanGithubActivitySummary(extractTagValue(entry, 'content') || extractTagValue(entry, 'summary')),
       };
     })
     .filter((entry) => entry.title && /^https?:\/\//i.test(entry.url))
-    .filter((entry) => !isExcludedGithubActivity(entry))
-    .slice(0, limit);
+    .filter((entry) => !isExcludedGithubActivity(entry));
+
+  const deduped = [];
+  for (const entry of parsed) {
+    const repoKey = extractRepoKey(entry);
+    if (seenRepos.has(repoKey)) continue;
+    seenRepos.add(repoKey);
+    deduped.push(entry);
+    if (deduped.length >= limit) break;
+  }
+  return deduped;
 }
 
 export function createGithubActivityPayload(entries, lastSyncedAt, syncStatus = 'ok') {

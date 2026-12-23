@@ -4,34 +4,28 @@
       "title": "tbdavid2019 pushed fe-3d-xmastree",
       "url": "https://github.com/tbdavid2019/fe-3d-xmastree/compare/b034fab77d...e4cedbd978",
       "updated": "2026-12-22 13:04:25 UTC",
-      "summary": "tbdavid2019 pushed to main in tbdavid2019/fe-3d-xmastree · December 22, 2026 13:04 1 commit to main e4cedbd fix: preflight camera permission to avoid camera_utils alert duplicat…"
+      "summary": "fix: preflight camera permission to avoid camera_utils alert duplicat…"
     },
     {
       "title": "tbdavid2019 pushed 888keep",
       "url": "https://github.com/tbdavid2019/888keep/compare/e0459ce017...d96a78e14e",
       "updated": "2026-12-22 12:12:11 UTC",
-      "summary": "tbdavid2019 pushed to main in tbdavid2019/888keep · December 22, 2026 12:12 1 commit to main d96a78e perf: GPU-composite note open/close morph and fix SortableNoteCard me…"
-    },
-    {
-      "title": "tbdavid2019 pushed 888keep",
-      "url": "https://github.com/tbdavid2019/888keep/compare/ed90117fcb...e3a655b414",
-      "updated": "2026-12-21 10:57:02 UTC",
-      "summary": "tbdavid2019 pushed to main in tbdavid2019/888keep · December 21, 2026 10:57 1 commit to main e3a655b fix(vault-sync): wait for in-flight syncs on space switch and skip du…"
-    },
-    {
-      "title": "tbdavid2019 pushed 888keep",
-      "url": "https://github.com/tbdavid2019/888keep/compare/3f9b820fc5...3770198839",
-      "updated": "2026-12-21 10:17:15 UTC",
-      "summary": "tbdavid2019 pushed to main in tbdavid2019/888keep · December 21, 2026 10:17 1 commit to main 3770198 feat(ui): add clear search (X) button and Escape shortcut in TopBar"
+      "summary": "perf: GPU-composite note open/close morph and fix SortableNoteCard me…"
     },
     {
       "title": "tbdavid2019 pushed moobook-888-launcher",
       "url": "https://github.com/tbdavid2019/moobook-888-launcher/compare/d1f837e34c...3c24adfbc5",
       "updated": "2026-12-21 02:52:51 UTC",
-      "summary": "tbdavid2019 pushed to main in tbdavid2019/moobook-888-launcher · December 21, 2026 02:52 1 commit to main 3c24adf feat(ui): trim Daily Prophet copy with lunar date and add 3-tab Theme…"
+      "summary": "feat(ui): trim Daily Prophet copy with lunar date and add 3-tab Theme…"
+    },
+    {
+      "title": "tbdavid2019 pushed stockbot",
+      "url": "https://github.com/tbdavid2019/stockbot/compare/2b763c7cfa...a344c56f09",
+      "updated": "2026-12-21 02:10:12 UTC",
+      "summary": "fix(deps): override semver 7 to 7.8.6 (Dependabot #44)"
     }
   ],
-  "lastSyncedAt": "2026-12-23T02:27:11.668Z",
+  "lastSyncedAt": "2026-12-23T02:43:20.193Z",
   "syncStatus": "ok",
   "excludedRepositories": [
     "david888-bento-portfolio"

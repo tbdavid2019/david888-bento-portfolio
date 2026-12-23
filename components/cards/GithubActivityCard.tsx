@@ -59,6 +59,20 @@ function normalizeText(value: string) {
   return value.replace(/\s+/g, ' ').trim();
 }
 
+function extractRepoKey(entry: { title: string; url: string }) {
+  const match = entry.url.match(/github\.com\/([^/]+\/[^/]+)/i);
+  return (match ? match[1] : entry.title).toLowerCase();
+}
+
+function cleanSummary(value: string) {
+  const text = normalizeText(value);
+  if (!text) return '';
+  return text
+    .replace(/^[^·]+·\s*[A-Z][a-z]+\s+\d{1,2},\s+\d{4}\s+\d{1,2}:\d{2}\s+\d+\s+commits?\s+to\s+\S+\s+[0-9a-f]{7,40}\s+/i, '')
+    .replace(/^\S+\s+pushed\s+to\s+\S+\s+in\s+\S+\s*/i, '')
+    .trim();
+}
+
 export const GithubActivityCard: React.FC<{ locale: Locale }> = ({ locale }) => {
   const [entries, setEntries] = React.useState<GithubActivityEntry[]>([]);
   const [statusData, setStatusData] = React.useState<GithubStatusPayload | null>(null);
@@ -85,16 +99,24 @@ export const GithubActivityCard: React.FC<{ locale: Locale }> = ({ locale }) => 
 
       if (activityResult.status === 'fulfilled') {
         const payload = activityResult.value;
-        const nextEntries = Array.isArray(payload.entries)
-          ? payload.entries
-              .map((entry) => ({
-                title: normalizeText(entry.title || ''),
-                url: entry.url || '',
-                updated: entry.updated || '',
-                summary: entry.summary ? normalizeText(entry.summary) : '',
-              }))
-              .filter((entry) => entry.title && entry.url)
-          : [];
+        const seen = new Set<string>();
+        const nextEntries: GithubActivityEntry[] = [];
+        if (Array.isArray(payload.entries)) {
+          for (const rawEntry of payload.entries) {
+            const entry = {
+              title: normalizeText(rawEntry.title || ''),
+              url: rawEntry.url || '',
+              updated: rawEntry.updated || '',
+              summary: rawEntry.summary ? cleanSummary(rawEntry.summary) : '',
+            };
+            if (!entry.title || !entry.url) continue;
+            const repoKey = extractRepoKey(entry);
+            if (seen.has(repoKey)) continue;
+            seen.add(repoKey);
+            nextEntries.push(entry);
+            if (nextEntries.length >= 4) break;
+          }
+        }
         setEntries(nextEntries);
         setLastSyncedAt(payload.lastSyncedAt || null);
         setSyncStatus(payload.syncStatus === 'stale' ? 'stale' : 'ok');
@@ -284,12 +306,13 @@ export const GithubActivityCard: React.FC<{ locale: Locale }> = ({ locale }) => 
         </div>
       )}
 
-      <div className="mt-5 space-y-3">
+      <div className="mt-5 grid grid-cols-1 gap-3 md:grid-cols-2">
         {!isReady && (
           <>
-            <div className="h-16 animate-pulse rounded-2xl bg-bg-elevated" />
-            <div className="h-16 animate-pulse rounded-2xl bg-bg-elevated" />
-            <div className="h-16 animate-pulse rounded-2xl bg-bg-elevated" />
+            <div className="h-24 animate-pulse rounded-2xl bg-bg-elevated" />
+            <div className="h-24 animate-pulse rounded-2xl bg-bg-elevated" />
+            <div className="h-24 animate-pulse rounded-2xl bg-bg-elevated" />
+            <div className="h-24 animate-pulse rounded-2xl bg-bg-elevated" />
           </>
         )}
 
@@ -299,7 +322,7 @@ export const GithubActivityCard: React.FC<{ locale: Locale }> = ({ locale }) => 
             href={entry.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="block rounded-2xl border border-border bg-bg-surface/70 p-4 transition-colors hover:border-border-hover hover:bg-bg-elevated"
+            className="flex flex-col justify-between rounded-2xl border border-border bg-bg-surface/70 p-4 transition-colors hover:border-border-hover hover:bg-bg-elevated"
           >
             <div className="flex items-center justify-between gap-3">
               <div className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-[0.18em] text-text-muted">

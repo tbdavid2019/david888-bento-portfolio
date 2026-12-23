@@ -576,7 +576,7 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
                       )}
 
                       {shouldShowPodcastFeed && !section && (
-                        <div className="min-w-0 h-full">
+                        <div className="min-w-0 md:col-span-2">
                           <GithubActivityCard locale={locale} />
                         </div>
                       )}
