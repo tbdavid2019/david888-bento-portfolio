@@ -391,7 +391,7 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
         ref={contentSectionRef}
         className="min-w-0 scroll-mt-24 space-y-6"
       >
-        {isExecutiveView && <AnnouncementBar />}
+        {(isSystemsView || isMediaView) && <AnnouncementBar />}
 
         {isExecutiveView ? (
           <>
