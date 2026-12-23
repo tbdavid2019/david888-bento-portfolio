@@ -1,8 +1,18 @@
 import React from 'react';
-import NumberFlow, { NumberFlowGroup } from '@number-flow/react';
+import NumberFlow, { NumberFlowGroup, continuous } from '@number-flow/react';
 import { ArrowUpRight, FolderGit2, Github, GitCommitHorizontal, Sparkles, Star } from 'lucide-react';
 import { CardWrapper } from './CardWrapper';
 import type { Locale } from '../../types';
+
+const STATS_SPIN_TIMING: EffectTiming = {
+  duration: 1100,
+  easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+};
+
+const STATS_TRANSFORM_TIMING: EffectTiming = {
+  duration: 900,
+  easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+};
 
 const GITHUB_PROFILE_URL = 'https://github.com/tbdavid2019';
 const GITHUB_ACTIVITY_JSON_URL = '/github-activity.json';
@@ -152,6 +162,8 @@ export const GithubActivityCard: React.FC<{ locale: Locale }> = ({ locale }) => 
   );
 
   const numberLocale = locale === 'en' ? 'en-US' : 'zh-TW';
+  const statsContainerRef = React.useRef<HTMLDivElement>(null);
+  const [hasEnteredViewport, setHasEnteredViewport] = React.useState(false);
   const [displayStats, setDisplayStats] = React.useState<{
     publicRepos: number;
     stars: number;
@@ -159,7 +171,29 @@ export const GithubActivityCard: React.FC<{ locale: Locale }> = ({ locale }) => 
   }>({ publicRepos: 0, stars: 0, third: 0 });
 
   React.useEffect(() => {
-    if (!statusData) return;
+    if (!statusData || hasEnteredViewport) return;
+    if (typeof window === 'undefined' || typeof IntersectionObserver === 'undefined') {
+      setHasEnteredViewport(true);
+      return;
+    }
+    const targetEl = statsContainerRef.current;
+    if (!targetEl) return;
+
+    const observer = new IntersectionObserver(
+      (observerEntries) => {
+        if (observerEntries.some((entry) => entry.isIntersecting)) {
+          setHasEnteredViewport(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.2 },
+    );
+    observer.observe(targetEl);
+    return () => observer.disconnect();
+  }, [statusData, hasEnteredViewport]);
+
+  React.useEffect(() => {
+    if (!statusData || !hasEnteredViewport) return;
     const target = {
       publicRepos: statusData.publicRepos,
       stars: statusData.stars,
@@ -176,7 +210,7 @@ export const GithubActivityCard: React.FC<{ locale: Locale }> = ({ locale }) => 
       setDisplayStats(target);
     });
     return () => window.cancelAnimationFrame(frameId);
-  }, [statusData]);
+  }, [statusData, hasEnteredViewport]);
 
   if (isReady && entries.length === 0 && !statusData) {
     return null;
@@ -248,7 +282,7 @@ export const GithubActivityCard: React.FC<{ locale: Locale }> = ({ locale }) => 
       </div>
 
       {statusData && (
-        <div className="mt-5 rounded-2xl border border-border bg-bg-surface/75 p-4">
+        <div ref={statsContainerRef} className="mt-5 rounded-2xl border border-border bg-bg-surface/75 p-4">
           <NumberFlowGroup>
             <div className="grid grid-cols-3 gap-2.5 text-center sm:gap-3">
               <div className="rounded-xl border border-border/70 bg-bg-elevated/70 px-2.5 py-2.5">
@@ -257,7 +291,14 @@ export const GithubActivityCard: React.FC<{ locale: Locale }> = ({ locale }) => 
                   {locale === 'en' ? 'Repos' : '公開專案'}
                 </div>
                 <div className="mt-1 font-mono text-lg font-extrabold tabular-nums text-text-main">
-                  <NumberFlow value={displayStats.publicRepos} locales={numberLocale} trend={1} />
+                  <NumberFlow
+                    value={displayStats.publicRepos}
+                    locales={numberLocale}
+                    trend={1}
+                    plugins={[continuous]}
+                    spinTiming={STATS_SPIN_TIMING}
+                    transformTiming={STATS_TRANSFORM_TIMING}
+                  />
                 </div>
               </div>
 
@@ -267,7 +308,14 @@ export const GithubActivityCard: React.FC<{ locale: Locale }> = ({ locale }) => 
                   {locale === 'en' ? 'Stars' : '累計星數'}
                 </div>
                 <div className="mt-1 font-mono text-lg font-extrabold tabular-nums text-text-main">
-                  <NumberFlow value={displayStats.stars} locales={numberLocale} trend={1} />
+                  <NumberFlow
+                    value={displayStats.stars}
+                    locales={numberLocale}
+                    trend={1}
+                    plugins={[continuous]}
+                    spinTiming={STATS_SPIN_TIMING}
+                    transformTiming={STATS_TRANSFORM_TIMING}
+                  />
                 </div>
               </div>
 
@@ -283,7 +331,14 @@ export const GithubActivityCard: React.FC<{ locale: Locale }> = ({ locale }) => 
                       : 'Forks'}
                 </div>
                 <div className="mt-1 font-mono text-lg font-extrabold tabular-nums text-text-main">
-                  <NumberFlow value={displayStats.third} locales={numberLocale} trend={1} />
+                  <NumberFlow
+                    value={displayStats.third}
+                    locales={numberLocale}
+                    trend={1}
+                    plugins={[continuous]}
+                    spinTiming={STATS_SPIN_TIMING}
+                    transformTiming={STATS_TRANSFORM_TIMING}
+                  />
                 </div>
               </div>
             </div>

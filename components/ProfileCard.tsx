@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
-import NumberFlow, { NumberFlowGroup } from '@number-flow/react';
+import NumberFlow, { NumberFlowGroup, continuous } from '@number-flow/react';
 import {
   ArrowDown,
   ArrowRight,
@@ -18,6 +18,16 @@ import profileData from '../data/bento-profile.json';
 import { profileContent } from '../data/profile-content';
 import { ProfileIntroduction } from './ProfileIntroduction';
 import type { Locale } from '../types';
+
+const HERO_SPIN_TIMING: EffectTiming = {
+  duration: 1100,
+  easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+};
+
+const HERO_TRANSFORM_TIMING: EffectTiming = {
+  duration: 900,
+  easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+};
 
 interface ProfileCardProps {
   locale?: Locale;
@@ -43,18 +53,41 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({
   onScrollToResults,
 }) => {
   const [isQrGameOpen, setIsQrGameOpen] = useState(false);
+  const [heroMetrics, setHeroMetrics] = useState<{ team: number; repos: number }>({
+    team: 0,
+    repos: 0,
+  });
   const qrDialogRef = React.useRef<HTMLDivElement>(null);
   const qrLastFocusedRef = React.useRef<HTMLElement | null>(null);
   const isEn = locale === 'en';
+
+  useEffect(() => {
+    const prefersReduced =
+      typeof window !== 'undefined' &&
+      window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced) {
+      setHeroMetrics({ team: 100, repos: 180 });
+      return;
+    }
+    const timer = window.setTimeout(() => {
+      setHeroMetrics({ team: 100, repos: 180 });
+    }, 220);
+    return () => window.clearTimeout(timer);
+  }, []);
+
   const metrics = [
     {
-      value: isEn ? '0→1 to 100+' : '0→1 ～ 100+ 人',
+      prefix: isEn ? '0→1 to ' : '0→1 ～ ',
+      numberValue: heroMetrics.team,
+      suffix: isEn ? '+' : '+ 人',
       label: isEn
         ? 'Lean teams to 100+ cross-regional R&D experience'
         : '小團隊到最高 100+ 人跨區研發團隊都帶過',
     },
     {
-      value: '180+ Repos',
+      prefix: '',
+      numberValue: heroMetrics.repos,
+      suffix: '+ Repos',
       label: isEn ? 'GitHub Repos & Live Systems' : 'GitHub 開源專案與多套線上系統',
       href: 'https://github.com/tbdavid2019?tab=repositories',
     },
@@ -233,36 +266,48 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({
         </div>
 
         {/* Key Hard Metrics Bar */}
-        <div className="grid grid-cols-1 gap-3 rounded-xl border border-border bg-bg-elevated p-4 sm:grid-cols-2">
-          {metrics.map((metric) => {
-            const content = (
-              <div key={metric.label} className="min-w-0 border-l-2 border-[#ffb010] pl-3">
-                <div className="flex items-center gap-1.5 font-mono text-xl font-extrabold tabular-nums text-text-main sm:text-2xl">
-                  <span>{metric.value}</span>
-                  {metric.href && (
-                    <ExternalLink size={14} className="text-[#a9471d] dark:text-[#ffb010]" />
-                  )}
+        <NumberFlowGroup>
+          <div className="grid grid-cols-1 gap-3 rounded-xl border border-border bg-bg-elevated p-4 sm:grid-cols-2">
+            {metrics.map((metric) => {
+              const content = (
+                <div key={metric.label} className="min-w-0 border-l-2 border-[#ffb010] pl-3">
+                  <div className="flex items-center gap-1.5 font-mono text-xl font-extrabold tabular-nums text-text-main sm:text-2xl">
+                    <span className="inline-flex items-baseline whitespace-nowrap">
+                      {metric.prefix}
+                      <NumberFlow
+                        value={metric.numberValue}
+                        suffix={metric.suffix}
+                        trend={1}
+                        plugins={[continuous]}
+                        spinTiming={HERO_SPIN_TIMING}
+                        transformTiming={HERO_TRANSFORM_TIMING}
+                      />
+                    </span>
+                    {metric.href && (
+                      <ExternalLink size={14} className="text-[#a9471d] dark:text-[#ffb010]" />
+                    )}
+                  </div>
+                  <div className="mt-0.5 break-words text-xs font-bold text-text-muted">{metric.label}</div>
                 </div>
-                <div className="mt-0.5 break-words text-xs font-bold text-text-muted">{metric.label}</div>
-              </div>
-            );
+              );
 
-            return metric.href ? (
-              <a
-                key={metric.label}
-                href={metric.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group block no-underline transition-opacity hover:opacity-85"
-                title={metric.label}
-              >
-                {content}
-              </a>
-            ) : (
-              content
-            );
-          })}
-        </div>
+              return metric.href ? (
+                <a
+                  key={metric.label}
+                  href={metric.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group block no-underline transition-opacity hover:opacity-85"
+                  title={metric.label}
+                >
+                  {content}
+                </a>
+              ) : (
+                content
+              );
+            })}
+          </div>
+        </NumberFlowGroup>
 
         {isSearching ? (
           <div className="rounded-xl border-2 border-[#17324d] bg-[#fff9e8] p-4 text-sm text-[#2b251a] shadow-xs dark:border-[#ffb010] dark:bg-[#152332] dark:text-[#fff9e8]">
