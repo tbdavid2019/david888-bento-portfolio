@@ -1,22 +1,6 @@
 @import "tailwindcss";
 @config "./tailwind.config.js";
 
-@font-face {
-  font-family: "Gen Jyuu Gothic";
-  src: url("/fonts/GenJyuuGothic-Medium.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "JetBrains Mono";
-  src: url("/fonts/JetBrainsMono-Medium.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-}
-
 :root {
   --spacing-4: 0.25rem;
   --spacing-8: 0.5rem;
@@ -110,7 +94,7 @@ html {
 
 body {
   @apply antialiased selection:bg-[#ffb010]/40;
-  font-family: "Gen Jyuu Gothic", "Noto Sans TC", "JetBrains Mono", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: "JetBrains Mono", "Noto Sans TC", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   min-height: 100vh;
   background-color: var(--bg-base);
   color: var(--text-main);
@@ -144,7 +128,7 @@ a[href] {
 
 /* 2md.david888.com Logo Badge */
 .brand-logo-badge {
-  font-family: "JetBrains Mono", "Gen Jyuu Gothic", sans-serif;
+  font-family: "JetBrains Mono", "Noto Sans TC", sans-serif;
   font-weight: 800;
   display: inline-flex;
   flex-direction: column;

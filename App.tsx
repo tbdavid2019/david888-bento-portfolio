@@ -1,7 +1,6 @@
 import React, { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { Navbar } from './components/Navbar';
 import { BentoGrid } from './components/BentoGrid';
-import { ContactDialog } from './components/ContactDialog';
 import { BottomConciergeDock, type BottomConciergeDockHandle } from './components/BottomConciergeDock';
 import { useConciergeSession } from './lib/useConciergeSession';
 import { defaultCategoryId, getVisibleCategories } from './lib/siteCatalog';
@@ -10,6 +9,10 @@ import type { Locale } from './types';
 
 const AdminConsole = lazy(() =>
   import('./components/AdminConsole').then((module) => ({ default: module.AdminConsole })),
+);
+
+const ContactDialog = lazy(() =>
+  import('./components/ContactDialog').then((module) => ({ default: module.ContactDialog })),
 );
 
 export const VALID_CANONICAL_ROUTES = new Set([
@@ -420,13 +423,15 @@ function PortfolioApp() {
         isContactModalOpen={contactOpen}
       />
       {contactOpen && (
-        <ContactDialog
-          locale={locale}
-          defaultSubjectId={contactDefaultSubjectId}
-          initialTab={contactInitialTab}
-          session={conciergeSession}
-          onClose={closeContactDialog}
-        />
+        <Suspense fallback={null}>
+          <ContactDialog
+            locale={locale}
+            defaultSubjectId={contactDefaultSubjectId}
+            initialTab={contactInitialTab}
+            session={conciergeSession}
+            onClose={closeContactDialog}
+          />
+        </Suspense>
       )}
     </div>
   );

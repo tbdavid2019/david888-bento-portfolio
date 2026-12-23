@@ -6,6 +6,10 @@ import {
   fetchGithubAtomFeed,
   parseGithubAtomFeed,
 } from './github-activity.mjs';
+import {
+  fetchGithubStatusJson,
+  summarizeGithubStatus,
+} from './github-status-sync.mjs';
 import { generateLlmsFiles } from './llms-txt.mjs';
 import { buildSiteContext } from './build-site-context.mjs';
 
@@ -13,6 +17,8 @@ const projectRoot = process.cwd();
 const publicDir = path.join(projectRoot, 'public');
 const dataDir = path.join(projectRoot, 'data');
 const githubActivityPath = path.join(publicDir, 'github-activity.json');
+const githubStatusPublicPath = path.join(publicDir, 'github-status.json');
+const githubStatusCachePath = path.join(dataDir, 'github-status-cache.json');
 const packageJsonPath = path.join(projectRoot, 'package.json');
 const packageJson = JSON.parse(await fs.readFile(packageJsonPath, 'utf8'));
 
@@ -144,10 +150,42 @@ async function buildGithubActivityFeed() {
   }
 }
 
+async function buildGithubStatusFeed() {
+  let cachedSummary = null;
+
+  try {
+    cachedSummary = JSON.parse(await fs.readFile(githubStatusCachePath, 'utf8'));
+  } catch {
+    // Missing cache is fine; first successful fetch will seed it.
+  }
+
+  try {
+    const raw = await fetchGithubStatusJson({ timeoutMs: 10_000 });
+    const summary = summarizeGithubStatus(raw, isoDate, 'ok');
+    if (summary) {
+      const serialized = `${JSON.stringify(summary, null, 2)}\n`;
+      await fs.writeFile(githubStatusPublicPath, serialized, 'utf8');
+      await fs.writeFile(githubStatusCachePath, serialized, 'utf8');
+      return summary;
+    }
+  } catch (error) {
+    console.warn('Unable to fetch github-status stats.json, using cache:', error?.message || error);
+  }
+
+  if (cachedSummary) {
+    const staleSummary = { ...cachedSummary, syncStatus: 'stale' };
+    await fs.writeFile(githubStatusPublicPath, `${JSON.stringify(staleSummary, null, 2)}\n`, 'utf8');
+    return staleSummary;
+  }
+
+  return null;
+}
+
 await ensureDir(path.join(publicDir, '.well-known'));
 
 await generateLlmsFiles({ projectRoot, siteOrigin });
 const githubActivityEntries = await buildGithubActivityFeed();
+await buildGithubStatusFeed();
 await buildSiteContext({
   dataDir,
   outputDir: publicDir,

@@ -1,37 +1,37 @@
 {
   "entries": [
     {
-      "title": "tbdavid2019 closed a pull request in moobook-888-launcher",
-      "url": "https://github.com/tbdavid2019/moobook-888-launcher/pull/1",
-      "updated": "2026-12-18 01:24:44 -0800",
-      "summary": "tbdavid2019 closed tbdavid2019/moobook-888-launcher#1 · December 18, 2026 01:24 docs: 補充 momoBOOK 只能啟用一個 HOME 桌面的注意事項 #1 感謝分享 molauncher，桌面很好看，在彩色機（ME0701-C-N，V05）上本機編譯後運作正常。 這個 PR 只改 README：在「第三步：安全護欄」補一條「同時只能啟用一個桌面」的注意事項。 背景 ：我原本照 LZ-cpu326/momobook-open 的流程裝了 Olaunc… +4 -0 1 comment"
-    },
-    {
-      "title": "tbdavid2019 pushed moobook-888-launcher",
-      "url": "https://github.com/tbdavid2019/moobook-888-launcher/compare/67d4f79d47...e190e3e954",
-      "updated": "2026-12-19 10:56:41 UTC",
-      "summary": "tbdavid2019 pushed to main in tbdavid2019/moobook-888-launcher · December 19, 2026 10:56 1 commit to main e190e3e feat: integrate momobook-tune E-Ink tuning, wireless transfer, HA/cov…"
-    },
-    {
-      "title": "tbdavid2019 pushed moobook-888-launcher",
-      "url": "https://github.com/tbdavid2019/moobook-888-launcher/compare/e190e3e954...9bbdeed951",
-      "updated": "2026-12-19 11:18:07 UTC",
-      "summary": "tbdavid2019 pushed to main in tbdavid2019/moobook-888-launcher · December 19, 2026 11:18 1 commit to main 9bbdeed chore(license): relicense combined derivative work under GNU AGPL-3.0…"
+      "title": "tbdavid2019 pushed fe-3d-xmastree",
+      "url": "https://github.com/tbdavid2019/fe-3d-xmastree/compare/b034fab77d...e4cedbd978",
+      "updated": "2026-12-22 13:04:25 UTC",
+      "summary": "tbdavid2019 pushed to main in tbdavid2019/fe-3d-xmastree · December 22, 2026 13:04 1 commit to main e4cedbd fix: preflight camera permission to avoid camera_utils alert duplicat…"
     },
     {
       "title": "tbdavid2019 pushed 888keep",
-      "url": "https://github.com/tbdavid2019/888keep/compare/6c569b5799...082546f19b",
-      "updated": "2026-12-18 11:03:17 UTC",
-      "summary": "tbdavid2019 pushed to main in tbdavid2019/888keep · December 18, 2026 11:03 1 commit to main 082546f Fix Dependabot glob/minimatch/tmp alerts via overrides"
+      "url": "https://github.com/tbdavid2019/888keep/compare/e0459ce017...d96a78e14e",
+      "updated": "2026-12-22 12:12:11 UTC",
+      "summary": "tbdavid2019 pushed to main in tbdavid2019/888keep · December 22, 2026 12:12 1 commit to main d96a78e perf: GPU-composite note open/close morph and fix SortableNoteCard me…"
     },
     {
-      "title": "tbdavid2019 pushed webtalk",
-      "url": "https://github.com/tbdavid2019/webtalk/compare/0484696eea...26b9947daa",
-      "updated": "2026-12-18 03:19:06 UTC",
-      "summary": "tbdavid2019 pushed to main in tbdavid2019/webtalk · December 18, 2026 03:19 1 commit to main 26b9947 fix(deps): bump vite to 7.3.8 for Dependabot"
+      "title": "tbdavid2019 pushed 888keep",
+      "url": "https://github.com/tbdavid2019/888keep/compare/ed90117fcb...e3a655b414",
+      "updated": "2026-12-21 10:57:02 UTC",
+      "summary": "tbdavid2019 pushed to main in tbdavid2019/888keep · December 21, 2026 10:57 1 commit to main e3a655b fix(vault-sync): wait for in-flight syncs on space switch and skip du…"
+    },
+    {
+      "title": "tbdavid2019 pushed 888keep",
+      "url": "https://github.com/tbdavid2019/888keep/compare/3f9b820fc5...3770198839",
+      "updated": "2026-12-21 10:17:15 UTC",
+      "summary": "tbdavid2019 pushed to main in tbdavid2019/888keep · December 21, 2026 10:17 1 commit to main 3770198 feat(ui): add clear search (X) button and Escape shortcut in TopBar"
+    },
+    {
+      "title": "tbdavid2019 pushed moobook-888-launcher",
+      "url": "https://github.com/tbdavid2019/moobook-888-launcher/compare/d1f837e34c...3c24adfbc5",
+      "updated": "2026-12-21 02:52:51 UTC",
+      "summary": "tbdavid2019 pushed to main in tbdavid2019/moobook-888-launcher · December 21, 2026 02:52 1 commit to main 3c24adf feat(ui): trim Daily Prophet copy with lunar date and add 3-tab Theme…"
     }
   ],
-  "lastSyncedAt": "2026-12-20T22:58:47.129Z",
+  "lastSyncedAt": "2026-12-23T02:27:11.668Z",
   "syncStatus": "ok",
   "excludedRepositories": [
     "david888-bento-portfolio"

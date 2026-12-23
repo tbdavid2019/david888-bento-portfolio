@@ -65,15 +65,23 @@
     }
   </style>
   <script>
-    if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.getRegistrations()
-        .then((registrations) => registrations.forEach((registration) => { registration.unregister(); }));
-    }
-
-    if ('caches' in window) {
-      caches.keys()
-        .then((keys) => Promise.all(keys.map((key) => caches.delete(key))));
-    }
+    (function () {
+      try {
+        var CLEANUP_KEY = 'david888-legacy-sw-cleaned-v1';
+        if (localStorage.getItem(CLEANUP_KEY)) return;
+        if ('serviceWorker' in navigator) {
+          navigator.serviceWorker.getRegistrations()
+            .then(function (registrations) {
+              registrations.forEach(function (registration) { registration.unregister(); });
+            });
+        }
+        if ('caches' in window) {
+          caches.keys()
+            .then(function (keys) { return Promise.all(keys.map(function (key) { return caches.delete(key); })); });
+        }
+        localStorage.setItem(CLEANUP_KEY, '1');
+      } catch (e) {}
+    })();
   </script>
   <link rel="stylesheet" href="/index.css">
 </head>

@@ -6,7 +6,11 @@ import { processContactSubmission, processConciergeChat } from './api/contact';
 
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, '.', '');
+  const buildId = process.env.GITHUB_SHA?.slice(0, 8) || new Date().toISOString().slice(0, 10);
   return {
+    define: {
+      __BUILD_ID__: JSON.stringify(buildId),
+    },
     server: {
       port: 3000,
       host: '0.0.0.0',
