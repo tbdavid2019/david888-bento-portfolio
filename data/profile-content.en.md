@@ -1,4 +1,4 @@
-# Build technology that actually solves problems—without wasting budget or time.
+# Turn technology into a growth engine—so every engineering investment drives real business returns.
 
 > Comfortable building from 0 to 1 with lean teams or leading up to 100+ people across regions; open to software platforms, AI, embodied AI, and new technical domains. The goal isn't slide decks—it's shipping things that work.
 
@@ -9,8 +9,8 @@ Over a decade of engineering leadership and architecture experience. Past work i
 ### 1. [Direction] Pick tech for the business, not hype
 - Practical choices, no hype: Picking the trendiest stack only to scrap it later wastes time and money. Choose technology around real business needs—use proven tools when they fit, and avoid unnecessary complexity.
 
-### 2. [Cost Control] Know what's worth spending on
-- Spend smart, trim waste: Anyone can throw more servers or headcount at a problem. Find the real bottlenecks and cloud waste first, and put budget where it actually pays off.
+### 2. [High-Leverage ROI] Put resources where they compound
+- Invest with leverage, not blind headcount: Anyone can throw more servers or people at a problem. Identify the real bottlenecks and growth drivers first, and focus engineering budget where it delivers the highest business return.
 
 ### 3. [Team Leadership] Any team size, clear ownership
 - Any team size works: Help small teams set up practical workflows from 0 to 1, backed by hands-on experience leading up to 100+ people and external vendor teams across regions.

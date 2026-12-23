@@ -1,6 +1,6 @@
 {
   "zh": {
-    "headline": "讓技術真正解決問題，不亂燒錢、也不亂走彎路。",
+    "headline": "把技術做成增長引擎，讓每一筆研發投入都換成商業回報。",
     "subHeadline": "小團隊能從 0 到 1 建起來，百人跨區團隊也帶過；軟體系統、AI 應用到具身智能等新領域都能談。重點不是畫漂亮的架構圖，而是把事情做對、做出來。",
     "body": [
       {
@@ -21,11 +21,11 @@
       },
       {
         "kind": "sectionTitle",
-        "text": "2.【算清成本】該花的錢花，不該燒的別燒"
+        "text": "2.【看準回報】把資源砸在最有槓桿的地方"
       },
       {
         "kind": "bullet",
-        "text": "算清成本，不做無效擴編：靠加機器、加人手硬堆誰都會。先看清楚效能瓶頸與雲端帳單浪費在哪裡，把資源留給真的有回報的地方。"
+        "text": "追求有效投入，而非盲目擴編：靠加機器、加人手硬堆誰都會。先看清楚關鍵效能瓶頸與業務成長點，把研發預算與團隊戰力集中在回報最高的刀口上。"
       },
       {
         "kind": "sectionTitle",
@@ -102,7 +102,7 @@
     ]
   },
   "en": {
-    "headline": "Build technology that actually solves problems—without wasting budget or time.",
+    "headline": "Turn technology into a growth engine—so every engineering investment drives real business returns.",
     "subHeadline": "Comfortable building from 0 to 1 with lean teams or leading up to 100+ people across regions; open to software platforms, AI, embodied AI, and new technical domains. The goal isn't slide decks—it's shipping things that work.",
     "body": [
       {
@@ -123,11 +123,11 @@
       },
       {
         "kind": "sectionTitle",
-        "text": "2. [Cost Control] Know what's worth spending on"
+        "text": "2. [High-Leverage ROI] Put resources where they compound"
       },
       {
         "kind": "bullet",
-        "text": "Spend smart, trim waste: Anyone can throw more servers or headcount at a problem. Find the real bottlenecks and cloud waste first, and put budget where it actually pays off."
+        "text": "Invest with leverage, not blind headcount: Anyone can throw more servers or people at a problem. Identify the real bottlenecks and growth drivers first, and focus engineering budget where it delivers the highest business return."
       },
       {
         "kind": "sectionTitle",

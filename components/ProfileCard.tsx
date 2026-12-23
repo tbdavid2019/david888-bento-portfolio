@@ -77,9 +77,9 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({
 
   const metrics = [
     {
-      prefix: isEn ? '0→1 to ' : '0→1 ～ ',
+      prefix: '',
       numberValue: heroMetrics.team,
-      suffix: isEn ? '+' : '+ 人',
+      suffix: isEn ? '+ Team' : '+ 人團隊',
       label: isEn
         ? 'Lean teams to 100+ cross-regional R&D experience'
         : '小團隊到最高 100+ 人跨區研發團隊都帶過',
