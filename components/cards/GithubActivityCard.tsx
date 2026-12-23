@@ -1,4 +1,5 @@
 import React from 'react';
+import NumberFlow, { NumberFlowGroup } from '@number-flow/react';
 import { ArrowUpRight, FolderGit2, Github, GitCommitHorizontal, Sparkles, Star } from 'lucide-react';
 import { CardWrapper } from './CardWrapper';
 import type { Locale } from '../../types';
@@ -150,10 +151,32 @@ export const GithubActivityCard: React.FC<{ locale: Locale }> = ({ locale }) => 
     [locale],
   );
 
-  const numberFormatter = React.useMemo(
-    () => new Intl.NumberFormat(locale === 'en' ? 'en-US' : 'zh-TW'),
-    [locale],
-  );
+  const numberLocale = locale === 'en' ? 'en-US' : 'zh-TW';
+  const [displayStats, setDisplayStats] = React.useState<{
+    publicRepos: number;
+    stars: number;
+    third: number;
+  }>({ publicRepos: 0, stars: 0, third: 0 });
+
+  React.useEffect(() => {
+    if (!statusData) return;
+    const target = {
+      publicRepos: statusData.publicRepos,
+      stars: statusData.stars,
+      third: statusData.contributions?.total ?? statusData.forks,
+    };
+    const prefersReduced =
+      typeof window !== 'undefined' &&
+      window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced) {
+      setDisplayStats(target);
+      return;
+    }
+    const frameId = window.requestAnimationFrame(() => {
+      setDisplayStats(target);
+    });
+    return () => window.cancelAnimationFrame(frameId);
+  }, [statusData]);
 
   if (isReady && entries.length === 0 && !statusData) {
     return null;
@@ -226,43 +249,45 @@ export const GithubActivityCard: React.FC<{ locale: Locale }> = ({ locale }) => 
 
       {statusData && (
         <div className="mt-5 rounded-2xl border border-border bg-bg-surface/75 p-4">
-          <div className="grid grid-cols-3 gap-2.5 text-center sm:gap-3">
-            <div className="rounded-xl border border-border/70 bg-bg-elevated/70 px-2.5 py-2.5">
-              <div className="flex items-center justify-center gap-1 text-[11px] font-bold text-text-muted">
-                <FolderGit2 size={12} />
-                {locale === 'en' ? 'Repos' : '公開專案'}
+          <NumberFlowGroup>
+            <div className="grid grid-cols-3 gap-2.5 text-center sm:gap-3">
+              <div className="rounded-xl border border-border/70 bg-bg-elevated/70 px-2.5 py-2.5">
+                <div className="flex items-center justify-center gap-1 text-[11px] font-bold text-text-muted">
+                  <FolderGit2 size={12} />
+                  {locale === 'en' ? 'Repos' : '公開專案'}
+                </div>
+                <div className="mt-1 font-mono text-lg font-extrabold tabular-nums text-text-main">
+                  <NumberFlow value={displayStats.publicRepos} locales={numberLocale} trend={1} />
+                </div>
               </div>
-              <div className="mt-1 font-mono text-lg font-extrabold tabular-nums text-text-main">
-                {numberFormatter.format(statusData.publicRepos)}
-              </div>
-            </div>
 
-            <div className="rounded-xl border border-border/70 bg-bg-elevated/70 px-2.5 py-2.5">
-              <div className="flex items-center justify-center gap-1 text-[11px] font-bold text-text-muted">
-                <Star size={12} />
-                {locale === 'en' ? 'Stars' : '累計星數'}
+              <div className="rounded-xl border border-border/70 bg-bg-elevated/70 px-2.5 py-2.5">
+                <div className="flex items-center justify-center gap-1 text-[11px] font-bold text-text-muted">
+                  <Star size={12} />
+                  {locale === 'en' ? 'Stars' : '累計星數'}
+                </div>
+                <div className="mt-1 font-mono text-lg font-extrabold tabular-nums text-text-main">
+                  <NumberFlow value={displayStats.stars} locales={numberLocale} trend={1} />
+                </div>
               </div>
-              <div className="mt-1 font-mono text-lg font-extrabold tabular-nums text-text-main">
-                {numberFormatter.format(statusData.stars)}
-              </div>
-            </div>
 
-            <div className="rounded-xl border border-border/70 bg-bg-elevated/70 px-2.5 py-2.5">
-              <div className="flex items-center justify-center gap-1 text-[11px] font-bold text-text-muted">
-                <Sparkles size={12} />
-                {statusData.contributions
-                  ? locale === 'en'
-                    ? `${statusData.contributions.year} Contrib`
-                    : `${statusData.contributions.year} 貢獻`
-                  : locale === 'en'
-                    ? 'Forks'
-                    : 'Forks'}
-              </div>
-              <div className="mt-1 font-mono text-lg font-extrabold tabular-nums text-text-main">
-                {numberFormatter.format(statusData.contributions?.total ?? statusData.forks)}
+              <div className="rounded-xl border border-border/70 bg-bg-elevated/70 px-2.5 py-2.5">
+                <div className="flex items-center justify-center gap-1 text-[11px] font-bold text-text-muted">
+                  <Sparkles size={12} />
+                  {statusData.contributions
+                    ? locale === 'en'
+                      ? `${statusData.contributions.year} Contrib`
+                      : `${statusData.contributions.year} 貢獻`
+                    : locale === 'en'
+                      ? 'Forks'
+                      : 'Forks'}
+                </div>
+                <div className="mt-1 font-mono text-lg font-extrabold tabular-nums text-text-main">
+                  <NumberFlow value={displayStats.third} locales={numberLocale} trend={1} />
+                </div>
               </div>
             </div>
-          </div>
+          </NumberFlowGroup>
 
           {topLanguages.length > 0 && (
             <div className="mt-3.5">

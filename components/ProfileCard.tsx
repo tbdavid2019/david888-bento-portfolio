@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
+import NumberFlow, { NumberFlowGroup } from '@number-flow/react';
 import {
   ArrowDown,
   ArrowRight,
@@ -266,23 +267,31 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({
         {isSearching ? (
           <div className="rounded-xl border-2 border-[#17324d] bg-[#fff9e8] p-4 text-sm text-[#2b251a] shadow-xs dark:border-[#ffb010] dark:bg-[#152332] dark:text-[#fff9e8]">
             <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-              <div className="flex items-center gap-2.5">
-                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#17324d] font-mono text-sm font-extrabold text-[#fff9e8] dark:bg-[#ffb010] dark:text-[#2b251a]">
-                  {searchMatchesCount}
-                </span>
-                <div>
-                  <div className="font-extrabold text-base">
-                    {isEn
-                      ? `Found ${searchMatchesCount} works matching "${searchQuery}"`
-                      : `搜尋「${searchQuery}」：找到 ${searchMatchesCount} 個相關作品`}
-                  </div>
-                  <div className="text-xs text-text-muted">
-                    {isEn
-                      ? 'Executive bio temporarily collapsed to highlight search results.'
-                      : '已為您自動聚焦搜尋結果（詳細個人自傳暫時收起）。'}
+              <NumberFlowGroup>
+                <div className="flex items-center gap-2.5">
+                  <span className="flex h-8 min-w-8 shrink-0 items-center justify-center rounded-lg bg-[#17324d] px-1.5 font-mono text-sm font-extrabold tabular-nums text-[#fff9e8] dark:bg-[#ffb010] dark:text-[#2b251a]">
+                    <NumberFlow value={searchMatchesCount} />
+                  </span>
+                  <div>
+                    <div className="font-extrabold text-base">
+                      {isEn ? (
+                        <>
+                          Found <NumberFlow value={searchMatchesCount} className="tabular-nums" /> works matching &quot;{searchQuery}&quot;
+                        </>
+                      ) : (
+                        <>
+                          搜尋「{searchQuery}」：找到 <NumberFlow value={searchMatchesCount} className="tabular-nums" /> 個相關作品
+                        </>
+                      )}
+                    </div>
+                    <div className="text-xs text-text-muted">
+                      {isEn
+                        ? 'Executive bio temporarily collapsed to highlight search results.'
+                        : '已為您自動聚焦搜尋結果（詳細個人自傳暫時收起）。'}
+                    </div>
                   </div>
                 </div>
-              </div>
+              </NumberFlowGroup>
               <div className="flex shrink-0 items-center gap-2">
                 <button
                   type="button"

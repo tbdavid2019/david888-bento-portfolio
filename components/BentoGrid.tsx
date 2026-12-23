@@ -1,4 +1,5 @@
 import React from 'react';
+import NumberFlow from '@number-flow/react';
 import {
   ArrowUp,
   ArrowUpRight,
@@ -469,9 +470,15 @@ export const BentoGrid: React.FC<BentoGridProps> = ({
               <div className="dossier-card flex flex-col gap-3 p-5 md:flex-row md:items-center md:justify-between">
                 <div>
                   <h2 className="text-2xl font-extrabold text-text-main md:text-3xl">
-                    {locale === 'en'
-                      ? `Search results: ${searchMatches.length} works found`
-                      : `搜尋結果：找到 ${searchMatches.length} 個作品`}
+                    {locale === 'en' ? (
+                      <>
+                        Search results: <NumberFlow value={searchMatches.length} className="tabular-nums" /> works found
+                      </>
+                    ) : (
+                      <>
+                        搜尋結果：找到 <NumberFlow value={searchMatches.length} className="tabular-nums" /> 個作品
+                      </>
+                    )}
                   </h2>
                 </div>
                 <button
