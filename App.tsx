@@ -2,6 +2,7 @@ import React, { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { Navbar } from './components/Navbar';
 import { BentoGrid } from './components/BentoGrid';
 import { BottomConciergeDock, type BottomConciergeDockHandle } from './components/BottomConciergeDock';
+import { SuiteSwitcherCapsule } from './components/SuiteSwitcherCapsule';
 import { useConciergeSession } from './lib/useConciergeSession';
 import { defaultCategoryId, getVisibleCategories } from './lib/siteCatalog';
 import { registerPortfolioWebMcp } from './lib/webmcp';
@@ -449,6 +450,7 @@ function PortfolioApp() {
         onClearSearch={() => setSearchQuery('')}
         onContact={() => openContactDialog('consulting')}
       />
+      <SuiteSwitcherCapsule locale={locale} isHidden={contactOpen} />
       <BottomConciergeDock
         ref={dockRef}
         locale={locale}

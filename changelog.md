@@ -1,5 +1,11 @@
 # Changelog
 
+## [2026-12-24] - Add Bottom-Left `⊞ 888` Suite Switcher Capsule (`components/SuiteSwitcherCapsule.tsx`, `App.tsx`)
+
+- **新增左下角 `⊞ 888` 套件快捷膠囊 (`components/SuiteSwitcherCapsule.tsx`)**：比照 `888wiki` / `8882fa` 的左下角互動習慣，對齊右下角回到頂端鈕高度（`bottom-[calc(5.75rem+env(safe-area-inset-bottom))] left-4`，閃避底部小秘書 Dock）。
+- **收錄完整 `*.david888.com` 快捷啟動清單**：上方分組提供 888 生產力套件 7 件套（`888wiki`、`888keep`、`888CloudSSH`、`888tools`、`8882fa`、`888PassWD`、`888box`），下方分組補充 `2MD`、`888news`、`StockBot`、`StockQuant`、`Store Pulse`、`Font Workbench`、`WebTalk 333`、`888a2a-lite`、`Daily Podcast`、`奇門遁甲` 與 `888ip`，支援中英文、深淺色主題、點外部或按 `Esc` 收合。
+- **補齊測試 (`test/suite-switcher.test.mjs`)**：驗證 7 件套與線上服務清單、左下角定位與 `ContactDialog` 開啟時自動隱藏邏輯。
+
 ## [2026-12-23] - Consolidate `paper-daily` Entry & Sharpen Engineering Positioning (`data/bento-links.json`, `public/*`)
 
 - **整併 `paper-daily` 重複卡片 (`data/bento-links.json`)**：移除「Web 產品與服務」分類下定位偏學術追蹤的重複條目，集中保留「Skills / Multi-Agent 與知識工作流」中的 **論文雷達 Agent Skill** 作為單一入口，並補上 `每日雷達日報`（`https://tbdavid2019.github.io/paper-daily/`）連結與 `techStack` 標籤，文案改為聚焦多來源增量去重、Jev/Clef 雙軌決策篩選與無人值守研究管線。
