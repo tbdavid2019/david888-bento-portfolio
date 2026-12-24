@@ -152,6 +152,33 @@
   },
   {
     "type": "link",
+    "title": "台灣政府標案查詢檢索工具",
+    "titleEn": "Taiwan Tender Explorer",
+    "description": "每日自動累積政府電子採購網標案資料，支援機關、案號、標案名稱與投標／得標廠商關鍵字篩選、CSV 匯出，並提供廠商勝率與競爭情報。",
+    "descriptionEn": "Daily-accumulated Taiwan government procurement tenders with filters by agency, case number, title and bidder, CSV export, and vendor win-rate competitive intelligence.",
+    "url": "https://tbdavid2019.github.io/taiwan-tender/",
+    "repoUrl": "https://github.com/tbdavid2019/taiwan-tender",
+    "tag": "products",
+    "section": "企業與投資網路 (Corporate & Investment Networks)",
+    "sectionEn": "Corporate & Investment Networks",
+    "icon": "file-search",
+    "techStack": [
+      "Vite + React 19",
+      "GitHub Actions Daily Data",
+      "Static JSONL.gz",
+      "Vendor Win-Rate Intel"
+    ],
+    "highlights": [
+      "每日標案查詢：採購性質、公告類型、決標方式、機關與廠商關鍵字篩選，支援 CSV 匯出",
+      "廠商勝率與競爭情報：得標率、累計得標金額、主要客戶機關與同場競標對手榜"
+    ],
+    "highlightsEn": [
+      "Daily tender search with procurement, agency and bidder filters plus CSV export",
+      "Vendor win rates, awarded amounts, key agency clients and head-to-head competitor rankings"
+    ]
+  },
+  {
+    "type": "link",
     "title": "Store Pulse 店面脈搏 ｜ Google Maps 多分店評價速查與避雷分析",
     "titleEn": "Store Pulse - Google Maps Multi-Branch Review Curation & Anti-Hallucination Analysis",
     "description": "專為實體門市與連鎖品牌打造的評價速查、負評標記與避雷深度分析系統。透過 Cloudflare Workers 邊緣運算與自備金鑰（BYOK）雙軌機制，自動提煉各門市真實痛點與服務缺口。",
@@ -532,19 +559,6 @@
     "section": "奇門曆法與人生決策 (Qi & Life Decisions)",
     "sectionEn": "Qi Men & Life Decisions",
     "icon": "candlestick"
-  },
-  {
-    "type": "link",
-    "title": "台灣標案檢索工具",
-    "url": "https://huggingface.co/spaces/tbdavid2019/taiwan-tender",
-    "tag": "products",
-    "section": "資料與工作流 (Data & Workflows)",
-    "sectionEn": "Data & Workflows",
-    "runtimeStatus": "paused",
-    "repoUrl": "https://huggingface.co/spaces/tbdavid2019/taiwan-tender/tree/main",
-    "cloneCommand": "git clone https://huggingface.co/spaces/tbdavid2019/taiwan-tender",
-    "icon": "file-search",
-    "hidden": true
   },
   {
     "type": "link",
