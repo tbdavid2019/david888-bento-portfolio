@@ -716,14 +716,14 @@ export const BottomConciergeDock = forwardRef<BottomConciergeDockHandle, BottomC
             )}
 
             {/* Main Sticky Command Dock Container */}
-            <div className="flex items-end gap-2 rounded-2xl border-2 border-[#17324d] bg-[#fff9e8]/95 p-2 shadow-[0_-8px_30px_rgba(23,50,77,0.16)] backdrop-blur-md transition-colors motion-reduce:transition-none dark:border-[#ffb010] dark:bg-[#152332]/95">
+            <div className="flex items-end gap-1.5 rounded-2xl border-2 border-[#17324d] bg-[#fff9e8]/95 p-1.5 shadow-[0_-8px_30px_rgba(23,50,77,0.16)] backdrop-blur-md transition-colors motion-reduce:transition-none sm:gap-2 sm:p-2 dark:border-[#ffb010] dark:bg-[#152332]/95">
               {/* Toggle Drawer / Concierge Badge */}
               <button
                 type="button"
                 onClick={() => setExpanded((prev) => !prev)}
                 aria-expanded={expanded}
                 aria-label={expanded ? (isZh ? '收合小秘書視窗' : 'Collapse concierge drawer') : (isZh ? '展開小秘書對話與指令' : 'Expand concierge drawer')}
-                className="inline-flex h-10 shrink-0 items-center gap-1.5 rounded-xl bg-[#17324d] px-3 text-xs font-extrabold text-[#fff9e8] shadow-xs transition-colors hover:bg-[#0f2337] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#17324d] dark:bg-[#ffb010] dark:text-[#2b251a] dark:hover:bg-[#f2a600] dark:focus-visible:outline-[#ffb010]"
+                className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-xl bg-[#17324d] px-2.5 text-xs font-extrabold text-[#fff9e8] shadow-xs transition-colors hover:bg-[#0f2337] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#17324d] sm:h-10 sm:px-3 dark:bg-[#ffb010] dark:text-[#2b251a] dark:hover:bg-[#f2a600] dark:focus-visible:outline-[#ffb010]"
               >
                 <ConciergeBell size={16} strokeWidth={2.2} className="text-[#ffb010] dark:text-[#2b251a]" aria-hidden="true" />
                 <span className="hidden sm:inline">{isZh ? '小秘書' : 'Concierge'}</span>
@@ -735,7 +735,7 @@ export const BottomConciergeDock = forwardRef<BottomConciergeDockHandle, BottomC
               </button>
 
               {/* Input Wrapper */}
-              <div className="flex min-w-0 flex-1 items-center gap-2 rounded-xl border border-[#d6bc7c] bg-[#fffefa] px-3 py-1 focus-within:border-[#17324d] dark:border-[#2a4563] dark:bg-[#0f2337] dark:focus-within:border-[#ffb010]">
+              <div className="flex min-w-0 flex-1 items-center gap-1.5 rounded-xl border border-[#d6bc7c] bg-[#fffefa] px-2.5 py-0.5 focus-within:border-[#17324d] sm:gap-2 sm:px-3 sm:py-1 dark:border-[#2a4563] dark:bg-[#0f2337] dark:focus-within:border-[#ffb010]">
                 <span
                   className="select-none font-mono text-sm font-extrabold text-[#a9471d] dark:text-[#ffb010]"
                   aria-hidden="true"
@@ -766,12 +766,10 @@ export const BottomConciergeDock = forwardRef<BottomConciergeDockHandle, BottomC
                     activeCommand ? `concierge-cmd-${activeCommand.command.slice(1)}` : undefined
                   }
                   aria-label={isZh ? '詢問關於 David 的作品或輸入 / 指令' : 'Ask about David or type / for commands'}
-                  placeholder={
-                    isZh
-                      ? '問 David 近況、技術背景，或輸入 / 使用搜尋與指令…'
-                      : 'Ask about David’s projects, or type / for commands…'
-                  }
-                  className="max-h-28 min-h-[36px] w-full resize-none bg-transparent py-1.5 text-sm font-medium text-[#2b251a] placeholder:text-[#594e36] outline-none dark:text-[#fff9e8] dark:placeholder:text-[#d8cfbc]/75"
+                  placeholder={isZh ? '問 David 或輸入 /' : 'Ask David or type /'}
+                  className={`max-h-28 min-h-[34px] w-full resize-none bg-transparent py-1 text-[13px] leading-6 font-medium text-[#2b251a] placeholder:truncate placeholder:text-[#594e36] outline-none sm:min-h-[36px] sm:py-1.5 sm:text-sm dark:text-[#fff9e8] dark:placeholder:text-[#d8cfbc]/75 ${
+                    input ? 'whitespace-pre-wrap' : 'overflow-hidden whitespace-nowrap text-ellipsis'
+                  }`}
                 />
               </div>
 
