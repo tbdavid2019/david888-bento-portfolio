@@ -270,7 +270,7 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({
           <div className="grid grid-cols-1 gap-3 rounded-xl border border-border bg-bg-elevated p-4 sm:grid-cols-2">
             {metrics.map((metric) => {
               const content = (
-                <div key={metric.label} className="min-w-0 border-l-2 border-[#ffb010] pl-3">
+                <div key={metric.label} className="min-w-0">
                   <div className="flex items-center gap-1.5 font-mono text-xl font-extrabold tabular-nums text-text-main sm:text-2xl">
                     <span className="inline-flex items-baseline whitespace-nowrap">
                       {metric.prefix}
@@ -328,11 +328,6 @@ export const ProfileCard: React.FC<ProfileCardProps> = ({
                           搜尋「{searchQuery}」：找到 <NumberFlow value={searchMatchesCount} className="tabular-nums" /> 個相關作品
                         </>
                       )}
-                    </div>
-                    <div className="text-xs text-text-muted">
-                      {isEn
-                        ? 'Executive bio temporarily collapsed to highlight search results.'
-                        : '已為您自動聚焦搜尋結果（詳細個人自傳暫時收起）。'}
                     </div>
                   </div>
                 </div>

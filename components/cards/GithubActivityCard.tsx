@@ -388,12 +388,7 @@ export const GithubActivityCard: React.FC<{ locale: Locale }> = ({ locale }) => 
 
       <div className="mt-5 grid grid-cols-1 gap-3 md:grid-cols-2">
         {!isReady && (
-          <>
-            <div className="h-24 animate-pulse rounded-2xl bg-bg-elevated" />
-            <div className="h-24 animate-pulse rounded-2xl bg-bg-elevated" />
-            <div className="h-24 animate-pulse rounded-2xl bg-bg-elevated" />
-            <div className="h-24 animate-pulse rounded-2xl bg-bg-elevated" />
-          </>
+          <div className="h-48 animate-pulse rounded-2xl bg-bg-elevated md:col-span-2" />
         )}
 
         {entries.map((entry) => (

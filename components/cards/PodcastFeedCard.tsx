@@ -200,11 +200,7 @@ export const PodcastFeedCard: React.FC<{ locale: Locale }> = ({ locale }) => {
 
       <div className="mt-6 space-y-4">
         {loading && (
-          <>
-            <div className="h-40 animate-pulse rounded-[1.75rem] bg-bg-elevated" />
-            <div className="h-20 animate-pulse rounded-2xl bg-bg-elevated" />
-            <div className="h-20 animate-pulse rounded-2xl bg-bg-elevated" />
-          </>
+          <div className="h-64 animate-pulse rounded-[1.75rem] bg-bg-elevated" />
         )}
 
         {!loading && hasError && (
