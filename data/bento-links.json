@@ -596,7 +596,8 @@
     "url": "https://youtube.com/playlist?list=PL9BjVCfbuO_Hq4db82qiM9pn46c4yyPYC&si=-mUA1Q4opb31XA_G",
     "bgClass": "bg-red-600 font-white",
     "tag": "social",
-    "icon": "youtube"
+    "icon": "youtube",
+    "hidden": true
   },
   {
     "type": "link",
@@ -1718,11 +1719,15 @@
   },
   {
     "type": "link",
-    "title": "Podcast: DAVID888商業報告[Oli家]",
-    "url": "https://player.soundon.fm/p/david777/",
+    "title": "DAVID888 Daily 每日放送 (Podcast)",
+    "titleEn": "DAVID888 Daily — AI Tech Podcast",
+    "description": "每日自動整理 Hacker News、GitHub Trending、Product Hunt 與 Dev.to 的中英雙語 AI 科技新聞 Podcast。",
+    "descriptionEn": "Daily AI & tech news podcast in Traditional Chinese and English, automatically generated from Hacker News, GitHub Trending, Product Hunt, and Dev.to.",
+    "url": "https://podcast.david888.com/",
+    "repoUrl": "https://github.com/tbdavid2019/daily-podcast",
     "imageSource": "/bento/podcast.svg",
     "featured": true,
-    "hidden": true,
+    "flagship": true,
     "tag": "social",
     "icon": "podcast"
   },

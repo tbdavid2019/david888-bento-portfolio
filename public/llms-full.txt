@@ -34,9 +34,9 @@ Specializing in technical due diligence, enterprise platform architecture, cross
 ## Latest Updates
 
 - [DAVID888 Daily 每日放送](https://www.youtube.com/playlist?list=PL9BjVCfbuO_FZyuKIns2PaydrQ-d6ZAfI)
-- [DAVID888 YouTube](https://youtube.com/playlist?list=PL9BjVCfbuO_Hq4db82qiM9pn46c4yyPYC&si=-mUA1Q4opb31XA_G)
 - [Threads: @david888.chiang](https://www.threads.com/@david888.chiang)
 - [DAVID888 Daily 每日科技播客（英文版） (DAVID888 Daily Podcast (English Edition))](https://podcast.david888.com/en)
+- [DAVID888 Daily 每日放送 (Podcast) (DAVID888 Daily — AI Tech Podcast)](https://podcast.david888.com/): 每日自動整理 Hacker News、GitHub Trending、Product Hunt 與 Dev.to 的中英雙語 AI 科技新聞 Podcast。
 
 ## Ways to Work & Executive Advisory
 
@@ -425,10 +425,6 @@ Deliver board-ready architecture, security, engineering velocity, and scaling ro
 
 ### DAVID888 Daily 每日放送
 - URL: https://www.youtube.com/playlist?list=PL9BjVCfbuO_FZyuKIns2PaydrQ-d6ZAfI
-- Category: social
-
-### DAVID888 YouTube
-- URL: https://youtube.com/playlist?list=PL9BjVCfbuO_Hq4db82qiM9pn46c4yyPYC&si=-mUA1Q4opb31XA_G
 - Category: social
 
 ### Telegram: 股靈精怪 Stock
@@ -880,6 +876,12 @@ Deliver board-ready architecture, security, engineering velocity, and scaling ro
 ### DAVID888 Daily 每日科技播客（英文版） / DAVID888 Daily Podcast (English Edition)
 - URL: https://podcast.david888.com/en
 - Category: social
+
+### DAVID888 Daily 每日放送 (Podcast) / DAVID888 Daily — AI Tech Podcast
+- URL: https://podcast.david888.com/
+- Category: social
+- Description (ZH): 每日自動整理 Hacker News、GitHub Trending、Product Hunt 與 Dev.to 的中英雙語 AI 科技新聞 Podcast。
+- Description (EN): Daily AI & tech news podcast in Traditional Chinese and English, automatically generated from Hacker News, GitHub Trending, Product Hunt, and Dev.to.
 
 ### QAC-MAN 網站 QR / QAC-MAN — Website QR
 - URL: https://qacman.com/?gh=4&q=david888.com

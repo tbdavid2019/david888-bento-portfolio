@@ -152,8 +152,8 @@ export const SUITE_SWITCHER_APPS: readonly SuiteAppEntry[] = [
     name: 'Daily Podcast',
     url: 'https://podcast.david888.com',
     badge: 'PC',
-    descZh: '每日 AI 商業報告節目',
-    descEn: 'Daily AI Business Brief',
+    descZh: '每日 AI 科技新聞播客',
+    descEn: 'Daily AI Tech Podcast',
     group: 'services',
   },
   {

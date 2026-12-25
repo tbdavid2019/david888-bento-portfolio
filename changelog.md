@@ -1,5 +1,10 @@
 # Changelog
 
+## [2026-12-25] - Retire Archived SoundOn 「商業報告」 References & Align with `podcast.david888.com`
+
+- **移除停維舊版 SoundOn 連結 (`data/bento-links.json`, `data/bento-categories.json`)**：刪除 `player.soundon.fm/p/david777/` 並隱藏對應舊播放清單，改為收錄現行 `https://podcast.david888.com/`（**DAVID888 Daily 每日放送**）；同時修正 `social` 分類摘要與 `lib/suite-apps.ts` 中的「商業報告」文案為「每日 AI 科技新聞播客」。
+- **同步站內探索檔案 (`public/llms.txt`, `public/llms-full.txt`)**：重新生成以反映現行 Podcast 入口。
+
 ## [2026-12-24] - Add Bottom-Left `⊞ 888` Suite Switcher Capsule (`components/SuiteSwitcherCapsule.tsx`, `App.tsx`)
 
 - **新增左下角 `⊞ 888` 套件快捷膠囊 (`components/SuiteSwitcherCapsule.tsx`)**：比照 `888wiki` / `8882fa` 的左下角互動習慣，對齊右下角回到頂端鈕高度（`bottom-[calc(5.75rem+env(safe-area-inset-bottom))] left-4`，閃避底部小秘書 Dock）。
