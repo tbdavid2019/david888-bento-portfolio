@@ -162,11 +162,7 @@ export const BlogFeedCard: React.FC<{ locale: Locale }> = ({ locale }) => {
 
       <div className="mt-6 space-y-4">
         {loading && (
-          <>
-            <div className="h-32 animate-pulse rounded-[1.5rem] bg-bg-elevated" />
-            <div className="h-16 animate-pulse rounded-2xl bg-bg-elevated" />
-            <div className="h-16 animate-pulse rounded-2xl bg-bg-elevated" />
-          </>
+          <div className="h-56 animate-pulse rounded-[1.5rem] bg-bg-elevated" />
         )}
 
         {!loading && hasError && (
