@@ -1,6 +1,6 @@
 {
   "syncStatus": "ok",
-  "lastSyncedAt": "2026-12-24T07:28:25.742Z",
+  "lastSyncedAt": "2026-12-25T07:42:08.748Z",
   "blog": [
     {
       "id": "blog:https://blog.david888.com/xiao-xue-zhi-shi-jing-shi-zui-man-cheng-fa-aida-po-ban-shi-ji-ji-xian-shu-xue-jia-beng-kui-hou-de-hui-ji/",
@@ -125,6 +125,18 @@
   ],
   "podcast": [
     {
+      "id": "podcast:https://podcast.david888.com/post/2026-12-25",
+      "source": "podcast",
+      "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
+      "title": "2026-12-25 黃仁勳宣示跨足前沿模型，Codex 突發禁奏樂章引爆開源逆襲",
+      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-25 本集深度拆解科技巨頭的戰略轉向與工程反叛：黃仁勳宣示輝達轉型前沿模型公司，硬體轉為租賃引發通路衝突；Neutrino-2 以次 2 位元量化將 26B 模型壓縮至 4.8 GB 登陸筆電；開源社群成功在 Ampere 與樹莓派上讓 macOS 運行 AMD 獨立顯卡；荷蘭法院對 Meta 智慧眼鏡祭出銷售禁令；以及 OpenAI 在 Codex 中全面封殺符號音樂合成引發開發者強烈反彈。",
+      "url": "https://podcast.david888.com/post/2026-12-25",
+      "publishedAt": "2026-12-25T00:30:48.000Z",
+      "tags": [
+        "podcast"
+      ]
+    },
+    {
       "id": "podcast:https://podcast.david888.com/post/2026-12-23",
       "source": "podcast",
       "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
@@ -228,18 +240,6 @@
       "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-15 本日焦點從底層 I/O 災難燒到開源金流黑洞。Google Antigravity CLI 出現平方級寫入放大，三小時半狂寫 287 GB 耗損 SSD；DeepSeek 靜默升級 v4.1-Flash 壓低代理延遲，OpenAI 的 Skydive 頁面卻噴出 500 錯誤。社群亦關注 GitHub Sponsors 持續拖欠數千美元、HCP Terraform 遭入侵停擺五天，以及 Dropbear SSH 的私鑰計時側通道漏洞。",
       "url": "https://podcast.david888.com/post/2026-12-15",
       "publishedAt": "2026-12-15T00:30:48.000Z",
-      "tags": [
-        "podcast"
-      ]
-    },
-    {
-      "id": "podcast:https://podcast.david888.com/post/2026-12-14",
-      "source": "podcast",
-      "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
-      "title": "[2026-12-14] 本地端 MoE 破百每秒推論引爆開源樂觀潮、擴展黎曼猜想獲 Lean 形式化驗證",
-      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-14 本期科技焦點：本地端 AI 推論技術大突破，透過量化與專家路由優化，消費級硬體已能順暢運行 35B MoE 模型，社群更翻出歷年反思展開技術樂觀大激辯；麻省理工學院成功對 OpenAI 的「擴展黎曼猜想」形式化證明完成多核心嚴格驗證。同時，編譯期安全 C/C++ 專案 Safe C 橫空出世、Chromium 推出原生 Web Install API 加速 PWA 普及、石墨烯超導電晶體晶圓良率破 99.86%、電磁故障注入攻破智慧家庭韌體，…",
-      "url": "https://podcast.david888.com/post/2026-12-14",
-      "publishedAt": "2026-12-14T00:30:48.000Z",
       "tags": [
         "podcast"
       ]
