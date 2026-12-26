@@ -38,6 +38,8 @@ export const Navbar: React.FC<NavbarProps> = ({
 }) => {
   const searchInputRef = useRef<HTMLInputElement>(null);
   const searchContainerRef = useRef<HTMLDivElement>(null);
+  const isSearchComposingRef = useRef(false);
+  const lastSearchCompositionEndAtRef = useRef(0);
 
   useEffect(() => {
     if (isSearchOpen && searchInputRef.current) {
@@ -116,7 +118,23 @@ export const Navbar: React.FC<NavbarProps> = ({
                   type="search"
                   value={searchQuery}
                   onChange={(e) => onSearchChange(e.target.value)}
+                  onCompositionStart={() => {
+                    isSearchComposingRef.current = true;
+                  }}
+                  onCompositionEnd={() => {
+                    isSearchComposingRef.current = false;
+                    lastSearchCompositionEndAtRef.current = Date.now();
+                  }}
+                  onBlur={() => {
+                    isSearchComposingRef.current = false;
+                  }}
                   onKeyDown={(e) => {
+                    const isImeComposing =
+                      e.nativeEvent.isComposing ||
+                      isSearchComposingRef.current ||
+                      e.keyCode === 229 ||
+                      Date.now() - lastSearchCompositionEndAtRef.current < 80;
+                    if (isImeComposing) return;
                     if (e.key === 'Enter') {
                       e.preventDefault();
                       handleJumpToResults();
