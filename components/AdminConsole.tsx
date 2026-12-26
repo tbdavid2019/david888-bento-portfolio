@@ -4,10 +4,12 @@ import { doc, updateDoc } from 'firebase/firestore';
 import { LogIn, LogOut, MessageCircle, Megaphone, RefreshCw, Send } from 'lucide-react';
 import { firebaseAuth, firebaseDb } from '../lib/firebase';
 import { listTicketReplies, listTickets, loadHomepageAnnouncement, saveHomepageAnnouncement, sendTicketReply, type ContactTicket, type HomepageAnnouncement, type TicketReply } from '../lib/crm';
+import { useImeFormGuard } from '../lib/ime';
 
 const emptyAnnouncement: HomepageAnnouncement = { enabled: false, eyebrow: '公告', title: '', body: '', linkLabel: '', link: '' };
 
 export const AdminConsole: React.FC = () => {
+  const ime = useImeFormGuard();
   const [user, setUser] = useState<User | null>(null);
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -106,7 +108,7 @@ export const AdminConsole: React.FC = () => {
   if (!user) {
     return (
       <main className="flex min-h-screen items-center justify-center px-4 py-10">
-        <form onSubmit={login} className="w-full max-w-md rounded-[28px] border border-border bg-bg-surface p-7 shadow-2xl">
+        <form {...ime.formProps} onSubmit={login} className="w-full max-w-md rounded-[28px] border border-border bg-bg-surface p-7 shadow-2xl">
           <div className="mb-7 flex items-center gap-3 text-primary"><LogIn size={20} /><span className="text-xs font-black uppercase tracking-[0.2em]">David888 CRM</span></div>
           <h1 className="text-3xl font-black text-text-main">管理後台</h1>
           <p className="mt-2 text-sm leading-6 text-text-muted">登入後管理首頁公告、查看聯絡案件與回覆客戶。</p>
@@ -139,13 +141,13 @@ export const AdminConsole: React.FC = () => {
           </section>
 
           <section className="rounded-[28px] border border-border bg-bg-surface p-5 shadow-sm">
-            {selected ? <><div className="border-b border-border pb-4"><div className="font-mono text-sm font-black text-primary">{selected.ticketNo}</div><h2 className="mt-2 text-xl font-black text-text-main">{selected.subject}</h2><p className="mt-2 text-sm text-text-muted">{selected.name} · {selected.email}{selected.company ? ` · ${selected.company}` : ''}</p></div><div className="max-h-64 space-y-3 overflow-y-auto py-4"><div className="rounded-2xl bg-bg-elevated p-4 text-sm leading-6 text-text-main">{selected.message}</div>{replies.map((item) => <div key={item.id} className="rounded-2xl border border-primary/20 bg-primary/10 p-4 text-sm leading-6 text-text-main"><div className="mb-1 text-[11px] font-black uppercase tracking-wider text-primary">你的回覆</div>{item.body}</div>)}</div><form onSubmit={sendReply} className="space-y-3"><textarea required minLength={2} rows={4} value={reply} onChange={(event) => setReply(event.target.value)} placeholder="輸入回覆…" className="w-full resize-y rounded-xl border border-border bg-bg-elevated px-3 py-3 text-sm outline-none focus:border-primary" /><button disabled={busy} type="submit" className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-full bg-primary text-sm font-black text-white disabled:opacity-60 dark:text-bg-base"><Send size={15} />寄出回覆</button></form></> : <div className="flex min-h-[360px] items-center justify-center text-center text-sm text-text-muted">選擇左側案件查看內容並回覆。</div>}
+            {selected ? <><div className="border-b border-border pb-4"><div className="font-mono text-sm font-black text-primary">{selected.ticketNo}</div><h2 className="mt-2 text-xl font-black text-text-main">{selected.subject}</h2><p className="mt-2 text-sm text-text-muted">{selected.name} · {selected.email}{selected.company ? ` · ${selected.company}` : ''}</p></div><div className="max-h-64 space-y-3 overflow-y-auto py-4"><div className="rounded-2xl bg-bg-elevated p-4 text-sm leading-6 text-text-main">{selected.message}</div>{replies.map((item) => <div key={item.id} className="rounded-2xl border border-primary/20 bg-primary/10 p-4 text-sm leading-6 text-text-main"><div className="mb-1 text-[11px] font-black uppercase tracking-wider text-primary">你的回覆</div>{item.body}</div>)}</div><form {...ime.formProps} onSubmit={sendReply} className="space-y-3"><textarea required minLength={2} rows={4} value={reply} onChange={(event) => setReply(event.target.value)} placeholder="輸入回覆…" className="w-full resize-y rounded-xl border border-border bg-bg-elevated px-3 py-3 text-sm outline-none focus:border-primary" /><button disabled={busy} type="submit" className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-full bg-primary text-sm font-black text-white disabled:opacity-60 dark:text-bg-base"><Send size={15} />寄出回覆</button></form></> : <div className="flex min-h-[360px] items-center justify-center text-center text-sm text-text-muted">選擇左側案件查看內容並回覆。</div>}
           </section>
         </div>
 
         <section className="mt-6 rounded-[28px] border border-border bg-bg-surface p-5 shadow-sm">
           <div className="mb-4 flex items-center gap-2"><Megaphone size={18} className="text-primary" /><h2 className="text-lg font-black text-text-main">首頁公告</h2></div>
-          <form onSubmit={saveAnnouncement} className="grid gap-4 md:grid-cols-2">
+          <form {...ime.formProps} onSubmit={saveAnnouncement} className="grid gap-4 md:grid-cols-2">
             <label className="flex items-center gap-3 text-sm font-bold text-text-main md:col-span-2"><input type="checkbox" checked={announcement.enabled} onChange={(event) => setAnnouncement({ ...announcement, enabled: event.target.checked })} className="h-4 w-4 accent-[var(--primary)]" />啟用公告</label>
             <label className="space-y-2 text-sm font-bold text-text-main"><span>標籤</span><input value={announcement.eyebrow} onChange={(event) => setAnnouncement({ ...announcement, eyebrow: event.target.value })} className="h-11 w-full rounded-xl border border-border bg-bg-elevated px-3" /></label>
             <label className="space-y-2 text-sm font-bold text-text-main"><span>標題</span><input value={announcement.title} onChange={(event) => setAnnouncement({ ...announcement, title: event.target.value })} className="h-11 w-full rounded-xl border border-border bg-bg-elevated px-3" /></label>

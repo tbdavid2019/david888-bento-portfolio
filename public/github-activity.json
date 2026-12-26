@@ -1,31 +1,31 @@
 {
   "entries": [
     {
-      "title": "tbdavid2019 pushed fe-3d-xmastree",
-      "url": "https://github.com/tbdavid2019/fe-3d-xmastree/compare/b034fab77d...e4cedbd978",
-      "updated": "2026-12-22 13:04:25 UTC",
-      "summary": "fix: preflight camera permission to avoid camera_utils alert duplicat…"
+      "title": "tbdavid2019 created a branch",
+      "url": "https://github.com/tbdavid2019/qimen/compare/0000000000...2856755af3",
+      "updated": "2026-12-25 09:47:00 UTC",
+      "summary": "tbdavid2019 created a branch in tbdavid2019/qimen · December 25, 2026 09:47 refs/heads/feat/unslop-ui in tbdavid2019/qimen Updated Dec 25"
     },
     {
-      "title": "tbdavid2019 pushed 888keep",
-      "url": "https://github.com/tbdavid2019/888keep/compare/e0459ce017...d96a78e14e",
-      "updated": "2026-12-22 12:12:11 UTC",
-      "summary": "perf: GPU-composite note open/close morph and fix SortableNoteCard me…"
+      "title": "tbdavid2019 created a branch",
+      "url": "https://github.com/tbdavid2019/daily-podcast/compare/0000000000...998de9ef35",
+      "updated": "2026-12-25 09:43:35 UTC",
+      "summary": "tbdavid2019 created a branch in tbdavid2019/daily-podcast · December 25, 2026 09:43 refs/heads/feat/unslop-ui in tbdavid2019/daily-podcast Updated Dec 25"
     },
     {
-      "title": "tbdavid2019 pushed moobook-888-launcher",
-      "url": "https://github.com/tbdavid2019/moobook-888-launcher/compare/d1f837e34c...3c24adfbc5",
-      "updated": "2026-12-21 02:52:51 UTC",
-      "summary": "feat(ui): trim Daily Prophet copy with lunar date and add 3-tab Theme…"
+      "title": "tbdavid2019 pushed taiwan-company-network",
+      "url": "https://github.com/tbdavid2019/taiwan-company-network/compare/34cb8a6324...b0b1ebc5aa",
+      "updated": "2026-12-25 09:47:32 UTC",
+      "summary": "ui: replace 9-tile loading skeleton grid with single block ( #1 )"
     },
     {
-      "title": "tbdavid2019 pushed stockbot",
-      "url": "https://github.com/tbdavid2019/stockbot/compare/2b763c7cfa...a344c56f09",
-      "updated": "2026-12-21 02:10:12 UTC",
-      "summary": "fix(deps): override semver 7 to 7.8.6 (Dependabot #44)"
+      "title": "tbdavid2019 created a branch",
+      "url": "https://github.com/tbdavid2019/888PassWD/compare/0000000000...0f2017cde6",
+      "updated": "2026-12-25 09:43:39 UTC",
+      "summary": "tbdavid2019 created a branch in tbdavid2019/888PassWD · December 25, 2026 09:43 refs/heads/feat/unslop-ui in tbdavid2019/888PassWD Updated Dec 25"
     }
   ],
-  "lastSyncedAt": "2026-12-23T02:43:20.193Z",
+  "lastSyncedAt": "2026-12-26T13:45:22.813Z",
   "syncStatus": "ok",
   "excludedRepositories": [
     "david888-bento-portfolio"

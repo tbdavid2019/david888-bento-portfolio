@@ -23,6 +23,7 @@ import {
 } from '../lib/crm';
 import type { Locale } from '../types';
 import type { useConciergeSession } from '../lib/useConciergeSession';
+import { useImeFormGuard } from '../lib/ime';
 
 interface ContactDialogProps {
   locale: Locale;
@@ -103,6 +104,7 @@ export const ContactDialog: React.FC<ContactDialogProps> = ({
   session,
   onClose,
 }) => {
+  const formIme = useImeFormGuard();
   const isZh = locale === 'zh';
   const defaultOption =
     SUBJECT_OPTIONS.find((opt) => opt.id === defaultSubjectId) || SUBJECT_OPTIONS[0];
@@ -363,6 +365,7 @@ export const ContactDialog: React.FC<ContactDialogProps> = ({
 
   const handleFormSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+    if (formIme.isComposingOrGrace()) return;
     if (form.message.trim().length < 5) {
       setError(
         isZh
@@ -965,7 +968,7 @@ export const ContactDialog: React.FC<ContactDialogProps> = ({
 
             {/* TAB 2: Direct Form View */}
             {activeTab === 'form' && (
-              <form id="panel-form" role="tabpanel" aria-labelledby="tab-form" noValidate onSubmit={handleFormSubmit} className="space-y-4">
+              <form {...formIme.formProps} id="panel-form" role="tabpanel" aria-labelledby="tab-form" noValidate onSubmit={handleFormSubmit} className="space-y-4">
                 <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
                   <div>
                     <label htmlFor="contact-name" className="block text-sm font-bold text-text-main mb-1.5">
