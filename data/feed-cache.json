@@ -1,6 +1,6 @@
 {
   "syncStatus": "ok",
-  "lastSyncedAt": "2026-12-25T07:42:08.748Z",
+  "lastSyncedAt": "2026-12-26T07:19:16.203Z",
   "blog": [
     {
       "id": "blog:https://blog.david888.com/xiao-xue-zhi-shi-jing-shi-zui-man-cheng-fa-aida-po-ban-shi-ji-ji-xian-shu-xue-jia-beng-kui-hou-de-hui-ji/",
@@ -125,6 +125,18 @@
   ],
   "podcast": [
     {
+      "id": "podcast:https://podcast.david888.com/post/2026-12-26",
+      "source": "podcast",
+      "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
+      "title": "2026-12-26 NixOS 與 Anacron 驚現後門、Coinbase 遭竊八千萬美元",
+      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-26 本期節目探討 NixOS 筆電與經典工具 Anacron 遭植入後門的供應鏈資安危機；Coinbase 八千萬美元竊案凸顯交易所架構風險；生醫團隊揭露 Claude Opus 在 SFT 資料中默認刪減蛋白質序列；另評析 Freenet 1.0、Ruby 4.1、Evenlab 色彩空間與阿里巴巴開源程式碼審查架構。",
+      "url": "https://podcast.david888.com/post/2026-12-26",
+      "publishedAt": "2026-12-26T00:30:48.000Z",
+      "tags": [
+        "podcast"
+      ]
+    },
+    {
       "id": "podcast:https://podcast.david888.com/post/2026-12-25",
       "source": "podcast",
       "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
@@ -228,18 +240,6 @@
       "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-16 今天從資安、密碼學一路聊到 AI 與開源社群的路線衝突。Apple 對 iOS 跨版本零日漏洞沉默五個月，研究員直接公開利用程式；企業網路邊界與 TLS 憑證也面臨 P-384 與零信任重構。數學界則因 Claude 交出逾一千四百萬行混淆 Lean 證明掀起學術與驗證激辯，同時 GPT-6.3 Astra、Haiku 禁用 AI 程式碼，以及端到端 OpenPilot 1.0 也揭示真實工程代價。",
       "url": "https://podcast.david888.com/post/2026-12-16",
       "publishedAt": "2026-12-16T00:30:48.000Z",
-      "tags": [
-        "podcast"
-      ]
-    },
-    {
-      "id": "podcast:https://podcast.david888.com/post/2026-12-15",
-      "source": "podcast",
-      "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
-      "title": "2026-12-15 Antigravity CLI 狂寫 287 GB 燒硬碟、GitHub 贊助再爆拖欠開發者數千美元",
-      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-15 本日焦點從底層 I/O 災難燒到開源金流黑洞。Google Antigravity CLI 出現平方級寫入放大，三小時半狂寫 287 GB 耗損 SSD；DeepSeek 靜默升級 v4.1-Flash 壓低代理延遲，OpenAI 的 Skydive 頁面卻噴出 500 錯誤。社群亦關注 GitHub Sponsors 持續拖欠數千美元、HCP Terraform 遭入侵停擺五天，以及 Dropbear SSH 的私鑰計時側通道漏洞。",
-      "url": "https://podcast.david888.com/post/2026-12-15",
-      "publishedAt": "2026-12-15T00:30:48.000Z",
       "tags": [
         "podcast"
       ]
