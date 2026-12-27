@@ -112,9 +112,9 @@ test('records runtime state for paused and sleeping Hugging Face Spaces', () => 
   assert.equal(links.find((item) => item.title === 'HF: 股神 AI 投資公司')?.runtimeStatus, 'sleeping');
 });
 
-test('links Taiwan Tender to its live GitHub Pages site', () => {
+test('links Taiwan Tender to its live custom domain site', () => {
   const tender = links.find((item) => item.title === '台灣政府標案查詢檢索工具');
-  assert.equal(tender?.url, 'https://tbdavid2019.github.io/taiwan-tender/');
+  assert.equal(tender?.url, 'https://taiwan-tender.david888.com/');
   assert.equal(tender?.repoUrl, 'https://github.com/tbdavid2019/taiwan-tender');
   assert.equal(tender?.hidden, undefined);
 });

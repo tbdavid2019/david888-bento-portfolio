@@ -1,31 +1,31 @@
 {
   "entries": [
     {
-      "title": "tbdavid2019 created a branch",
-      "url": "https://github.com/tbdavid2019/qimen/compare/0000000000...2856755af3",
-      "updated": "2026-12-25 09:47:00 UTC",
-      "summary": "tbdavid2019 created a branch in tbdavid2019/qimen · December 25, 2026 09:47 refs/heads/feat/unslop-ui in tbdavid2019/qimen Updated Dec 25"
+      "title": "tbdavid2019 pushed music-lofi",
+      "url": "https://github.com/tbdavid2019/music-lofi/compare/a56b373f89...db51641b58",
+      "updated": "2026-12-26 10:39:17 UTC",
+      "summary": "fix(ime): guard station search and preset input against CJK IME compo…"
     },
     {
-      "title": "tbdavid2019 created a branch",
-      "url": "https://github.com/tbdavid2019/daily-podcast/compare/0000000000...998de9ef35",
-      "updated": "2026-12-25 09:43:35 UTC",
-      "summary": "tbdavid2019 created a branch in tbdavid2019/daily-podcast · December 25, 2026 09:43 refs/heads/feat/unslop-ui in tbdavid2019/daily-podcast Updated Dec 25"
+      "title": "tbdavid2019 pushed 888box",
+      "url": "https://github.com/tbdavid2019/888box/compare/4d4d1fae14...096f4985a7",
+      "updated": "2026-12-26 14:06:05 UTC",
+      "summary": "fix(ime): upgrade 120ms Safari IME grace and add global form/URL IME …"
     },
     {
-      "title": "tbdavid2019 pushed taiwan-company-network",
-      "url": "https://github.com/tbdavid2019/taiwan-company-network/compare/34cb8a6324...b0b1ebc5aa",
-      "updated": "2026-12-25 09:47:32 UTC",
-      "summary": "ui: replace 9-tile loading skeleton grid with single block ( #1 )"
+      "title": "tbdavid2019 pushed ai-avatar-bot",
+      "url": "https://github.com/tbdavid2019/ai-avatar-bot/compare/e2cd1b930e...883edae915",
+      "updated": "2026-12-26 13:48:28 UTC",
+      "summary": "fix: add 120ms Safari compositionend grace to chat widget input"
     },
     {
-      "title": "tbdavid2019 created a branch",
-      "url": "https://github.com/tbdavid2019/888PassWD/compare/0000000000...0f2017cde6",
-      "updated": "2026-12-25 09:43:39 UTC",
-      "summary": "tbdavid2019 created a branch in tbdavid2019/888PassWD · December 25, 2026 09:43 refs/heads/feat/unslop-ui in tbdavid2019/888PassWD Updated Dec 25"
+      "title": "tbdavid2019 pushed 888a2a",
+      "url": "https://github.com/tbdavid2019/888a2a/compare/bfa806a904...b8bed951cf",
+      "updated": "2026-12-26 13:37:03 UTC",
+      "summary": "fix(ime): add cross-browser IME composition guards to command steer a…"
     }
   ],
-  "lastSyncedAt": "2026-12-26T13:45:22.813Z",
+  "lastSyncedAt": "2026-12-27T06:37:56.064Z",
   "syncStatus": "ok",
   "excludedRepositories": [
     "david888-bento-portfolio"

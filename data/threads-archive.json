@@ -1,8 +1,29 @@
 {
   "sourceUrl": "https://www.threads.com/@david888.chiang",
-  "syncStatus": "stale",
-  "lastSyncedAt": "2026-12-26T07:19:16.203Z",
+  "syncStatus": "ok",
+  "lastSyncedAt": "2026-12-27T06:37:56.064Z",
   "entries": [
+    {
+      "id": "md-7f22fb5724b7",
+      "url": "https://www.threads.com/@david888.chiang",
+      "text": "同意。無聊當有趣的爛遊戲 Translate",
+      "publishedAt": "2026-12-27T06:37:56.064Z",
+      "fetchedAt": "2026-12-27T06:37:56.064Z"
+    },
+    {
+      "id": "md-f6d30b700b24",
+      "url": "https://www.threads.com/@david888.chiang",
+      "text": "少了英文 少了董氏社會 Translate",
+      "publishedAt": "2026-12-27T06:37:56.064Z",
+      "fetchedAt": "2026-12-27T06:37:56.064Z"
+    },
+    {
+      "id": "md-689210f6e724",
+      "url": "https://www.threads.com/@david888.chiang",
+      "text": "每個人都在用 AI 寫軟體，卻沒人在用別人的軟體。生產成本趨近零後，護城河從程式碼轉向真實用戶。你上次用別人的工具是什麼時候？ DAVID888 Daily 12/27 Translate",
+      "publishedAt": "2026-12-27T06:37:56.064Z",
+      "fetchedAt": "2026-12-27T06:37:56.064Z"
+    },
     {
       "id": "DhZXRfxzHS1",
       "url": "https://www.threads.com/@david888.chiang/post/DhZXRfxzHS1",
@@ -261,27 +282,6 @@
       "text": "Rails 的「免登入遠端程式碼執行」警訊，核心在驗證發生前就可能被打到。報導將 Ruby2ßhell 指向 stock Rails；若服務符合受影響條件且暴露在網路上，攻擊者可能不需帳密便執行指令。維運者應核對研究團隊與官方修補資訊、盤點外網服務並盡快處理。這類漏洞提醒維運者把防線前移到請求解析與框架更新。🎧 今日節目：podcast.david888.com/post…",
       "publishedAt": "2026-11-20T07:08:04.498Z",
       "fetchedAt": "2026-11-20T07:08:04.498Z"
-    },
-    {
-      "id": "Df8Ym_1k9U4",
-      "url": "https://www.threads.com/@david888.chiang/post/Df8Ym_1k9U4",
-      "text": "偉大 gg75130",
-      "publishedAt": "2026-11-20T00:37:30.982Z",
-      "fetchedAt": "2026-11-20T00:58:30.982Z"
-    },
-    {
-      "id": "Df8Xz1Sk2Fj",
-      "url": "https://www.threads.com/@david888.chiang/post/Df8Xz1Sk2Fj",
-      "text": "想搞定一個人，最蠢的方法就是送禮討好。 美國那些頂級政客拉攏盟友的方法完全相反：他們專挑關鍵人物，開口拜託對方幫自己一個小忙。 人性就是這樣，為你付出過的人，為了證明自己沒看走眼，反而會像買了你的原始股一樣，死心塌地挺你到底。 對付死對頭更不是撕破臉，而是直接拉到身邊當心腹。 當年雷根把公開痛罵過自己的政敵找來當幕僚長，把對手放在眼皮底下，他的利益就跟你綁死，哪還有力氣在背後開冷槍？ 高手從不把時間花在生氣和討好，他們擅長的是讓別人的自尊心替自己賣命。 你在職場上遇過這種表面客氣、手段卻深不見底的狠角色嗎？👀",
-      "publishedAt": "2026-11-20T00:30:30.982Z",
-      "fetchedAt": "2026-11-20T00:58:30.982Z"
-    },
-    {
-      "id": "Df8X0WIE06o",
-      "url": "https://www.threads.com/@david888.chiang/post/Df8X0WIE06o",
-      "text": "blog.david888.com/wen-m…",
-      "publishedAt": "2026-11-20T00:30:30.982Z",
-      "fetchedAt": "2026-11-20T00:58:30.982Z"
     }
   ]
 }

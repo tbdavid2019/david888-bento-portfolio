@@ -1,20 +1,85 @@
 {
-  "syncStatus": "stale",
-  "lastSyncedAt": "2026-12-26T13:45:22.813Z",
+  "syncStatus": "ok",
+  "lastSyncedAt": "2026-12-27T06:37:56.064Z",
   "feedUrl": "https://david888.com/rss.xml",
   "items": [
     {
-      "id": "github-repo:8882fa",
+      "id": "threads:md-7f22fb5724b7",
+      "source": "threads",
+      "sourceFeedUrl": "https://www.threads.com/@david888.chiang",
+      "title": "同意。無聊當有趣的爛遊戲 Translate",
+      "summary": "同意。無聊當有趣的爛遊戲 Translate",
+      "url": "https://www.threads.com/@david888.chiang",
+      "publishedAt": "2026-12-27T06:37:56.064Z",
+      "tags": [
+        "threads"
+      ]
+    },
+    {
+      "id": "threads:md-f6d30b700b24",
+      "source": "threads",
+      "sourceFeedUrl": "https://www.threads.com/@david888.chiang",
+      "title": "少了英文 少了董氏社會 Translate",
+      "summary": "少了英文 少了董氏社會 Translate",
+      "url": "https://www.threads.com/@david888.chiang",
+      "publishedAt": "2026-12-27T06:37:56.064Z",
+      "tags": [
+        "threads"
+      ]
+    },
+    {
+      "id": "threads:md-689210f6e724",
+      "source": "threads",
+      "sourceFeedUrl": "https://www.threads.com/@david888.chiang",
+      "title": "每個人都在用 AI 寫軟體，卻沒人在用別人的軟體。生產成本趨近零後，護城河從程式碼轉向真實用戶。你上次用別人的工具是什麼時候？ DAVID888 Daily 12/27 Translate",
+      "summary": "每個人都在用 AI 寫軟體，卻沒人在用別人的軟體。生產成本趨近零後，護城河從程式碼轉向真實用戶。你上次用別人的工具是什麼時候？ DAVID888 Daily 12/27 Translate",
+      "url": "https://www.threads.com/@david888.chiang",
+      "publishedAt": "2026-12-27T06:37:56.064Z",
+      "tags": [
+        "threads"
+      ]
+    },
+    {
+      "id": "github-repo:taiwan-company-network",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": true,
+      "title": "taiwan-company-network",
+      "summary": "公司（臺灣）彼此的關係 https://taiwan-company-network.david888.com/ [CSS]",
+      "url": "https://github.com/tbdavid2019/taiwan-company-network",
+      "publishedAt": "2026-12-27T04:30:21.000Z",
+      "tags": [
+        "github",
+        "CSS",
+        "company-network",
+        "open-data",
+        "taiwan"
+      ]
+    },
+    {
+      "id": "github-repo:taiwan-tender",
       "source": "github",
       "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
       "featured": false,
-      "title": "8882fa",
-      "summary": "888 2FA - Two Factor Authenticator using Cloudflare Workers (繁體中文 / 簡體中文 / English) [JavaScript]",
-      "url": "https://github.com/tbdavid2019/8882fa",
-      "publishedAt": "2026-12-26T07:16:06.000Z",
+      "title": "taiwan-tender",
+      "summary": "台灣政府標案查詢檢索與競爭情報工具 https://taiwan-tender.david888.com/ [JavaScript]",
+      "url": "https://github.com/tbdavid2019/taiwan-tender",
+      "publishedAt": "2026-12-27T04:15:13.000Z",
       "tags": [
         "github",
         "JavaScript"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/tou-ding-huo-huo-shan-qie-wu-ji-chang-jie-mi-quan-qiu-zui-gu-li-dao-yu-ju-min-wei-he-fang-qi-lun-dun-fan-hua-shi-si-fan-xiang/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "頭頂活火山且無機場！揭密全球最孤立島嶼：居民為何放棄倫敦繁華誓死返鄉？",
+      "summary": "📌 頭頂活火山且無機場！揭密全球最孤立島嶼：居民為何放棄倫敦繁華誓死返鄉？ ⓵ 【容易懂 Easy Know】 想像一下，如果你住在一座孤零零漂在大西洋中央的火山腳下，全島只有兩百多位居民，大家互相都是親戚。這裡沒有機場，出門去最近的城市搭船單程要花整整六天，而且一年只有不到十班船！雖然頭頂就是活火山，甚至超過四成的居民天生患有氣喘，但大家一起種馬鈴薯、抓龍蝦，土地財產共有、沒有貧富差距與犯罪。就算六十年前火山爆發，全島被迫撤離到繁華的英國本土，大家最後依然集體投票：「我們要回家！」這就是地球上最偏僻、卻最溫暖的人間世外桃源——崔斯坦達庫尼亞島。 ⓶…",
+      "url": "https://blog.david888.com/tou-ding-huo-huo-shan-qie-wu-ji-chang-jie-mi-quan-qiu-zui-gu-li-dao-yu-ju-min-wei-he-fang-qi-lun-dun-fan-hua-shi-si-fan-xiang/",
+      "publishedAt": "2026-12-27T03:22:37.000Z",
+      "tags": [
+        "blog"
       ]
     },
     {
@@ -25,22 +90,10 @@
       "title": "twcompany-actions-probe",
       "summary": "Automated open Taiwan company & tax registry warehouse (3-digit tax-ID shards synced from OpenFun twcompany S3 + MOF BGMOPEN1 + GCIS open A…",
       "url": "https://github.com/tbdavid2019/twcompany-actions-probe",
-      "publishedAt": "2026-12-26T03:20:39.000Z",
+      "publishedAt": "2026-12-27T02:48:48.000Z",
       "tags": [
         "github",
         "Python"
-      ]
-    },
-    {
-      "id": "threads:DhZXRfxzHS1",
-      "source": "threads",
-      "sourceFeedUrl": "https://www.threads.com/@david888.chiang",
-      "title": "NixOS 筆電被植入偽裝更新服務的後門，宣告式不可變擋不住使用者目錄的常駐跳板。 DAVID888 Daily 12/26 單點故事，完整版在 podcast.david888.com Trans…",
-      "summary": "NixOS 筆電被植入偽裝更新服務的後門，宣告式不可變擋不住使用者目錄的常駐跳板。 DAVID888 Daily 12/26 單點故事，完整版在 podcast.david888.com Translate Sorry, we're having trouble playing this video. Learn more",
-      "url": "https://www.threads.com/@david888.chiang/post/DhZXRfxzHS1",
-      "publishedAt": "2026-12-26T03:19:16.203Z",
-      "tags": [
-        "threads"
       ]
     },
     {
@@ -51,194 +104,58 @@
       "title": "tw_road_fix_map",
       "summary": "台灣施工地圖 [JavaScript]",
       "url": "https://github.com/tbdavid2019/tw_road_fix_map",
-      "publishedAt": "2026-12-26T02:44:29.000Z",
+      "publishedAt": "2026-12-27T02:09:31.000Z",
       "tags": [
         "github",
         "JavaScript"
       ]
     },
     {
-      "id": "github-repo:pcc-actions-probe",
-      "source": "github",
-      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
-      "featured": false,
-      "title": "pcc-actions-probe",
-      "summary": "Feasibility probe for running Taiwan PCC procurement scraper & upstream parser on GitHub Actions [PHP]",
-      "url": "https://github.com/tbdavid2019/pcc-actions-probe",
-      "publishedAt": "2026-12-26T02:02:06.000Z",
+      "id": "blog:https://blog.david888.com/zhui-ji-ji-di-ku-ao-31tian-kao-shi-ren-cun-huo-jie-kai-bei-ji-shi-ren-mo-du-shi-chuan-shuo-bei-hou-de-ying-xiong-bei-ge/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "墜機極地苦熬31天靠食人存活？揭開北極食人魔都市傳說背後的英雄悲歌",
+      "summary": "📌 墜機極地苦熬31天靠食人存活？揭開北極食人魔都市傳說背後的英雄悲歌 ⓵ 【容易懂 Easy Know】 想像一下，你和同伴在零下四十度的北極冰原墜機，四周只有狂風暴風雪，而且你摔斷了腿動彈不得。這時，一位肚子正劇烈絞痛的 14 歲少年，忍著闌尾炎的痛苦生火、搭帳棚，甚至挖出雪地裡的樹皮和苔蘚餵你吃，苦苦支撐了二十多天。當食物全部耗盡時，為了活命只能面臨挑戰道德極限的殘酷抉擇。少年因信仰堅持不肯吃人肉而活活餓死，重傷的飛行員則靠著死者遺體熬過 31 天獲救。這個故事看似驚悚，背後其實是一場捨己救人的感人悲劇。 ⓶ 【總結 Overall Summa…",
+      "url": "https://blog.david888.com/zhui-ji-ji-di-ku-ao-31tian-kao-shi-ren-cun-huo-jie-kai-bei-ji-shi-ren-mo-du-shi-chuan-shuo-bei-hou-de-ying-xiong-bei-ge/",
+      "publishedAt": "2026-12-27T00:53:57.000Z",
       "tags": [
-        "github",
-        "PHP"
+        "blog"
       ]
     },
     {
-      "id": "podcast:https://podcast.david888.com/post/2026-12-26",
+      "id": "podcast:https://podcast.david888.com/post/2026-12-27",
       "source": "podcast",
       "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
-      "title": "2026-12-26 NixOS 與 Anacron 驚現後門、Coinbase 遭竊八千萬美元",
-      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-26 本期節目探討 NixOS 筆電與經典工具 Anacron 遭植入後門的供應鏈資安危機；Coinbase 八千萬美元竊案凸顯交易所架構風險；生醫團隊揭露 Claude Opus 在 SFT 資料中默認刪減蛋白質序列；另評析 Freenet 1.0、Ruby 4.1、Evenlab 色彩空間與阿里巴巴開源程式碼審查架構。",
-      "url": "https://podcast.david888.com/post/2026-12-26",
-      "publishedAt": "2026-12-26T00:30:48.000Z",
+      "title": "2026-12-27 模型暗黑吸引子現形、Proxmox VE 驚爆主機提權漏洞",
+      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-27 今日科技焦點：LLM 自由對話陷入暗黑吸引子狂熱、Proxmox VE 出現 CVSS 9.9 容器逃逸主機漏洞。開源端側模型距離前沿只剩 11 個月，但生物學卻給盲目堆算力的信徒上了一堂苦澀的現實課。同時關注美喬治亞州居民因資料中心遭徵地、鈮磷化合物晶片導線超越銅線、Firefox 實裝 Happy Eyeballs v3，以及抗輻射重金屬排毒藥丸首度人體試驗。",
+      "url": "https://podcast.david888.com/post/2026-12-27",
+      "publishedAt": "2026-12-27T00:30:48.000Z",
       "tags": [
         "podcast"
       ]
     },
     {
-      "id": "github-repo:stock-index-api",
-      "source": "github",
-      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
-      "featured": false,
-      "title": "stock-index-api",
-      "summary": "股票指數的成分股 . 0050 SP500 等. 自動更新 [Python] ★2",
-      "url": "https://github.com/tbdavid2019/stock-index-api",
-      "publishedAt": "2026-12-26T00:19:57.000Z",
+      "id": "blog:https://blog.david888.com/ke-yi-yin-shen-que-wang-guan-ji-wei-deng-ma-hang-mh370wei-xing-bai-dian-yin-bao-shen-hai-sou-suo-da-dui-du/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "刻意隱身卻忘關機尾燈？馬航MH370衛星白點引爆深海搜索大對賭",
+      "summary": "📌 刻意隱身卻忘關機尾燈？馬航MH370衛星白點引爆深海搜索大對賭 ⓵ 【容易懂 Easy Know】 想像一下，夜裡有個人想在黑暗的操場上躲起來，他關掉了身上所有的手電筒與手機，卻忘了自己背包後面還開著一顆小反光燈！失蹤十多年的馬航 MH370 客機，當年關閉了所有通訊設備，但科學家最近用全新演算法重新檢查舊氣象衛星照片時，竟在漆黑大海上找到一顆微弱的光點。原來波音客機尾翼上的標誌燈是手動開關，飛行員很可能漏關了！這顆光點為解開世紀飛安懸案帶來了全新曙光。 ⓶ 【總結 Overall Summary】 2014 年 3 月 8 日失聯的馬航 MH3…",
+      "url": "https://blog.david888.com/ke-yi-yin-shen-que-wang-guan-ji-wei-deng-ma-hang-mh370wei-xing-bai-dian-yin-bao-shen-hai-sou-suo-da-dui-du/",
+      "publishedAt": "2026-12-26T23:58:15.000Z",
       "tags": [
-        "github",
-        "Python"
+        "blog"
       ]
     },
     {
-      "id": "threads:DhZDASSMGok",
-      "source": "threads",
-      "sourceFeedUrl": "https://www.threads.com/@david888.chiang",
-      "title": "Stream My Drone 把手機變成邊緣路由器，大疆無人機即時空拍直接串流。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Trans…",
-      "summary": "Stream My Drone 把手機變成邊緣路由器，大疆無人機即時空拍直接串流。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we're having trouble playing this video. Learn more",
-      "url": "https://www.threads.com/@david888.chiang/post/DhZDASSMGok",
-      "publishedAt": "2026-12-26T00:19:16.203Z",
+      "id": "blog:https://blog.david888.com/liang-zi-jiu-chan-bu-shi-jue-dui-shun-shi-zui-xin-yan-jiu-jie-kai-wei-guan-232-a-miao-jing-ren-shi-jian-chai/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "量子糾纏不是絕對瞬時？最新研究揭開微觀 232 阿秒驚人時間差",
+      "summary": "📌 量子糾纏不是絕對瞬時？最新研究揭開微觀 232 阿秒驚人時間差 ⓵ 【容易懂 Easy Know】 想像你跟住在遠方的雙胞胎朋友有神奇的「心靈感應」：只要你拍手，他就會同時跟著舉手。大家都以為這種反應是「零秒同步、絕對瞬時」發生的。 但最近科學家用全世界最極致的碼錶觀察發現，這種感應並不是真的「完全同時」！從第一個粒子動作到另一個粒子產生反應，中間其實悄悄過了「232 阿秒」。一阿秒只有一秒的一百億億分之一，短到連光都走不到一根頭髮的寬度。雖然在人類看來就像同時發生，但在微觀世界裡，量子糾纏原來也有著極其微小、快到不可思議的「時間差」！ ⓶ 【總…",
+      "url": "https://blog.david888.com/liang-zi-jiu-chan-bu-shi-jue-dui-shun-shi-zui-xin-yan-jiu-jie-kai-wei-guan-232-a-miao-jing-ren-shi-jian-chai/",
+      "publishedAt": "2026-12-26T23:36:40.000Z",
       "tags": [
-        "threads"
-      ]
-    },
-    {
-      "id": "threads:DhZCf2HscQa",
-      "source": "threads",
-      "sourceFeedUrl": "https://www.threads.com/@david888.chiang",
-      "title": "輝達在 GitHub 開源 NOCA，讓 LLM 操作作業系統，工業級架構怎麼擋提示詞注入？ DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com…",
-      "summary": "輝達在 GitHub 開源 NOCA，讓 LLM 操作作業系統，工業級架構怎麼擋提示詞注入？ DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we're having trouble playing this video. Learn more",
-      "url": "https://www.threads.com/@david888.chiang/post/DhZCf2HscQa",
-      "publishedAt": "2026-12-26T00:19:16.203Z",
-      "tags": [
-        "threads"
-      ]
-    },
-    {
-      "id": "threads:DhZBd63svw1",
-      "source": "threads",
-      "sourceFeedUrl": "https://www.threads.com/@david888.chiang",
-      "title": "1996 年 PalmPilot 為什麼那麼順？單任務、扁平記憶體，沒有現代作業系統的防禦包袱。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.co…",
-      "summary": "1996 年 PalmPilot 為什麼那麼順？單任務、扁平記憶體，沒有現代作業系統的防禦包袱。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we're having trouble playing this video. Learn more",
-      "url": "https://www.threads.com/@david888.chiang/post/DhZBd63svw1",
-      "publishedAt": "2026-12-26T00:19:16.203Z",
-      "tags": [
-        "threads"
-      ]
-    },
-    {
-      "id": "threads:DhZAWRXsaRo",
-      "source": "threads",
-      "sourceFeedUrl": "https://www.threads.com/@david888.chiang",
-      "title": "聖母大學新型生物感測器，只要 10 微升血漿，一小時內檢測外泌體。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sor…",
-      "summary": "聖母大學新型生物感測器，只要 10 微升血漿，一小時內檢測外泌體。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we're having trouble playing this video. Learn more",
-      "url": "https://www.threads.com/@david888.chiang/post/DhZAWRXsaRo",
-      "publishedAt": "2026-12-26T00:19:16.203Z",
-      "tags": [
-        "threads"
-      ]
-    },
-    {
-      "id": "threads:DhY_IL1MqDt",
-      "source": "threads",
-      "sourceFeedUrl": "https://www.threads.com/@david888.chiang",
-      "title": "OpenAI 在 Codex 推出原生音訊版權封鎖，商業法務凌駕工程價值，引爆開發者社群開源逆襲。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.c…",
-      "summary": "OpenAI 在 Codex 推出原生音訊版權封鎖，商業法務凌駕工程價值，引爆開發者社群開源逆襲。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we're having trouble playing this video. Learn more",
-      "url": "https://www.threads.com/@david888.chiang/post/DhY_IL1MqDt",
-      "publishedAt": "2026-12-26T00:19:16.203Z",
-      "tags": [
-        "threads"
-      ]
-    },
-    {
-      "id": "threads:DhY-3rJsP0y",
-      "source": "threads",
-      "sourceFeedUrl": "https://www.threads.com/@david888.chiang",
-      "title": "開發者把 1984 年西柏林圍牆 5.3 公里線上重建，但程式化生成抹掉了歷史塗鴉的粗糙質感。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com…",
-      "summary": "開發者把 1984 年西柏林圍牆 5.3 公里線上重建，但程式化生成抹掉了歷史塗鴉的粗糙質感。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we're having trouble playing this video. Learn more",
-      "url": "https://www.threads.com/@david888.chiang/post/DhY-3rJsP0y",
-      "publishedAt": "2026-12-26T00:19:16.203Z",
-      "tags": [
-        "threads"
-      ]
-    },
-    {
-      "id": "threads:DhY-Y7ks_Bt",
-      "source": "threads",
-      "sourceFeedUrl": "https://www.threads.com/@david888.chiang",
-      "title": "荷蘭法院勒令 Meta 停止銷售雷朋智慧眼鏡，GDPR 對公共場域持續採集零容忍。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Trans…",
-      "summary": "荷蘭法院勒令 Meta 停止銷售雷朋智慧眼鏡，GDPR 對公共場域持續採集零容忍。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we're having trouble playing this video. Learn more",
-      "url": "https://www.threads.com/@david888.chiang/post/DhY-Y7ks_Bt",
-      "publishedAt": "2026-12-26T00:19:16.203Z",
-      "tags": [
-        "threads"
-      ]
-    },
-    {
-      "id": "threads:DhY99PSk77c",
-      "source": "threads",
-      "sourceFeedUrl": "https://www.threads.com/@david888.chiang",
-      "title": "Fun elsonwei1439 哥布林",
-      "summary": "Fun elsonwei1439 哥布林",
-      "url": "https://www.threads.com/@david888.chiang/post/DhY99PSk77c",
-      "publishedAt": "2026-12-26T00:19:16.203Z",
-      "tags": [
-        "threads"
-      ]
-    },
-    {
-      "id": "threads:DhY9FNwzxOw",
-      "source": "threads",
-      "sourceFeedUrl": "https://www.threads.com/@david888.chiang",
-      "title": "Shellvetica 把整個 Unix 終端塞進字型裡，用 OpenType calt 串接 14,000 條規則，荒謬的邊緣運算。 DAVID888 Daily 12/25 單點故事，完整版在…",
-      "summary": "Shellvetica 把整個 Unix 終端塞進字型裡，用 OpenType calt 串接 14,000 條規則，荒謬的邊緣運算。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we're having trouble playing this video. Learn more",
-      "url": "https://www.threads.com/@david888.chiang/post/DhY9FNwzxOw",
-      "publishedAt": "2026-12-26T00:19:16.203Z",
-      "tags": [
-        "threads"
-      ]
-    },
-    {
-      "id": "threads:DhY8pMTT0t_",
-      "source": "threads",
-      "sourceFeedUrl": "https://www.threads.com/@david888.chiang",
-      "title": "社群讓原生 macOS 跑上 Arm，連 Apple 核心寫死的 64 核心上限都修補掉，硬核浪漫。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.…",
-      "summary": "社群讓原生 macOS 跑上 Arm，連 Apple 核心寫死的 64 核心上限都修補掉，硬核浪漫。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we're having trouble playing this video. Learn more",
-      "url": "https://www.threads.com/@david888.chiang/post/DhY8pMTT0t_",
-      "publishedAt": "2026-12-26T00:19:16.203Z",
-      "tags": [
-        "threads"
-      ]
-    },
-    {
-      "id": "threads:DhY8U6gTTZl",
-      "source": "threads",
-      "sourceFeedUrl": "https://www.threads.com/@david888.chiang",
-      "title": "Neutrino-2 把 26.4B 參數模型用次 2 位元量化壓到 4.8GB，推論極限的工程藝術。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888…",
-      "summary": "Neutrino-2 把 26.4B 參數模型用次 2 位元量化壓到 4.8GB，推論極限的工程藝術。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we're having trouble playing this video. Learn more",
-      "url": "https://www.threads.com/@david888.chiang/post/DhY8U6gTTZl",
-      "publishedAt": "2026-12-26T00:19:16.203Z",
-      "tags": [
-        "threads"
-      ]
-    },
-    {
-      "id": "threads:DhY6JZFzZD7",
-      "source": "threads",
-      "sourceFeedUrl": "https://www.threads.com/@david888.chiang",
-      "title": "黃仁勳宣布輝達轉型為前沿 AI 模型公司，晶片改成「只租不賣」？ DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorr…",
-      "summary": "黃仁勳宣布輝達轉型為前沿 AI 模型公司，晶片改成「只租不賣」？ DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we're having trouble playing this video. Learn more",
-      "url": "https://www.threads.com/@david888.chiang/post/DhY6JZFzZD7",
-      "publishedAt": "2026-12-25T23:19:16.203Z",
-      "tags": [
-        "threads"
+        "blog"
       ]
     },
     {
@@ -249,10 +166,113 @@
       "title": "tbdavid2019",
       "summary": "myself [JavaScript]",
       "url": "https://github.com/tbdavid2019/tbdavid2019",
-      "publishedAt": "2026-12-25T23:12:56.000Z",
+      "publishedAt": "2026-12-26T22:26:53.000Z",
       "tags": [
         "github",
         "JavaScript"
+      ]
+    },
+    {
+      "id": "github-repo:github-status",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": true,
+      "title": "github-status",
+      "summary": "不用架 server、不會破圖的 GitHub 統計卡：GitHub Actions 每日靜態生成，Fork 就能用 [JavaScript]",
+      "url": "https://github.com/tbdavid2019/github-status",
+      "publishedAt": "2026-12-26T22:01:35.000Z",
+      "tags": [
+        "github",
+        "JavaScript",
+        "github-actions",
+        "github-profile",
+        "github-stats"
+      ]
+    },
+    {
+      "id": "github-repo:qr-checkin-staff-pwa",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": false,
+      "title": "qr-checkin-staff-pwa",
+      "summary": "跟 qr-checkin-system 配合的員工端掃碼功能PWA [JavaScript]",
+      "url": "https://github.com/tbdavid2019/qr-checkin-staff-pwa",
+      "publishedAt": "2026-12-26T14:06:10.000Z",
+      "tags": [
+        "github",
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "github-activity:https://github.com/tbdavid2019/888box/compare/4d4d1fae14...096f4985a7",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "title": "tbdavid2019 pushed 888box",
+      "summary": "fix(ime): upgrade 120ms Safari IME grace and add global form/URL IME …",
+      "url": "https://github.com/tbdavid2019/888box/compare/4d4d1fae14...096f4985a7",
+      "publishedAt": "2026-12-26T14:06:05.000Z",
+      "tags": [
+        "github",
+        "activity"
+      ]
+    },
+    {
+      "id": "github-repo:888box",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": false,
+      "title": "888box",
+      "summary": "圖床和影片床－https://box.david888.com [PHP]",
+      "url": "https://github.com/tbdavid2019/888box",
+      "publishedAt": "2026-12-26T14:06:05.000Z",
+      "tags": [
+        "github",
+        "PHP",
+        "box",
+        "drive",
+        "dropbox"
+      ]
+    },
+    {
+      "id": "github-repo:dailyweeklyReport",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": false,
+      "title": "dailyweeklyReport",
+      "summary": "The company's daily/weekly report reporting system is hosted on Cloudflare Worker. 架設在cloudflare worker的公司日報/週報回報系統 [TypeScript]",
+      "url": "https://github.com/tbdavid2019/dailyweeklyReport",
+      "publishedAt": "2026-12-26T14:05:48.000Z",
+      "tags": [
+        "github",
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "github-repo:rag-chat-2024",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": false,
+      "title": "rag-chat-2024",
+      "summary": "把一個folder內的所有pdf 做embedding 和 reranker, 透過 LLM Chat(gradio UI) 回覆答案 chroma [Python]",
+      "url": "https://github.com/tbdavid2019/rag-chat-2024",
+      "publishedAt": "2026-12-26T14:04:37.000Z",
+      "tags": [
+        "github",
+        "Python"
+      ]
+    },
+    {
+      "id": "github-repo:webtts-ai-girlfriend",
+      "source": "github",
+      "sourceFeedUrl": "https://github.com/tbdavid2019.atom",
+      "featured": false,
+      "title": "webtts-ai-girlfriend",
+      "summary": "實驗tts 和 langchain 的 ai伴侶 [Python]",
+      "url": "https://github.com/tbdavid2019/webtts-ai-girlfriend",
+      "publishedAt": "2026-12-26T14:04:35.000Z",
+      "tags": [
+        "github",
+        "Python"
       ]
     }
   ]

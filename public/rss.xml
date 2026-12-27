@@ -6,164 +6,108 @@
     <atom:link href="https://david888.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Unified feed of David Chiang blog articles, podcast episodes, GitHub repositories, and original Threads notes.</description>
     <language>zh-Hant</language>
-    <lastBuildDate>Sat, 26 Dec 2026 13:45:22 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:37:56 GMT</lastBuildDate>
     <item>
-      <title>8882fa</title>
-      <link>https://github.com/tbdavid2019/8882fa</link>
-      <guid isPermaLink="false">github-repo:8882fa</guid>
-      <pubDate>Sat, 26 Dec 2026 07:16:06 GMT</pubDate>
+      <title>同意。無聊當有趣的爛遊戲 Translate</title>
+      <link>https://www.threads.com/@david888.chiang</link>
+      <guid isPermaLink="false">threads:md-7f22fb5724b7</guid>
+      <pubDate>Sun, 27 Dec 2026 06:37:56 GMT</pubDate>
+      <category>threads</category>
+      <description>同意。無聊當有趣的爛遊戲 Translate</description>
+    </item>
+    <item>
+      <title>少了英文 少了董氏社會 Translate</title>
+      <link>https://www.threads.com/@david888.chiang</link>
+      <guid isPermaLink="false">threads:md-f6d30b700b24</guid>
+      <pubDate>Sun, 27 Dec 2026 06:37:56 GMT</pubDate>
+      <category>threads</category>
+      <description>少了英文 少了董氏社會 Translate</description>
+    </item>
+    <item>
+      <title>每個人都在用 AI 寫軟體，卻沒人在用別人的軟體。生產成本趨近零後，護城河從程式碼轉向真實用戶。你上次用別人的工具是什麼時候？ DAVID888 Daily 12/27 Translate</title>
+      <link>https://www.threads.com/@david888.chiang</link>
+      <guid isPermaLink="false">threads:md-689210f6e724</guid>
+      <pubDate>Sun, 27 Dec 2026 06:37:56 GMT</pubDate>
+      <category>threads</category>
+      <description>每個人都在用 AI 寫軟體，卻沒人在用別人的軟體。生產成本趨近零後，護城河從程式碼轉向真實用戶。你上次用別人的工具是什麼時候？ DAVID888 Daily 12/27 Translate</description>
+    </item>
+    <item>
+      <title>taiwan-company-network</title>
+      <link>https://github.com/tbdavid2019/taiwan-company-network</link>
+      <guid isPermaLink="false">github-repo:taiwan-company-network</guid>
+      <pubDate>Sun, 27 Dec 2026 04:30:21 GMT</pubDate>
       <category>github</category>
-      <description>888 2FA - Two Factor Authenticator using Cloudflare Workers (繁體中文 / 簡體中文 / English) [JavaScript]</description>
+      <description>公司（臺灣）彼此的關係 https://taiwan-company-network.david888.com/ [CSS]</description>
+    </item>
+    <item>
+      <title>taiwan-tender</title>
+      <link>https://github.com/tbdavid2019/taiwan-tender</link>
+      <guid isPermaLink="false">github-repo:taiwan-tender</guid>
+      <pubDate>Sun, 27 Dec 2026 04:15:13 GMT</pubDate>
+      <category>github</category>
+      <description>台灣政府標案查詢檢索與競爭情報工具 https://taiwan-tender.david888.com/ [JavaScript]</description>
+    </item>
+    <item>
+      <title>頭頂活火山且無機場！揭密全球最孤立島嶼：居民為何放棄倫敦繁華誓死返鄉？</title>
+      <link>https://blog.david888.com/tou-ding-huo-huo-shan-qie-wu-ji-chang-jie-mi-quan-qiu-zui-gu-li-dao-yu-ju-min-wei-he-fang-qi-lun-dun-fan-hua-shi-si-fan-xiang/</link>
+      <guid isPermaLink="false">blog:https://blog.david888.com/tou-ding-huo-huo-shan-qie-wu-ji-chang-jie-mi-quan-qiu-zui-gu-li-dao-yu-ju-min-wei-he-fang-qi-lun-dun-fan-hua-shi-si-fan-xiang/</guid>
+      <pubDate>Sun, 27 Dec 2026 03:22:37 GMT</pubDate>
+      <category>blog</category>
+      <description>📌 頭頂活火山且無機場！揭密全球最孤立島嶼：居民為何放棄倫敦繁華誓死返鄉？ ⓵ 【容易懂 Easy Know】 想像一下，如果你住在一座孤零零漂在大西洋中央的火山腳下，全島只有兩百多位居民，大家互相都是親戚。這裡沒有機場，出門去最近的城市搭船單程要花整整六天，而且一年只有不到十班船！雖然頭頂就是活火山，甚至超過四成的居民天生患有氣喘，但大家一起種馬鈴薯、抓龍蝦，土地財產共有、沒有貧富差距與犯罪。就算六十年前火山爆發，全島被迫撤離到繁華的英國本土，大家最後依然集體投票：「我們要回家！」這就是地球上最偏僻、卻最溫暖的人間世外桃源——崔斯坦達庫尼亞島。 ⓶…</description>
     </item>
     <item>
       <title>twcompany-actions-probe</title>
       <link>https://github.com/tbdavid2019/twcompany-actions-probe</link>
       <guid isPermaLink="false">github-repo:twcompany-actions-probe</guid>
-      <pubDate>Sat, 26 Dec 2026 03:20:39 GMT</pubDate>
+      <pubDate>Sun, 27 Dec 2026 02:48:48 GMT</pubDate>
       <category>github</category>
       <description>Automated open Taiwan company &amp; tax registry warehouse (3-digit tax-ID shards synced from OpenFun twcompany S3 + MOF BGMOPEN1 + GCIS open A…</description>
-    </item>
-    <item>
-      <title>NixOS 筆電被植入偽裝更新服務的後門，宣告式不可變擋不住使用者目錄的常駐跳板。 DAVID888 Daily 12/26 單點故事，完整版在 podcast.david888.com Trans…</title>
-      <link>https://www.threads.com/@david888.chiang/post/DhZXRfxzHS1</link>
-      <guid isPermaLink="false">threads:DhZXRfxzHS1</guid>
-      <pubDate>Sat, 26 Dec 2026 03:19:16 GMT</pubDate>
-      <category>threads</category>
-      <description>NixOS 筆電被植入偽裝更新服務的後門，宣告式不可變擋不住使用者目錄的常駐跳板。 DAVID888 Daily 12/26 單點故事，完整版在 podcast.david888.com Translate Sorry, we&apos;re having trouble playing this video. Learn more</description>
     </item>
     <item>
       <title>tw_road_fix_map</title>
       <link>https://github.com/tbdavid2019/tw_road_fix_map</link>
       <guid isPermaLink="false">github-repo:tw_road_fix_map</guid>
-      <pubDate>Sat, 26 Dec 2026 02:44:29 GMT</pubDate>
+      <pubDate>Sun, 27 Dec 2026 02:09:31 GMT</pubDate>
       <category>github</category>
       <description>台灣施工地圖 [JavaScript]</description>
     </item>
     <item>
-      <title>pcc-actions-probe</title>
-      <link>https://github.com/tbdavid2019/pcc-actions-probe</link>
-      <guid isPermaLink="false">github-repo:pcc-actions-probe</guid>
-      <pubDate>Sat, 26 Dec 2026 02:02:06 GMT</pubDate>
-      <category>github</category>
-      <description>Feasibility probe for running Taiwan PCC procurement scraper &amp; upstream parser on GitHub Actions [PHP]</description>
+      <title>墜機極地苦熬31天靠食人存活？揭開北極食人魔都市傳說背後的英雄悲歌</title>
+      <link>https://blog.david888.com/zhui-ji-ji-di-ku-ao-31tian-kao-shi-ren-cun-huo-jie-kai-bei-ji-shi-ren-mo-du-shi-chuan-shuo-bei-hou-de-ying-xiong-bei-ge/</link>
+      <guid isPermaLink="false">blog:https://blog.david888.com/zhui-ji-ji-di-ku-ao-31tian-kao-shi-ren-cun-huo-jie-kai-bei-ji-shi-ren-mo-du-shi-chuan-shuo-bei-hou-de-ying-xiong-bei-ge/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:53:57 GMT</pubDate>
+      <category>blog</category>
+      <description>📌 墜機極地苦熬31天靠食人存活？揭開北極食人魔都市傳說背後的英雄悲歌 ⓵ 【容易懂 Easy Know】 想像一下，你和同伴在零下四十度的北極冰原墜機，四周只有狂風暴風雪，而且你摔斷了腿動彈不得。這時，一位肚子正劇烈絞痛的 14 歲少年，忍著闌尾炎的痛苦生火、搭帳棚，甚至挖出雪地裡的樹皮和苔蘚餵你吃，苦苦支撐了二十多天。當食物全部耗盡時，為了活命只能面臨挑戰道德極限的殘酷抉擇。少年因信仰堅持不肯吃人肉而活活餓死，重傷的飛行員則靠著死者遺體熬過 31 天獲救。這個故事看似驚悚，背後其實是一場捨己救人的感人悲劇。 ⓶ 【總結 Overall Summa…</description>
     </item>
     <item>
-      <title>2026-12-26 NixOS 與 Anacron 驚現後門、Coinbase 遭竊八千萬美元</title>
-      <link>https://podcast.david888.com/post/2026-12-26</link>
-      <guid isPermaLink="false">podcast:https://podcast.david888.com/post/2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 00:30:48 GMT</pubDate>
+      <title>2026-12-27 模型暗黑吸引子現形、Proxmox VE 驚爆主機提權漏洞</title>
+      <link>https://podcast.david888.com/post/2026-12-27</link>
+      <guid isPermaLink="false">podcast:https://podcast.david888.com/post/2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:30:48 GMT</pubDate>
       <category>podcast</category>
-      <description>詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-26 本期節目探討 NixOS 筆電與經典工具 Anacron 遭植入後門的供應鏈資安危機；Coinbase 八千萬美元竊案凸顯交易所架構風險；生醫團隊揭露 Claude Opus 在 SFT 資料中默認刪減蛋白質序列；另評析 Freenet 1.0、Ruby 4.1、Evenlab 色彩空間與阿里巴巴開源程式碼審查架構。</description>
+      <description>詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-27 今日科技焦點：LLM 自由對話陷入暗黑吸引子狂熱、Proxmox VE 出現 CVSS 9.9 容器逃逸主機漏洞。開源端側模型距離前沿只剩 11 個月，但生物學卻給盲目堆算力的信徒上了一堂苦澀的現實課。同時關注美喬治亞州居民因資料中心遭徵地、鈮磷化合物晶片導線超越銅線、Firefox 實裝 Happy Eyeballs v3，以及抗輻射重金屬排毒藥丸首度人體試驗。</description>
     </item>
     <item>
-      <title>stock-index-api</title>
-      <link>https://github.com/tbdavid2019/stock-index-api</link>
-      <guid isPermaLink="false">github-repo:stock-index-api</guid>
-      <pubDate>Sat, 26 Dec 2026 00:19:57 GMT</pubDate>
-      <category>github</category>
-      <description>股票指數的成分股 . 0050 SP500 等. 自動更新 [Python] ★2</description>
+      <title>刻意隱身卻忘關機尾燈？馬航MH370衛星白點引爆深海搜索大對賭</title>
+      <link>https://blog.david888.com/ke-yi-yin-shen-que-wang-guan-ji-wei-deng-ma-hang-mh370wei-xing-bai-dian-yin-bao-shen-hai-sou-suo-da-dui-du/</link>
+      <guid isPermaLink="false">blog:https://blog.david888.com/ke-yi-yin-shen-que-wang-guan-ji-wei-deng-ma-hang-mh370wei-xing-bai-dian-yin-bao-shen-hai-sou-suo-da-dui-du/</guid>
+      <pubDate>Sat, 26 Dec 2026 23:58:15 GMT</pubDate>
+      <category>blog</category>
+      <description>📌 刻意隱身卻忘關機尾燈？馬航MH370衛星白點引爆深海搜索大對賭 ⓵ 【容易懂 Easy Know】 想像一下，夜裡有個人想在黑暗的操場上躲起來，他關掉了身上所有的手電筒與手機，卻忘了自己背包後面還開著一顆小反光燈！失蹤十多年的馬航 MH370 客機，當年關閉了所有通訊設備，但科學家最近用全新演算法重新檢查舊氣象衛星照片時，竟在漆黑大海上找到一顆微弱的光點。原來波音客機尾翼上的標誌燈是手動開關，飛行員很可能漏關了！這顆光點為解開世紀飛安懸案帶來了全新曙光。 ⓶ 【總結 Overall Summary】 2014 年 3 月 8 日失聯的馬航 MH3…</description>
     </item>
     <item>
-      <title>Stream My Drone 把手機變成邊緣路由器，大疆無人機即時空拍直接串流。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Trans…</title>
-      <link>https://www.threads.com/@david888.chiang/post/DhZDASSMGok</link>
-      <guid isPermaLink="false">threads:DhZDASSMGok</guid>
-      <pubDate>Sat, 26 Dec 2026 00:19:16 GMT</pubDate>
-      <category>threads</category>
-      <description>Stream My Drone 把手機變成邊緣路由器，大疆無人機即時空拍直接串流。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we&apos;re having trouble playing this video. Learn more</description>
-    </item>
-    <item>
-      <title>輝達在 GitHub 開源 NOCA，讓 LLM 操作作業系統，工業級架構怎麼擋提示詞注入？ DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com…</title>
-      <link>https://www.threads.com/@david888.chiang/post/DhZCf2HscQa</link>
-      <guid isPermaLink="false">threads:DhZCf2HscQa</guid>
-      <pubDate>Sat, 26 Dec 2026 00:19:16 GMT</pubDate>
-      <category>threads</category>
-      <description>輝達在 GitHub 開源 NOCA，讓 LLM 操作作業系統，工業級架構怎麼擋提示詞注入？ DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we&apos;re having trouble playing this video. Learn more</description>
-    </item>
-    <item>
-      <title>1996 年 PalmPilot 為什麼那麼順？單任務、扁平記憶體，沒有現代作業系統的防禦包袱。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.co…</title>
-      <link>https://www.threads.com/@david888.chiang/post/DhZBd63svw1</link>
-      <guid isPermaLink="false">threads:DhZBd63svw1</guid>
-      <pubDate>Sat, 26 Dec 2026 00:19:16 GMT</pubDate>
-      <category>threads</category>
-      <description>1996 年 PalmPilot 為什麼那麼順？單任務、扁平記憶體，沒有現代作業系統的防禦包袱。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we&apos;re having trouble playing this video. Learn more</description>
-    </item>
-    <item>
-      <title>聖母大學新型生物感測器，只要 10 微升血漿，一小時內檢測外泌體。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sor…</title>
-      <link>https://www.threads.com/@david888.chiang/post/DhZAWRXsaRo</link>
-      <guid isPermaLink="false">threads:DhZAWRXsaRo</guid>
-      <pubDate>Sat, 26 Dec 2026 00:19:16 GMT</pubDate>
-      <category>threads</category>
-      <description>聖母大學新型生物感測器，只要 10 微升血漿，一小時內檢測外泌體。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we&apos;re having trouble playing this video. Learn more</description>
-    </item>
-    <item>
-      <title>OpenAI 在 Codex 推出原生音訊版權封鎖，商業法務凌駕工程價值，引爆開發者社群開源逆襲。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.c…</title>
-      <link>https://www.threads.com/@david888.chiang/post/DhY_IL1MqDt</link>
-      <guid isPermaLink="false">threads:DhY_IL1MqDt</guid>
-      <pubDate>Sat, 26 Dec 2026 00:19:16 GMT</pubDate>
-      <category>threads</category>
-      <description>OpenAI 在 Codex 推出原生音訊版權封鎖，商業法務凌駕工程價值，引爆開發者社群開源逆襲。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we&apos;re having trouble playing this video. Learn more</description>
-    </item>
-    <item>
-      <title>開發者把 1984 年西柏林圍牆 5.3 公里線上重建，但程式化生成抹掉了歷史塗鴉的粗糙質感。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com…</title>
-      <link>https://www.threads.com/@david888.chiang/post/DhY-3rJsP0y</link>
-      <guid isPermaLink="false">threads:DhY-3rJsP0y</guid>
-      <pubDate>Sat, 26 Dec 2026 00:19:16 GMT</pubDate>
-      <category>threads</category>
-      <description>開發者把 1984 年西柏林圍牆 5.3 公里線上重建，但程式化生成抹掉了歷史塗鴉的粗糙質感。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we&apos;re having trouble playing this video. Learn more</description>
-    </item>
-    <item>
-      <title>荷蘭法院勒令 Meta 停止銷售雷朋智慧眼鏡，GDPR 對公共場域持續採集零容忍。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Trans…</title>
-      <link>https://www.threads.com/@david888.chiang/post/DhY-Y7ks_Bt</link>
-      <guid isPermaLink="false">threads:DhY-Y7ks_Bt</guid>
-      <pubDate>Sat, 26 Dec 2026 00:19:16 GMT</pubDate>
-      <category>threads</category>
-      <description>荷蘭法院勒令 Meta 停止銷售雷朋智慧眼鏡，GDPR 對公共場域持續採集零容忍。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we&apos;re having trouble playing this video. Learn more</description>
-    </item>
-    <item>
-      <title>Fun elsonwei1439 哥布林</title>
-      <link>https://www.threads.com/@david888.chiang/post/DhY99PSk77c</link>
-      <guid isPermaLink="false">threads:DhY99PSk77c</guid>
-      <pubDate>Sat, 26 Dec 2026 00:19:16 GMT</pubDate>
-      <category>threads</category>
-      <description>Fun elsonwei1439 哥布林</description>
-    </item>
-    <item>
-      <title>Shellvetica 把整個 Unix 終端塞進字型裡，用 OpenType calt 串接 14,000 條規則，荒謬的邊緣運算。 DAVID888 Daily 12/25 單點故事，完整版在…</title>
-      <link>https://www.threads.com/@david888.chiang/post/DhY9FNwzxOw</link>
-      <guid isPermaLink="false">threads:DhY9FNwzxOw</guid>
-      <pubDate>Sat, 26 Dec 2026 00:19:16 GMT</pubDate>
-      <category>threads</category>
-      <description>Shellvetica 把整個 Unix 終端塞進字型裡，用 OpenType calt 串接 14,000 條規則，荒謬的邊緣運算。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we&apos;re having trouble playing this video. Learn more</description>
-    </item>
-    <item>
-      <title>社群讓原生 macOS 跑上 Arm，連 Apple 核心寫死的 64 核心上限都修補掉，硬核浪漫。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.…</title>
-      <link>https://www.threads.com/@david888.chiang/post/DhY8pMTT0t_</link>
-      <guid isPermaLink="false">threads:DhY8pMTT0t_</guid>
-      <pubDate>Sat, 26 Dec 2026 00:19:16 GMT</pubDate>
-      <category>threads</category>
-      <description>社群讓原生 macOS 跑上 Arm，連 Apple 核心寫死的 64 核心上限都修補掉，硬核浪漫。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we&apos;re having trouble playing this video. Learn more</description>
-    </item>
-    <item>
-      <title>Neutrino-2 把 26.4B 參數模型用次 2 位元量化壓到 4.8GB，推論極限的工程藝術。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888…</title>
-      <link>https://www.threads.com/@david888.chiang/post/DhY8U6gTTZl</link>
-      <guid isPermaLink="false">threads:DhY8U6gTTZl</guid>
-      <pubDate>Sat, 26 Dec 2026 00:19:16 GMT</pubDate>
-      <category>threads</category>
-      <description>Neutrino-2 把 26.4B 參數模型用次 2 位元量化壓到 4.8GB，推論極限的工程藝術。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we&apos;re having trouble playing this video. Learn more</description>
-    </item>
-    <item>
-      <title>黃仁勳宣布輝達轉型為前沿 AI 模型公司，晶片改成「只租不賣」？ DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorr…</title>
-      <link>https://www.threads.com/@david888.chiang/post/DhY6JZFzZD7</link>
-      <guid isPermaLink="false">threads:DhY6JZFzZD7</guid>
-      <pubDate>Fri, 25 Dec 2026 23:19:16 GMT</pubDate>
-      <category>threads</category>
-      <description>黃仁勳宣布輝達轉型為前沿 AI 模型公司，晶片改成「只租不賣」？ DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we&apos;re having trouble playing this video. Learn more</description>
+      <title>量子糾纏不是絕對瞬時？最新研究揭開微觀 232 阿秒驚人時間差</title>
+      <link>https://blog.david888.com/liang-zi-jiu-chan-bu-shi-jue-dui-shun-shi-zui-xin-yan-jiu-jie-kai-wei-guan-232-a-miao-jing-ren-shi-jian-chai/</link>
+      <guid isPermaLink="false">blog:https://blog.david888.com/liang-zi-jiu-chan-bu-shi-jue-dui-shun-shi-zui-xin-yan-jiu-jie-kai-wei-guan-232-a-miao-jing-ren-shi-jian-chai/</guid>
+      <pubDate>Sat, 26 Dec 2026 23:36:40 GMT</pubDate>
+      <category>blog</category>
+      <description>📌 量子糾纏不是絕對瞬時？最新研究揭開微觀 232 阿秒驚人時間差 ⓵ 【容易懂 Easy Know】 想像你跟住在遠方的雙胞胎朋友有神奇的「心靈感應」：只要你拍手，他就會同時跟著舉手。大家都以為這種反應是「零秒同步、絕對瞬時」發生的。 但最近科學家用全世界最極致的碼錶觀察發現，這種感應並不是真的「完全同時」！從第一個粒子動作到另一個粒子產生反應，中間其實悄悄過了「232 阿秒」。一阿秒只有一秒的一百億億分之一，短到連光都走不到一根頭髮的寬度。雖然在人類看來就像同時發生，但在微觀世界裡，量子糾纏原來也有著極其微小、快到不可思議的「時間差」！ ⓶ 【總…</description>
     </item>
     <item>
       <title>tbdavid2019</title>
       <link>https://github.com/tbdavid2019/tbdavid2019</link>
       <guid isPermaLink="false">github-repo:tbdavid2019</guid>
-      <pubDate>Fri, 25 Dec 2026 23:12:56 GMT</pubDate>
+      <pubDate>Sat, 26 Dec 2026 22:26:53 GMT</pubDate>
       <category>github</category>
       <description>myself [JavaScript]</description>
     </item>
@@ -171,41 +115,97 @@
       <title>github-status</title>
       <link>https://github.com/tbdavid2019/github-status</link>
       <guid isPermaLink="false">github-repo:github-status</guid>
-      <pubDate>Fri, 25 Dec 2026 23:02:56 GMT</pubDate>
+      <pubDate>Sat, 26 Dec 2026 22:01:35 GMT</pubDate>
       <category>github</category>
       <description>不用架 server、不會破圖的 GitHub 統計卡：GitHub Actions 每日靜態生成，Fork 就能用 [JavaScript]</description>
     </item>
     <item>
-      <title>888news</title>
-      <link>https://github.com/tbdavid2019/888news</link>
-      <guid isPermaLink="false">github-repo:888news</guid>
-      <pubDate>Fri, 25 Dec 2026 11:35:16 GMT</pubDate>
+      <title>qr-checkin-staff-pwa</title>
+      <link>https://github.com/tbdavid2019/qr-checkin-staff-pwa</link>
+      <guid isPermaLink="false">github-repo:qr-checkin-staff-pwa</guid>
+      <pubDate>Sat, 26 Dec 2026 14:06:10 GMT</pubDate>
       <category>github</category>
-      <description>全球科技與 AI 情報雷達 · 每日精選 · 多語系熱點聚合與自動簡報 https://news2.david888.com [TypeScript] ★1</description>
+      <description>跟 qr-checkin-system 配合的員工端掃碼功能PWA [JavaScript]</description>
     </item>
     <item>
-      <title>qimen</title>
-      <link>https://github.com/tbdavid2019/qimen</link>
-      <guid isPermaLink="false">github-repo:qimen</guid>
-      <pubDate>Fri, 25 Dec 2026 11:35:04 GMT</pubDate>
+      <title>tbdavid2019 pushed 888box</title>
+      <link>https://github.com/tbdavid2019/888box/compare/4d4d1fae14...096f4985a7</link>
+      <guid isPermaLink="false">github-activity:https://github.com/tbdavid2019/888box/compare/4d4d1fae14...096f4985a7</guid>
+      <pubDate>Sat, 26 Dec 2026 14:06:05 GMT</pubDate>
       <category>github</category>
-      <description>奇門遁甲 梅花易數 塔羅牌 八字 月老 https://qi.david888.com [JavaScript] ★1</description>
+      <description>fix(ime): upgrade 120ms Safari IME grace and add global form/URL IME …</description>
     </item>
     <item>
       <title>888box</title>
       <link>https://github.com/tbdavid2019/888box</link>
       <guid isPermaLink="false">github-repo:888box</guid>
-      <pubDate>Fri, 25 Dec 2026 11:34:45 GMT</pubDate>
+      <pubDate>Sat, 26 Dec 2026 14:06:05 GMT</pubDate>
       <category>github</category>
       <description>圖床和影片床－https://box.david888.com [PHP]</description>
     </item>
     <item>
-      <title>openclaw-docs-skill</title>
-      <link>https://github.com/tbdavid2019/openclaw-docs-skill</link>
-      <guid isPermaLink="false">github-repo:openclaw-docs-skill</guid>
-      <pubDate>Fri, 25 Dec 2026 11:16:02 GMT</pubDate>
+      <title>dailyweeklyReport</title>
+      <link>https://github.com/tbdavid2019/dailyweeklyReport</link>
+      <guid isPermaLink="false">github-repo:dailyweeklyReport</guid>
+      <pubDate>Sat, 26 Dec 2026 14:05:48 GMT</pubDate>
       <category>github</category>
-      <description>npx -y openclaw-docs-skill@latest 自動每日更新, 讓你的LLM有面對openclaw疑難雜症處理的能力。This is an Agent Skill designed for AI coding assistants (like Claude…</description>
+      <description>The company&apos;s daily/weekly report reporting system is hosted on Cloudflare Worker. 架設在cloudflare worker的公司日報/週報回報系統 [TypeScript]</description>
+    </item>
+    <item>
+      <title>rag-chat-2024</title>
+      <link>https://github.com/tbdavid2019/rag-chat-2024</link>
+      <guid isPermaLink="false">github-repo:rag-chat-2024</guid>
+      <pubDate>Sat, 26 Dec 2026 14:04:37 GMT</pubDate>
+      <category>github</category>
+      <description>把一個folder內的所有pdf 做embedding 和 reranker, 透過 LLM Chat(gradio UI) 回覆答案 chroma [Python]</description>
+    </item>
+    <item>
+      <title>webtts-ai-girlfriend</title>
+      <link>https://github.com/tbdavid2019/webtts-ai-girlfriend</link>
+      <guid isPermaLink="false">github-repo:webtts-ai-girlfriend</guid>
+      <pubDate>Sat, 26 Dec 2026 14:04:35 GMT</pubDate>
+      <category>github</category>
+      <description>實驗tts 和 langchain 的 ai伴侶 [Python]</description>
+    </item>
+    <item>
+      <title>qr-checkin-system</title>
+      <link>https://github.com/tbdavid2019/qr-checkin-system</link>
+      <guid isPermaLink="false">github-repo:qr-checkin-system</guid>
+      <pubDate>Sat, 26 Dec 2026 14:04:33 GMT</pubDate>
+      <category>github</category>
+      <description>[Python]</description>
+    </item>
+    <item>
+      <title>line-web-change-notify</title>
+      <link>https://github.com/tbdavid2019/line-web-change-notify</link>
+      <guid isPermaLink="false">github-repo:line-web-change-notify</guid>
+      <pubDate>Sat, 26 Dec 2026 14:04:31 GMT</pubDate>
+      <category>github</category>
+      <description>追蹤商品的人：一個多平台的網頁爬蟲系統，專門監控網站內容變化並透過 LINE 通知。 支援多個購物平台（如 Apple、PChome、momo 等）的產品監控，當有符合條件的商品上架或價格變動時，自動發送 LINE 通知。https://line.me/R/ti/p/@303a…</description>
+    </item>
+    <item>
+      <title>333TTSWeb</title>
+      <link>https://github.com/tbdavid2019/333TTSWeb</link>
+      <guid isPermaLink="false">github-repo:333TTSWeb</guid>
+      <pubDate>Sat, 26 Dec 2026 14:01:54 GMT</pubDate>
+      <category>github</category>
+      <description>台語/台灣國語/本土 tts 文字轉語音 試用 (有網址) [HTML]</description>
+    </item>
+    <item>
+      <title>333shortlink</title>
+      <link>https://github.com/tbdavid2019/333shortlink</link>
+      <guid isPermaLink="false">github-repo:333shortlink</guid>
+      <pubDate>Sat, 26 Dec 2026 13:56:53 GMT</pubDate>
+      <category>github</category>
+      <description>架設在 cf 上的 短網址 demo https://glsoft.ai [Vue]</description>
+    </item>
+    <item>
+      <title>chrome-webtalk</title>
+      <link>https://github.com/tbdavid2019/chrome-webtalk</link>
+      <guid isPermaLink="false">github-repo:chrome-webtalk</guid>
+      <pubDate>Sat, 26 Dec 2026 13:54:33 GMT</pubDate>
+      <category>github</category>
+      <description>在任何網站上與他人匿名即時聊天！在任何網站使用AI重點摘要！這是一個去中心化、無伺服器的匿名聊天瀏覽器擴充套件程序，利用 WebRTC 進行端到端加密通訊。所有資料都儲存在本地，所一你不用擔心隱私，目的是為每個網站擴展聊天室的功能。https://webtalk-nine.ve…</description>
     </item>
   </channel>
 </rss>
