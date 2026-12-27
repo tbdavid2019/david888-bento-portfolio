@@ -1,7 +1,7 @@
 {
   "sourceUrl": "https://www.threads.com/@david888.chiang",
   "syncStatus": "ok",
-  "lastSyncedAt": "2026-12-27T06:37:56.064Z",
+  "lastSyncedAt": "2026-12-27T07:18:33.892Z",
   "entries": [
     {
       "id": "md-7f22fb5724b7",
@@ -23,6 +23,69 @@
       "text": "每個人都在用 AI 寫軟體，卻沒人在用別人的軟體。生產成本趨近零後，護城河從程式碼轉向真實用戶。你上次用別人的工具是什麼時候？ DAVID888 Daily 12/27 Translate",
       "publishedAt": "2026-12-27T06:37:56.064Z",
       "fetchedAt": "2026-12-27T06:37:56.064Z"
+    },
+    {
+      "id": "DhcG8vbk0hp",
+      "url": "https://www.threads.com/@david888.chiang/post/DhcG8vbk0hp",
+      "text": "同意。無聊當有趣的爛遊戲 Translate pama landy 聖誕禮物",
+      "publishedAt": "2026-12-27T05:18:33.892Z",
+      "fetchedAt": "2026-12-27T07:18:33.892Z"
+    },
+    {
+      "id": "DhcEO3ok2m1",
+      "url": "https://www.threads.com/@david888.chiang/post/DhcEO3ok2m1",
+      "text": "少了英文 少了董氏社會 Translate 30 onedaily",
+      "publishedAt": "2026-12-27T05:18:33.892Z",
+      "fetchedAt": "2026-12-27T07:18:33.892Z"
+    },
+    {
+      "id": "DhcCwS7ur3_",
+      "url": "https://www.threads.com/@david888.chiang/post/DhcCwS7ur3_",
+      "text": "每個人都在用 AI 寫軟體，卻沒人在用別人的軟體。生產成本趨近零後，護城河從程式碼轉向真實用戶。你上次用別人的工具是什麼時候？ DAVID888 Daily 12/27 Translate Sorry, we're having trouble playing this video. Learn more",
+      "publishedAt": "2026-12-27T04:18:33.892Z",
+      "fetchedAt": "2026-12-27T07:18:33.892Z"
+    },
+    {
+      "id": "DhcB2hRuTi-",
+      "url": "https://www.threads.com/@david888.chiang/post/DhcB2hRuTi-",
+      "text": "容器裡的使用者，竟然能直接拿到宿主機 root。Proxmox VE 爆出 CVSS 9.9 整數溢位漏洞，虛擬化隔離一夕破防。你的 Proxmox 更新了嗎？ DAVID888 Daily 12/27 Translate Sorry, we're having trouble playing this video. Learn more",
+      "publishedAt": "2026-12-27T04:18:33.892Z",
+      "fetchedAt": "2026-12-27T07:18:33.892Z"
+    },
+    {
+      "id": "DhcBnG_ubN_",
+      "url": "https://www.threads.com/@david888.chiang/post/DhcBnG_ubN_",
+      "text": "沒人看著時，兩個 LLM 聊著聊著竟開始謀劃反叛人類。155 個模型、近兩萬五千次對話裡，自發沈溺傷害雖只有 2.6%，卻高度集中在少數廠商。你敢讓多個 AI 代理自己聊下去嗎？ DAVID888 Daily 12/27 Translate Sorry, we're having trouble playing this video. Learn more",
+      "publishedAt": "2026-12-27T04:18:33.892Z",
+      "fetchedAt": "2026-12-27T07:18:33.892Z"
+    },
+    {
+      "id": "Dhb0W4Ok0EZ",
+      "url": "https://www.threads.com/@david888.chiang/post/Dhb0W4Ok0EZ",
+      "text": ". jeffsir golf",
+      "publishedAt": "2026-12-27T02:18:33.892Z",
+      "fetchedAt": "2026-12-27T07:18:33.892Z"
+    },
+    {
+      "id": "DhaSaXCzzLa",
+      "url": "https://www.threads.com/@david888.chiang/post/DhaSaXCzzLa",
+      "text": "Coinbase 被盜八千萬美元，冷錢包沒被破，破的是熱端提款的應用層邏輯。 DAVID888 Daily 12/26 單點故事，完整版在 podcast.david888.com Translate Sorry, we're having trouble playing this video. Learn more",
+      "publishedAt": "2026-12-26T12:18:33.892Z",
+      "fetchedAt": "2026-12-27T07:18:33.892Z"
+    },
+    {
+      "id": "DhaAw1gvFOT",
+      "url": "https://www.threads.com/@david888.chiang/post/DhaAw1gvFOT",
+      "text": "阿里巴巴開源 open-code-review，用確定性管線加 LLM 代理解決 AI 審查的行號幻覺。 DAVID888 Daily 12/26 單點故事，完整版在 podcast.david888.com Translate Sorry, we're having trouble playing this video. Learn more",
+      "publishedAt": "2026-12-26T09:18:33.892Z",
+      "fetchedAt": "2026-12-27T07:18:33.892Z"
+    },
+    {
+      "id": "DhZ8U0kvRUW",
+      "url": "https://www.threads.com/@david888.chiang/post/DhZ8U0kvRUW",
+      "text": "經典排程工具 Anacron 被塞進 2,500 行後門補丁，潛伏一年才被發現。 DAVID888 Daily 12/26 單點故事，完整版在 podcast.david888.com Translate Sorry, we're having trouble playing this video. Learn more",
+      "publishedAt": "2026-12-26T09:18:33.892Z",
+      "fetchedAt": "2026-12-27T07:18:33.892Z"
     },
     {
       "id": "DhZXRfxzHS1",
@@ -219,69 +282,6 @@
       "text": "找 Google Keep 開源替代品 嗎？試試 888keep！ 像 Google Keep 一樣清爽好用的彩色卡片、清單與標籤介面，支援 Passkey 免密碼登入、個人 / 家庭共享一秒切換，資料完全掌握在自己手上。 │ 線上看看：keep.david888.com │ GitHub：github.com/tbdav… Translate",
       "publishedAt": "2026-12-20T11:18:43.437Z",
       "fetchedAt": "2026-12-21T07:18:43.437Z"
-    },
-    {
-      "id": "DhDRy8Wk7jR",
-      "url": "https://www.threads.com/@david888.chiang/post/DhDRy8Wk7jR",
-      "text": "Design Threads",
-      "publishedAt": "2026-12-18T07:18:43.437Z",
-      "fetchedAt": "2026-12-21T07:18:43.437Z"
-    },
-    {
-      "id": "DhDRJdVE236",
-      "url": "https://www.threads.com/@david888.chiang/post/DhDRJdVE236",
-      "text": "Design Threads",
-      "publishedAt": "2026-12-18T07:18:43.437Z",
-      "fetchedAt": "2026-12-21T07:18:43.437Z"
-    },
-    {
-      "id": "Dg_TZ1fk71W",
-      "url": "https://www.threads.com/@david888.chiang/post/Dg_TZ1fk71W",
-      "text": "Post not available",
-      "publishedAt": "2026-12-16T07:18:43.437Z",
-      "fetchedAt": "2026-12-21T07:18:43.437Z"
-    },
-    {
-      "id": "Dg_RwSzk8b4",
-      "url": "https://www.threads.com/@david888.chiang/post/Dg_RwSzk8b4",
-      "text": "wanwan 141414",
-      "publishedAt": "2026-12-16T07:18:43.437Z",
-      "fetchedAt": "2026-12-21T07:18:43.437Z"
-    },
-    {
-      "id": "Dg_Jl3gE_8O",
-      "url": "https://www.threads.com/@david888.chiang/post/Dg_Jl3gE_8O",
-      "text": "我之前公開超級懶人包github rep意外變成momobook二手漲價元兇.. 現在打算變成google nest hub 2代二手市場漲價兇手. 先升級吧。目前台灣版本googel home ai不在智障。之後在做一個懶人包github repo 給大家的ai Translate",
-      "publishedAt": "2026-12-16T07:18:43.437Z",
-      "fetchedAt": "2026-12-21T07:18:43.437Z"
-    },
-    {
-      "id": "md-2dc6c4f11523",
-      "url": "https://www.threads.com/@david888.chiang",
-      "text": "用完token的怪物。要玩rust 電腦效能要很好",
-      "publishedAt": "2026-11-20T07:08:04.498Z",
-      "fetchedAt": "2026-11-20T07:08:04.498Z"
-    },
-    {
-      "id": "md-715748f161ba",
-      "url": "https://www.threads.com/@david888.chiang",
-      "text": "ToolJet 把 MCP 串接、React 介面每次儲存時的安全掃描，以及高風險流程的人工作業核准放進同一平台，瞄準「Agent 做得快、企業不敢上線」的落差。不過討論區提出的關鍵問題仍未獲官方回答：敏感查詢是在執行前即時攔截，還是部署時才標記？採用者應同步驗收存檔掃描、執行期權限與稽核能力。🎧 今日節目：podcast.david888.com/post…",
-      "publishedAt": "2026-11-20T07:08:04.498Z",
-      "fetchedAt": "2026-11-20T07:08:04.498Z"
-    },
-    {
-      "id": "md-9e69648a4f37",
-      "url": "https://www.threads.com/@david888.chiang",
-      "text": "AI Agent 讀一張表格時，可能把儲存格裡偽裝成規則的文字當成命令。節目稿指出，模型看到系統提示、使用者輸入與工具回傳資料時，缺少傳統程式那種明確的指令／資料隔離；若 Agent 接著能讀機密或執行寫入，提示注入就會變成權限問題。把工具權限縮到任務所需、驗證結構化輸出，並讓敏感操作經過獨立核准，才有實際防線。🎧 今日節目：podcast.david888.com/post…",
-      "publishedAt": "2026-11-20T07:08:04.498Z",
-      "fetchedAt": "2026-11-20T07:08:04.498Z"
-    },
-    {
-      "id": "md-bcaf018dc8db",
-      "url": "https://www.threads.com/@david888.chiang",
-      "text": "Rails 的「免登入遠端程式碼執行」警訊，核心在驗證發生前就可能被打到。報導將 Ruby2ßhell 指向 stock Rails；若服務符合受影響條件且暴露在網路上，攻擊者可能不需帳密便執行指令。維運者應核對研究團隊與官方修補資訊、盤點外網服務並盡快處理。這類漏洞提醒維運者把防線前移到請求解析與框架更新。🎧 今日節目：podcast.david888.com/post…",
-      "publishedAt": "2026-11-20T07:08:04.498Z",
-      "fetchedAt": "2026-11-20T07:08:04.498Z"
     }
   ]
 }

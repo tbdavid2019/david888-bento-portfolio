@@ -1,8 +1,22 @@
 {
   "username": "tbdavid2019",
   "syncStatus": "ok",
-  "lastSyncedAt": "2026-12-27T06:37:56.064Z",
+  "lastSyncedAt": "2026-12-27T07:18:33.892Z",
   "repos": [
+    {
+      "id": "github-repo:david888-bento-portfolio",
+      "name": "david888-bento-portfolio",
+      "fullName": "tbdavid2019/david888-bento-portfolio",
+      "description": "官網 https://david888.com",
+      "url": "https://github.com/tbdavid2019/david888-bento-portfolio",
+      "homepage": "",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": true,
+      "pushedAt": "2026-12-27T06:38:56Z"
+    },
     {
       "id": "github-repo:taiwan-company-network",
       "name": "taiwan-company-network",
@@ -57,20 +71,6 @@
       "fork": false,
       "featured": true,
       "pushedAt": "2026-12-26T13:54:33Z"
-    },
-    {
-      "id": "github-repo:david888-bento-portfolio",
-      "name": "david888-bento-portfolio",
-      "fullName": "tbdavid2019/david888-bento-portfolio",
-      "description": "官網 https://david888.com",
-      "url": "https://github.com/tbdavid2019/david888-bento-portfolio",
-      "homepage": "",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": true,
-      "pushedAt": "2026-12-26T13:46:49Z"
     },
     {
       "id": "github-repo:888ip",
@@ -280,6 +280,34 @@
       "pushedAt": "2026-12-23T13:45:19Z"
     },
     {
+      "id": "github-repo:8882fa",
+      "name": "8882fa",
+      "fullName": "tbdavid2019/8882fa",
+      "description": "888 2FA - Two Factor Authenticator using Cloudflare Workers (繁體中文 / 簡體中文 / English)",
+      "url": "https://github.com/tbdavid2019/8882fa",
+      "homepage": "",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-27T07:12:23Z"
+    },
+    {
+      "id": "github-repo:tbdavid2019",
+      "name": "tbdavid2019",
+      "fullName": "tbdavid2019/tbdavid2019",
+      "description": "myself",
+      "url": "https://github.com/tbdavid2019/tbdavid2019",
+      "homepage": "",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-27T06:38:28Z"
+    },
+    {
       "id": "github-repo:taiwan-tender",
       "name": "taiwan-tender",
       "fullName": "tbdavid2019/taiwan-tender",
@@ -320,20 +348,6 @@
       "fork": false,
       "featured": false,
       "pushedAt": "2026-12-27T02:09:31Z"
-    },
-    {
-      "id": "github-repo:tbdavid2019",
-      "name": "tbdavid2019",
-      "fullName": "tbdavid2019/tbdavid2019",
-      "description": "myself",
-      "url": "https://github.com/tbdavid2019/tbdavid2019",
-      "homepage": "",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-26T22:26:53Z"
     },
     {
       "id": "github-repo:qr-checkin-staff-pwa",
@@ -586,20 +600,6 @@
       "fork": false,
       "featured": false,
       "pushedAt": "2026-12-26T13:38:03Z"
-    },
-    {
-      "id": "github-repo:chrome-EdgeTranslate333",
-      "name": "chrome-EdgeTranslate333",
-      "fullName": "tbdavid2019/chrome-EdgeTranslate333",
-      "description": "側邊翻譯暗黑模式版本",
-      "url": "https://github.com/tbdavid2019/chrome-EdgeTranslate333",
-      "homepage": "https://chromewebstore.google.com/detail/%E5%81%B4%E9%82%8A%E7%BF%BB%E8%AD%AF-333/odidpbpeokeiedljjcoppibifgnifmpg?hl=zh-TW&utm_source=ext_sidebar",
-      "language": "Fluent",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-26T13:36:19Z"
     }
   ]
 }
