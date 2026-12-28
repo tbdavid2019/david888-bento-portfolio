@@ -179,6 +179,37 @@
   },
   {
     "type": "link",
+    "title": "888PigeonPod 鴿子收音機 | YouTube / Bilibili 轉 Podcast RSS",
+    "titleEn": "888PigeonPod - YouTube & Bilibili to Podcast RSS",
+    "description": "把 YouTube 與 Bilibili 頻道、播放清單訂閱轉成 Podcast RSS，任何 Podcast App 都能聽。公開 RSS 免 API Key、Passkey 無密碼登入、Pocket Casts 整合、AI 標籤與摘要，並內建 MCP Server 供 AI Agent 操作。",
+    "descriptionEn": "Turn YouTube and Bilibili channels and playlists into podcast RSS feeds for any podcast app, with public key-free RSS links, Passkey sign-in, Pocket Casts integration, AI tagging and summaries, and a built-in MCP server for AI agents.",
+    "url": "https://ipod.david888.com/",
+    "repoUrl": "https://github.com/tbdavid2019/888-pigeon-pod",
+    "tag": "products",
+    "section": "Web 產品與服務 (Web Products & Services)",
+    "sectionEn": "Web Products & Services",
+    "icon": "podcast",
+    "featured": true,
+    "techStack": [
+      "Java + React",
+      "yt-dlp",
+      "Podcast RSS / OPML",
+      "Passkey WebAuthn",
+      "Streamable HTTP MCP"
+    ],
+    "highlights": [
+      "YouTube @handle 精準解析，頻道與播放清單一鍵轉 Podcast RSS，公開連結免 API Key",
+      "Passkey 無密碼登入、Pocket Casts 整合、AI 閉集標籤與摘要、聚合訂閱包",
+      "內建 MCP Server 與 SKILL.md，AI Agent 可直接管理訂閱"
+    ],
+    "highlightsEn": [
+      "Accurate YouTube @handle resolution with one-click channel and playlist to podcast RSS conversion, public links need no API key",
+      "Passkey sign-in, Pocket Casts integration, closed-set AI tagging and summaries, aggregation bundles",
+      "Built-in MCP server and SKILL.md so AI agents can manage subscriptions directly"
+    ]
+  },
+  {
+    "type": "link",
     "title": "Store Pulse 店面脈搏 ｜ Google Maps 多分店評價速查與避雷分析",
     "titleEn": "Store Pulse - Google Maps Multi-Branch Review Curation & Anti-Hallucination Analysis",
     "description": "專為實體門市與連鎖品牌打造的評價速查、負評標記與避雷深度分析系統。透過 Cloudflare Workers 邊緣運算與自備金鑰（BYOK）雙軌機制，自動提煉各門市真實痛點與服務缺口。",

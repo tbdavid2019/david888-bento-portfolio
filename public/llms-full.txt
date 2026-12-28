@@ -302,6 +302,14 @@ Deliver board-ready architecture, security, engineering velocity, and scaling ro
 - Description (ZH): 每日自動累積政府電子採購網標案資料，支援機關、案號、標案名稱與投標／得標廠商關鍵字篩選、CSV 匯出，並提供廠商勝率與競爭情報。
 - Description (EN): Daily-accumulated Taiwan government procurement tenders with filters by agency, case number, title and bidder, CSV export, and vendor win-rate competitive intelligence.
 
+### 888PigeonPod 鴿子收音機 | YouTube / Bilibili 轉 Podcast RSS / 888PigeonPod - YouTube & Bilibili to Podcast RSS
+- URL: https://ipod.david888.com/
+- Category: products
+- Section: Web 產品與服務 (Web Products & Services)
+- Tech / Tools: Java + React, yt-dlp, Podcast RSS / OPML, Passkey WebAuthn, Streamable HTTP MCP
+- Description (ZH): 把 YouTube 與 Bilibili 頻道、播放清單訂閱轉成 Podcast RSS，任何 Podcast App 都能聽。公開 RSS 免 API Key、Passkey 無密碼登入、Pocket Casts 整合、AI 標籤與摘要，並內建 MCP Server 供 AI Agent 操作。
+- Description (EN): Turn YouTube and Bilibili channels and playlists into podcast RSS feeds for any podcast app, with public key-free RSS links, Passkey sign-in, Pocket Casts integration, AI tagging and summaries, and a built-in MCP server for AI agents.
+
 ### Store Pulse 店面脈搏 ｜ Google Maps 多分店評價速查與避雷分析 / Store Pulse - Google Maps Multi-Branch Review Curation & Anti-Hallucination Analysis
 - URL: https://storepulse.david888.com/
 - Category: products
