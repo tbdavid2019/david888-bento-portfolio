@@ -1,8 +1,22 @@
 {
   "username": "tbdavid2019",
   "syncStatus": "ok",
-  "lastSyncedAt": "2026-12-27T07:18:33.892Z",
+  "lastSyncedAt": "2026-12-28T08:13:46.463Z",
   "repos": [
+    {
+      "id": "github-repo:888-url2md",
+      "name": "888-url2md",
+      "fullName": "tbdavid2019/888-url2md",
+      "description": "二次開發 jina-reader  賦予系統有batch url 處理能力 , 這裡可以直接使用 https://2md.david888.com",
+      "url": "https://github.com/tbdavid2019/888-url2md",
+      "homepage": "https://2md.david888.com",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 2,
+      "fork": false,
+      "featured": true,
+      "pushedAt": "2026-12-28T07:26:14Z"
+    },
     {
       "id": "github-repo:david888-bento-portfolio",
       "name": "david888-bento-portfolio",
@@ -15,25 +29,21 @@
       "stars": 0,
       "fork": false,
       "featured": true,
-      "pushedAt": "2026-12-27T06:38:56Z"
+      "pushedAt": "2026-12-28T01:38:34Z"
     },
     {
-      "id": "github-repo:taiwan-company-network",
-      "name": "taiwan-company-network",
-      "fullName": "tbdavid2019/taiwan-company-network",
-      "description": "公司（臺灣）彼此的關係 https://taiwan-company-network.david888.com/",
-      "url": "https://github.com/tbdavid2019/taiwan-company-network",
-      "homepage": "https://taiwan-company-network.david888.com",
-      "language": "CSS",
-      "topics": [
-        "company-network",
-        "open-data",
-        "taiwan"
-      ],
-      "stars": 0,
+      "id": "github-repo:888news",
+      "name": "888news",
+      "fullName": "tbdavid2019/888news",
+      "description": "全球科技與 AI 情報雷達 · 每日精選 · 多語系熱點聚合與自動簡報 https://news2.david888.com",
+      "url": "https://github.com/tbdavid2019/888news",
+      "homepage": "https://news2.david888.com",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 1,
       "fork": false,
       "featured": true,
-      "pushedAt": "2026-12-27T04:30:21Z"
+      "pushedAt": "2026-12-27T23:32:42Z"
     },
     {
       "id": "github-repo:github-status",
@@ -53,7 +63,25 @@
       "stars": 0,
       "fork": false,
       "featured": true,
-      "pushedAt": "2026-12-26T22:01:35Z"
+      "pushedAt": "2026-12-27T22:27:15Z"
+    },
+    {
+      "id": "github-repo:taiwan-company-network",
+      "name": "taiwan-company-network",
+      "fullName": "tbdavid2019/taiwan-company-network",
+      "description": "公司（臺灣）彼此的關係 https://taiwan-company-network.david888.com/",
+      "url": "https://github.com/tbdavid2019/taiwan-company-network",
+      "homepage": "https://taiwan-company-network.david888.com",
+      "language": "CSS",
+      "topics": [
+        "company-network",
+        "open-data",
+        "taiwan"
+      ],
+      "stars": 0,
+      "fork": false,
+      "featured": true,
+      "pushedAt": "2026-12-27T04:30:21Z"
     },
     {
       "id": "github-repo:chrome-webtalk",
@@ -185,34 +213,6 @@
       "pushedAt": "2026-12-26T10:36:06Z"
     },
     {
-      "id": "github-repo:888news",
-      "name": "888news",
-      "fullName": "tbdavid2019/888news",
-      "description": "全球科技與 AI 情報雷達 · 每日精選 · 多語系熱點聚合與自動簡報 https://news2.david888.com",
-      "url": "https://github.com/tbdavid2019/888news",
-      "homepage": "https://news2.david888.com",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 1,
-      "fork": false,
-      "featured": true,
-      "pushedAt": "2026-12-26T10:31:37Z"
-    },
-    {
-      "id": "github-repo:888-url2md",
-      "name": "888-url2md",
-      "fullName": "tbdavid2019/888-url2md",
-      "description": "二次開發 jina-reader  賦予系統有batch url 處理能力 , 這裡可以直接使用 https://2md.david888.com",
-      "url": "https://github.com/tbdavid2019/888-url2md",
-      "homepage": "https://2md.david888.com",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 2,
-      "fork": false,
-      "featured": true,
-      "pushedAt": "2026-12-26T10:30:48Z"
-    },
-    {
       "id": "github-repo:stockbot",
       "name": "stockbot",
       "fullName": "tbdavid2019/stockbot",
@@ -262,24 +262,6 @@
       "pushedAt": "2026-12-25T08:52:14Z"
     },
     {
-      "id": "github-repo:ai-hedge-fund-API",
-      "name": "ai-hedge-fund-API",
-      "fullName": "tbdavid2019/ai-hedge-fund-API",
-      "description": "如果把幾位股神做成AI 開一家投資公司會如何？世界級分析師一起分析個股 https://hedgeapi.afpicapital.com/skill.md",
-      "url": "https://github.com/tbdavid2019/ai-hedge-fund-API",
-      "homepage": "https://hedgeapi.afpicapital.com/skill.md",
-      "language": "Python",
-      "topics": [
-        "api",
-        "stock-price-prediction",
-        "stocks"
-      ],
-      "stars": 64,
-      "fork": false,
-      "featured": true,
-      "pushedAt": "2026-12-23T13:45:19Z"
-    },
-    {
       "id": "github-repo:8882fa",
       "name": "8882fa",
       "fullName": "tbdavid2019/8882fa",
@@ -291,7 +273,35 @@
       "stars": 0,
       "fork": false,
       "featured": false,
-      "pushedAt": "2026-12-27T07:12:23Z"
+      "pushedAt": "2026-12-28T08:04:56Z"
+    },
+    {
+      "id": "github-repo:888-pigeon-pod",
+      "name": "888-pigeon-pod",
+      "fullName": "tbdavid2019/888-pigeon-pod",
+      "description": "PigeonPod standalone 888修正版 (with YouTube @handle forHandle fix) https://ipod.david888.com/",
+      "url": "https://github.com/tbdavid2019/888-pigeon-pod",
+      "homepage": "https://ipod.david888.com/",
+      "language": "Java",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-28T07:58:57Z"
+    },
+    {
+      "id": "github-repo:twcompany-actions-probe",
+      "name": "twcompany-actions-probe",
+      "fullName": "tbdavid2019/twcompany-actions-probe",
+      "description": "Automated open Taiwan company & tax registry warehouse (3-digit tax-ID shards synced from OpenFun twcompany S3 + MOF BGMOPEN1 + GCIS open API)",
+      "url": "https://github.com/tbdavid2019/twcompany-actions-probe",
+      "homepage": "",
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-28T03:58:37Z"
     },
     {
       "id": "github-repo:tbdavid2019",
@@ -305,7 +315,53 @@
       "stars": 0,
       "fork": false,
       "featured": false,
-      "pushedAt": "2026-12-27T06:38:28Z"
+      "pushedAt": "2026-12-28T02:45:17Z"
+    },
+    {
+      "id": "github-repo:tw_road_fix_map",
+      "name": "tw_road_fix_map",
+      "fullName": "tbdavid2019/tw_road_fix_map",
+      "description": "台灣施工地圖",
+      "url": "https://github.com/tbdavid2019/tw_road_fix_map",
+      "homepage": "https://tbdavid2019.github.io/tw_road_fix_map/",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-28T02:33:46Z"
+    },
+    {
+      "id": "github-repo:888desturl",
+      "name": "888desturl",
+      "fullName": "tbdavid2019/888desturl",
+      "description": "網址跳轉追蹤工具 url.david888.com",
+      "url": "https://github.com/tbdavid2019/888desturl",
+      "homepage": "https://url.david888.com",
+      "language": "JavaScript",
+      "topics": [
+        "url",
+        "url-shortener",
+        "urlchecker"
+      ],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-28T02:21:11Z"
+    },
+    {
+      "id": "github-repo:ec2onoff",
+      "name": "ec2onoff",
+      "fullName": "tbdavid2019/ec2onoff",
+      "description": "給一般user用的ec2 單體主機開關",
+      "url": "https://github.com/tbdavid2019/ec2onoff",
+      "homepage": "",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-28T01:56:54Z"
     },
     {
       "id": "github-repo:taiwan-tender",
@@ -320,34 +376,6 @@
       "fork": false,
       "featured": false,
       "pushedAt": "2026-12-27T04:15:13Z"
-    },
-    {
-      "id": "github-repo:twcompany-actions-probe",
-      "name": "twcompany-actions-probe",
-      "fullName": "tbdavid2019/twcompany-actions-probe",
-      "description": "Automated open Taiwan company & tax registry warehouse (3-digit tax-ID shards synced from OpenFun twcompany S3 + MOF BGMOPEN1 + GCIS open API)",
-      "url": "https://github.com/tbdavid2019/twcompany-actions-probe",
-      "homepage": "",
-      "language": "Python",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-27T02:48:48Z"
-    },
-    {
-      "id": "github-repo:tw_road_fix_map",
-      "name": "tw_road_fix_map",
-      "fullName": "tbdavid2019/tw_road_fix_map",
-      "description": "台灣施工地圖",
-      "url": "https://github.com/tbdavid2019/tw_road_fix_map",
-      "homepage": "https://tbdavid2019.github.io/tw_road_fix_map/",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-27T02:09:31Z"
     },
     {
       "id": "github-repo:qr-checkin-staff-pwa",
@@ -568,38 +596,6 @@
       "fork": false,
       "featured": false,
       "pushedAt": "2026-12-26T13:45:50Z"
-    },
-    {
-      "id": "github-repo:888tools",
-      "name": "888tools",
-      "fullName": "tbdavid2019/888tools",
-      "description": "台灣香港獨有工具：繁體簡體轉換/貓狗生日/QR等20餘種 ．https://tool.david888.com",
-      "url": "https://github.com/tbdavid2019/888tools",
-      "homepage": "https://tool.david888.com",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-26T13:40:17Z"
-    },
-    {
-      "id": "github-repo:888desturl",
-      "name": "888desturl",
-      "fullName": "tbdavid2019/888desturl",
-      "description": "網址跳轉追蹤工具 url.david888.com",
-      "url": "https://github.com/tbdavid2019/888desturl",
-      "homepage": "https://url.david888.com",
-      "language": "JavaScript",
-      "topics": [
-        "url",
-        "url-shortener",
-        "urlchecker"
-      ],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-26T13:38:03Z"
     }
   ]
 }
