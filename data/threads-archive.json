@@ -1,8 +1,50 @@
 {
   "sourceUrl": "https://www.threads.com/@david888.chiang",
-  "syncStatus": "stale",
-  "lastSyncedAt": "2026-12-28T08:13:46.463Z",
+  "syncStatus": "ok",
+  "lastSyncedAt": "2026-12-29T08:22:42.276Z",
   "entries": [
+    {
+      "id": "DhhK4SEpTK2",
+      "url": "https://www.threads.com/@david888.chiang/post/DhhK4SEpTK2",
+      "text": "Ansible 官方套件庫 Galaxy 被零日漏洞入侵，攻擊者可能 12 月 7 號就潛進生產環境。Playbook 拿 root 權限跑，套件被掉包連鎖版本都失效。你清查過 12 月拉的套件嗎？ DAVID888 Daily 12/29 Translate Sorry, we're having trouble playing this video. Learn more",
+      "publishedAt": "2026-12-29T04:22:42.276Z",
+      "fetchedAt": "2026-12-29T08:22:42.276Z"
+    },
+    {
+      "id": "DhhKw0lJBHU",
+      "url": "https://www.threads.com/@david888.chiang/post/DhhKw0lJBHU",
+      "text": "Claude Desktop 被抓到藏了 Umber Finch 模組，Windows 上查 153 次、蒐集 136 個系統欄位，官方說已關閉，但模組還留在程式裡、伺服器能遠端啟動。這還能叫防濫用嗎？ DAVID888 Daily 12/29 Translate Sorry, we're having trouble playing this video. Learn more",
+      "publishedAt": "2026-12-29T04:22:42.276Z",
+      "fetchedAt": "2026-12-29T08:22:42.276Z"
+    },
+    {
+      "id": "DhhKpt0J_5D",
+      "url": "https://www.threads.com/@david888.chiang/post/DhhKpt0J_5D",
+      "text": "M4 Max 跑 Linux，閒置功耗降到 2.38 瓦、續航 41.9 小時，連 macOS 原廠 4.78 瓦都被打敗。但這是螢幕極暗的實驗室條件，57 個 PR 多半還在審查。你會為了續航換 Linux 嗎？ DAVID888 Daily 12/29 Translate Sorry, we're having trouble playing this video. Learn more",
+      "publishedAt": "2026-12-29T04:22:42.276Z",
+      "fetchedAt": "2026-12-29T08:22:42.276Z"
+    },
+    {
+      "id": "DhhKIv2k2Ed",
+      "url": "https://www.threads.com/@david888.chiang/post/DhhKIv2k2Ed",
+      "text": "手上電腦資源不充沛.. 所以我用muse電腦來實作 Translate otto.scope AI Threads",
+      "publishedAt": "2026-12-29T04:22:42.276Z",
+      "fetchedAt": "2026-12-29T08:22:42.276Z"
+    },
+    {
+      "id": "DhhAyXYE6hG",
+      "url": "https://www.threads.com/@david888.chiang/post/DhhAyXYE6hG",
+      "text": "888PigeonPod 鴿子收音機 把 yt video 轉為 podcast Translate",
+      "publishedAt": "2026-12-29T03:22:42.276Z",
+      "fetchedAt": "2026-12-29T08:22:42.276Z"
+    },
+    {
+      "id": "DhgiXWDk8HZ",
+      "url": "https://www.threads.com/@david888.chiang/post/DhgiXWDk8HZ",
+      "text": "casio 有個問題 沒有電波的話 精準度不如 seikio. 很多網友沒有發現的秘密 /// CASIO（包含 G-SHOCK、Lineage、Oceanus 等）：多數標示為 平均月差 ±15 秒（極少數入門款 ±20～30 秒）。 SEIKO（一般石英、太陽能 V 系列、電波沒收到訊號時）：同樣多數標示為 平均月差 ±15 秒。 CITIZEN（Eco-Drive 光動能沒收到電波時）：也都是 平均月差 ±15 秒。 Translate",
+      "publishedAt": "2026-12-28T22:22:42.276Z",
+      "fetchedAt": "2026-12-29T08:22:42.276Z"
+    },
     {
       "id": "Dhe2V8zkyel",
       "url": "https://www.threads.com/@david888.chiang/post/Dhe2V8zkyel",
@@ -240,48 +282,6 @@
       "text": "黃仁勳宣布輝達轉型為前沿 AI 模型公司，晶片改成「只租不賣」？ DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we're having trouble playing this video. Learn more",
       "publishedAt": "2026-12-25T23:19:16.203Z",
       "fetchedAt": "2026-12-26T07:19:16.203Z"
-    },
-    {
-      "id": "DhUCEWrEz29",
-      "url": "https://www.threads.com/@david888.chiang/post/DhUCEWrEz29",
-      "text": "feng leo083",
-      "publishedAt": "2026-12-24T02:28:25.742Z",
-      "fetchedAt": "2026-12-24T07:28:25.742Z"
-    },
-    {
-      "id": "DhT-keNE_HR",
-      "url": "https://www.threads.com/@david888.chiang/post/DhT-keNE_HR",
-      "text": "對啊 why Translate chencanary",
-      "publishedAt": "2026-12-24T01:28:25.742Z",
-      "fetchedAt": "2026-12-24T07:28:25.742Z"
-    },
-    {
-      "id": "DhT6_F6E6EV",
-      "url": "https://www.threads.com/@david888.chiang/post/DhT6_F6E6EV",
-      "text": "羅技的售後 是我看過有史以來最棒的廠商能做到的水準 前陣子有體驗到 Translate rrrr rrr8701",
-      "publishedAt": "2026-12-24T01:28:25.742Z",
-      "fetchedAt": "2026-12-24T07:28:25.742Z"
-    },
-    {
-      "id": "DhT3toGk7rF",
-      "url": "https://www.threads.com/@david888.chiang/post/DhT3toGk7rF",
-      "text": "大智慧 raimu minto vtuber",
-      "publishedAt": "2026-12-24T00:28:25.742Z",
-      "fetchedAt": "2026-12-24T07:28:25.742Z"
-    },
-    {
-      "id": "DhT3rDRE2xi",
-      "url": "https://www.threads.com/@david888.chiang/post/DhT3rDRE2xi",
-      "text": "raimu minto vtuber",
-      "publishedAt": "2026-12-24T00:28:25.742Z",
-      "fetchedAt": "2026-12-24T07:28:25.742Z"
-    },
-    {
-      "id": "DhT3ojsE2GE",
-      "url": "https://www.threads.com/@david888.chiang/post/DhT3ojsE2GE",
-      "text": "misshan.run",
-      "publishedAt": "2026-12-24T00:28:25.742Z",
-      "fetchedAt": "2026-12-24T07:28:25.742Z"
     }
   ]
 }
