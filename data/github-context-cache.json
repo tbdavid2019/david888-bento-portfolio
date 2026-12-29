@@ -1,22 +1,8 @@
 {
   "username": "tbdavid2019",
   "syncStatus": "ok",
-  "lastSyncedAt": "2026-12-28T08:13:46.463Z",
+  "lastSyncedAt": "2026-12-29T01:57:19.865Z",
   "repos": [
-    {
-      "id": "github-repo:888-url2md",
-      "name": "888-url2md",
-      "fullName": "tbdavid2019/888-url2md",
-      "description": "二次開發 jina-reader  賦予系統有batch url 處理能力 , 這裡可以直接使用 https://2md.david888.com",
-      "url": "https://github.com/tbdavid2019/888-url2md",
-      "homepage": "https://2md.david888.com",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 2,
-      "fork": false,
-      "featured": true,
-      "pushedAt": "2026-12-28T07:26:14Z"
-    },
     {
       "id": "github-repo:david888-bento-portfolio",
       "name": "david888-bento-portfolio",
@@ -29,7 +15,144 @@
       "stars": 0,
       "fork": false,
       "featured": true,
-      "pushedAt": "2026-12-28T01:38:34Z"
+      "pushedAt": "2026-12-29T01:56:55Z"
+    },
+    {
+      "id": "github-repo:taiwan-company-network",
+      "name": "taiwan-company-network",
+      "fullName": "tbdavid2019/taiwan-company-network",
+      "description": "公司（臺灣）彼此的關係 https://taiwan-company-network.david888.com/",
+      "url": "https://github.com/tbdavid2019/taiwan-company-network",
+      "homepage": "https://taiwan-company-network.david888.com",
+      "language": "CSS",
+      "topics": [
+        "company-network",
+        "open-data",
+        "taiwan"
+      ],
+      "stars": 0,
+      "fork": false,
+      "featured": true,
+      "pushedAt": "2026-12-29T01:55:38Z"
+    },
+    {
+      "id": "github-repo:888CloudSSH",
+      "name": "888CloudSSH",
+      "fullName": "tbdavid2019/888CloudSSH",
+      "description": "CloudSSH independent distribution with Traditional Chinese support https://ssh.david888.com",
+      "url": "https://github.com/tbdavid2019/888CloudSSH",
+      "homepage": "https://ssh.david888.com",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": true,
+      "pushedAt": "2026-12-29T01:55:35Z"
+    },
+    {
+      "id": "github-repo:888wiki",
+      "name": "888wiki",
+      "fullName": "tbdavid2019/888wiki",
+      "description": "A Markdown wiki that can be installed on Cloudflare Worker, supporting SKILL and MCP invocations.  https://wiki.david888.com",
+      "url": "https://github.com/tbdavid2019/888wiki",
+      "homepage": "https://wiki.david888.com",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 14,
+      "fork": false,
+      "featured": true,
+      "pushedAt": "2026-12-29T01:55:29Z"
+    },
+    {
+      "id": "github-repo:888keep",
+      "name": "888keep",
+      "fullName": "tbdavid2019/888keep",
+      "description": "可以在 cloudflare 上運行的 Google keep 替代品",
+      "url": "https://github.com/tbdavid2019/888keep",
+      "homepage": "https://keep.david888.com",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "fork": true,
+      "featured": true,
+      "pushedAt": "2026-12-29T01:55:27Z"
+    },
+    {
+      "id": "github-repo:chrome-webtalk",
+      "name": "chrome-webtalk",
+      "fullName": "tbdavid2019/chrome-webtalk",
+      "description": "在任何網站上與他人匿名即時聊天！在任何網站使用AI重點摘要！這是一個去中心化、無伺服器的匿名聊天瀏覽器擴充套件程序，利用 WebRTC 進行端到端加密通訊。所有資料都儲存在本地，所一你不用擔心隱私，目的是為每個網站擴展聊天室的功能。https://webtalk-nine.vercel.app/",
+      "url": "https://github.com/tbdavid2019/chrome-webtalk",
+      "homepage": "https://chromewebstore.google.com/detail/webtalk/hhhdloelamldfadfobnhdhpfmbbdppdb",
+      "language": "TypeScript",
+      "topics": [
+        "chrome",
+        "chrome-extension"
+      ],
+      "stars": 1,
+      "fork": false,
+      "featured": true,
+      "pushedAt": "2026-12-29T01:54:45Z"
+    },
+    {
+      "id": "github-repo:888-url2md",
+      "name": "888-url2md",
+      "fullName": "tbdavid2019/888-url2md",
+      "description": "二次開發 jina-reader  賦予系統有batch url 處理能力 , 這裡可以直接使用 https://2md.david888.com",
+      "url": "https://github.com/tbdavid2019/888-url2md",
+      "homepage": "https://2md.david888.com",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 2,
+      "fork": false,
+      "featured": true,
+      "pushedAt": "2026-12-29T00:53:29Z"
+    },
+    {
+      "id": "github-repo:moobook-888-launcher",
+      "name": "moobook-888-launcher",
+      "fullName": "tbdavid2019/moobook-888-launcher",
+      "description": "MOMOBOOK 改機 Minimal molauncher — momoBOOK 開放式改機全套方案 & E-Ink 閱讀桌面",
+      "url": "https://github.com/tbdavid2019/moobook-888-launcher",
+      "homepage": "",
+      "language": "Kotlin",
+      "topics": [],
+      "stars": 23,
+      "fork": true,
+      "featured": true,
+      "pushedAt": "2026-12-28T21:07:50Z"
+    },
+    {
+      "id": "github-repo:openclaw-docs-skill",
+      "name": "openclaw-docs-skill",
+      "fullName": "tbdavid2019/openclaw-docs-skill",
+      "description": "npx -y openclaw-docs-skill@latest 自動每日更新, 讓你的LLM有面對openclaw疑難雜症處理的能力。This is an Agent Skill designed for AI coding assistants (like Claude with Antigravity). Once installed, the AI assistant gains deep knowledge of OpenClaw and can help you",
+      "url": "https://github.com/tbdavid2019/openclaw-docs-skill",
+      "homepage": "npx -y openclaw-docs-skill@latest",
+      "language": "Python",
+      "topics": [
+        "openclaw",
+        "openclaw-skills",
+        "skill"
+      ],
+      "stars": 33,
+      "fork": false,
+      "featured": true,
+      "pushedAt": "2026-12-28T12:43:14Z"
+    },
+    {
+      "id": "github-repo:paper-daily",
+      "name": "paper-daily",
+      "fullName": "tbdavid2019/paper-daily",
+      "description": "學術論文追蹤器 https://tbdavid2019.github.io/paper-daily/",
+      "url": "https://github.com/tbdavid2019/paper-daily",
+      "homepage": "https://tbdavid2019.github.io/paper-daily/",
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": true,
+      "pushedAt": "2026-12-28T09:38:16Z"
     },
     {
       "id": "github-repo:888news",
@@ -43,7 +166,7 @@
       "stars": 1,
       "fork": false,
       "featured": true,
-      "pushedAt": "2026-12-27T23:32:42Z"
+      "pushedAt": "2026-12-28T09:18:16Z"
     },
     {
       "id": "github-repo:github-status",
@@ -66,41 +189,6 @@
       "pushedAt": "2026-12-27T22:27:15Z"
     },
     {
-      "id": "github-repo:taiwan-company-network",
-      "name": "taiwan-company-network",
-      "fullName": "tbdavid2019/taiwan-company-network",
-      "description": "公司（臺灣）彼此的關係 https://taiwan-company-network.david888.com/",
-      "url": "https://github.com/tbdavid2019/taiwan-company-network",
-      "homepage": "https://taiwan-company-network.david888.com",
-      "language": "CSS",
-      "topics": [
-        "company-network",
-        "open-data",
-        "taiwan"
-      ],
-      "stars": 0,
-      "fork": false,
-      "featured": true,
-      "pushedAt": "2026-12-27T04:30:21Z"
-    },
-    {
-      "id": "github-repo:chrome-webtalk",
-      "name": "chrome-webtalk",
-      "fullName": "tbdavid2019/chrome-webtalk",
-      "description": "在任何網站上與他人匿名即時聊天！在任何網站使用AI重點摘要！這是一個去中心化、無伺服器的匿名聊天瀏覽器擴充套件程序，利用 WebRTC 進行端到端加密通訊。所有資料都儲存在本地，所一你不用擔心隱私，目的是為每個網站擴展聊天室的功能。https://webtalk-nine.vercel.app/",
-      "url": "https://github.com/tbdavid2019/chrome-webtalk",
-      "homepage": "https://chromewebstore.google.com/detail/webtalk/hhhdloelamldfadfobnhdhpfmbbdppdb",
-      "language": "TypeScript",
-      "topics": [
-        "chrome",
-        "chrome-extension"
-      ],
-      "stars": 1,
-      "fork": false,
-      "featured": true,
-      "pushedAt": "2026-12-26T13:54:33Z"
-    },
-    {
       "id": "github-repo:888ip",
       "name": "888ip",
       "fullName": "tbdavid2019/888ip",
@@ -113,48 +201,6 @@
       "fork": false,
       "featured": true,
       "pushedAt": "2026-12-26T13:42:00Z"
-    },
-    {
-      "id": "github-repo:888wiki",
-      "name": "888wiki",
-      "fullName": "tbdavid2019/888wiki",
-      "description": "A Markdown wiki that can be installed on Cloudflare Worker, supporting SKILL and MCP invocations.  https://wiki.david888.com",
-      "url": "https://github.com/tbdavid2019/888wiki",
-      "homepage": "https://wiki.david888.com",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 14,
-      "fork": false,
-      "featured": true,
-      "pushedAt": "2026-12-26T13:39:27Z"
-    },
-    {
-      "id": "github-repo:888CloudSSH",
-      "name": "888CloudSSH",
-      "fullName": "tbdavid2019/888CloudSSH",
-      "description": "CloudSSH independent distribution with Traditional Chinese support https://ssh.david888.com",
-      "url": "https://github.com/tbdavid2019/888CloudSSH",
-      "homepage": "https://ssh.david888.com",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": true,
-      "pushedAt": "2026-12-26T13:39:00Z"
-    },
-    {
-      "id": "github-repo:888keep",
-      "name": "888keep",
-      "fullName": "tbdavid2019/888keep",
-      "description": "可以在 cloudflare 上運行的 Google keep 替代品",
-      "url": "https://github.com/tbdavid2019/888keep",
-      "homepage": "https://keep.david888.com",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "fork": true,
-      "featured": true,
-      "pushedAt": "2026-12-26T13:37:35Z"
     },
     {
       "id": "github-repo:888a2a",
@@ -199,20 +245,6 @@
       "pushedAt": "2026-12-26T13:24:36Z"
     },
     {
-      "id": "github-repo:moobook-888-launcher",
-      "name": "moobook-888-launcher",
-      "fullName": "tbdavid2019/moobook-888-launcher",
-      "description": "MOMOBOOK 改機 Minimal molauncher — momoBOOK 開放式改機全套方案 & E-Ink 閱讀桌面",
-      "url": "https://github.com/tbdavid2019/moobook-888-launcher",
-      "homepage": "",
-      "language": "Kotlin",
-      "topics": [],
-      "stars": 23,
-      "fork": true,
-      "featured": true,
-      "pushedAt": "2026-12-26T10:36:06Z"
-    },
-    {
       "id": "github-repo:stockbot",
       "name": "stockbot",
       "fullName": "tbdavid2019/stockbot",
@@ -230,36 +262,97 @@
       "pushedAt": "2026-12-26T10:27:55Z"
     },
     {
-      "id": "github-repo:openclaw-docs-skill",
-      "name": "openclaw-docs-skill",
-      "fullName": "tbdavid2019/openclaw-docs-skill",
-      "description": "npx -y openclaw-docs-skill@latest 自動每日更新, 讓你的LLM有面對openclaw疑難雜症處理的能力。This is an Agent Skill designed for AI coding assistants (like Claude with Antigravity). Once installed, the AI assistant gains deep knowledge of OpenClaw and can help you",
-      "url": "https://github.com/tbdavid2019/openclaw-docs-skill",
-      "homepage": "npx -y openclaw-docs-skill@latest",
-      "language": "Python",
-      "topics": [
-        "openclaw",
-        "openclaw-skills",
-        "skill"
-      ],
-      "stars": 33,
-      "fork": false,
-      "featured": true,
-      "pushedAt": "2026-12-25T11:16:02Z"
-    },
-    {
-      "id": "github-repo:paper-daily",
-      "name": "paper-daily",
-      "fullName": "tbdavid2019/paper-daily",
-      "description": "學術論文追蹤器 https://tbdavid2019.github.io/paper-daily/",
-      "url": "https://github.com/tbdavid2019/paper-daily",
-      "homepage": "https://tbdavid2019.github.io/paper-daily/",
-      "language": "Python",
+      "id": "github-repo:888travel",
+      "name": "888travel",
+      "fullName": "tbdavid2019/888travel",
+      "description": "Personal travel hub with full Traditional Chinese (繁體中文) & English i18n support",
+      "url": "https://github.com/tbdavid2019/888travel",
+      "homepage": "https://travel.david888.com/",
+      "language": "HTML",
       "topics": [],
       "stars": 0,
       "fork": false,
-      "featured": true,
-      "pushedAt": "2026-12-25T08:52:14Z"
+      "featured": false,
+      "pushedAt": "2026-12-29T01:57:16Z"
+    },
+    {
+      "id": "github-repo:line-liff-namecard",
+      "name": "line-liff-namecard",
+      "fullName": "tbdavid2019/line-liff-namecard",
+      "description": "LINE 名片人 liff版本",
+      "url": "https://github.com/tbdavid2019/line-liff-namecard",
+      "homepage": "https://tbdavid2019.github.io/line-liff-namecard/",
+      "language": "Pug",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-29T01:56:34Z"
+    },
+    {
+      "id": "github-repo:888box",
+      "name": "888box",
+      "fullName": "tbdavid2019/888box",
+      "description": "圖床和影片床－https://box.david888.com",
+      "url": "https://github.com/tbdavid2019/888box",
+      "homepage": "https://box.david888.com",
+      "language": "PHP",
+      "topics": [
+        "box",
+        "drive",
+        "dropbox",
+        "s3"
+      ],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-29T01:55:33Z"
+    },
+    {
+      "id": "github-repo:tw_road_fix_map",
+      "name": "tw_road_fix_map",
+      "fullName": "tbdavid2019/tw_road_fix_map",
+      "description": "台灣施工地圖",
+      "url": "https://github.com/tbdavid2019/tw_road_fix_map",
+      "homepage": "https://tbdavid2019.github.io/tw_road_fix_map/",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-29T01:55:03Z"
+    },
+    {
+      "id": "github-repo:888desturl",
+      "name": "888desturl",
+      "fullName": "tbdavid2019/888desturl",
+      "description": "網址跳轉追蹤工具 url.david888.com",
+      "url": "https://github.com/tbdavid2019/888desturl",
+      "homepage": "https://url.david888.com",
+      "language": "JavaScript",
+      "topics": [
+        "url",
+        "url-shortener",
+        "urlchecker"
+      ],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-29T01:54:13Z"
+    },
+    {
+      "id": "github-repo:888tools",
+      "name": "888tools",
+      "fullName": "tbdavid2019/888tools",
+      "description": "台灣香港獨有工具：繁體簡體轉換/貓狗生日/QR等20餘種 ．https://tool.david888.com",
+      "url": "https://github.com/tbdavid2019/888tools",
+      "homepage": "https://tool.david888.com",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "fork": false,
+      "featured": false,
+      "pushedAt": "2026-12-29T01:52:24Z"
     },
     {
       "id": "github-repo:8882fa",
@@ -318,38 +411,6 @@
       "pushedAt": "2026-12-28T02:45:17Z"
     },
     {
-      "id": "github-repo:tw_road_fix_map",
-      "name": "tw_road_fix_map",
-      "fullName": "tbdavid2019/tw_road_fix_map",
-      "description": "台灣施工地圖",
-      "url": "https://github.com/tbdavid2019/tw_road_fix_map",
-      "homepage": "https://tbdavid2019.github.io/tw_road_fix_map/",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-28T02:33:46Z"
-    },
-    {
-      "id": "github-repo:888desturl",
-      "name": "888desturl",
-      "fullName": "tbdavid2019/888desturl",
-      "description": "網址跳轉追蹤工具 url.david888.com",
-      "url": "https://github.com/tbdavid2019/888desturl",
-      "homepage": "https://url.david888.com",
-      "language": "JavaScript",
-      "topics": [
-        "url",
-        "url-shortener",
-        "urlchecker"
-      ],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-28T02:21:11Z"
-    },
-    {
       "id": "github-repo:ec2onoff",
       "name": "ec2onoff",
       "fullName": "tbdavid2019/ec2onoff",
@@ -390,25 +451,6 @@
       "fork": false,
       "featured": false,
       "pushedAt": "2026-12-26T14:06:10Z"
-    },
-    {
-      "id": "github-repo:888box",
-      "name": "888box",
-      "fullName": "tbdavid2019/888box",
-      "description": "圖床和影片床－https://box.david888.com",
-      "url": "https://github.com/tbdavid2019/888box",
-      "homepage": "https://box.david888.com",
-      "language": "PHP",
-      "topics": [
-        "box",
-        "drive",
-        "dropbox",
-        "s3"
-      ],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-26T14:06:05Z"
     },
     {
       "id": "github-repo:dailyweeklyReport",
@@ -554,48 +596,6 @@
       "fork": false,
       "featured": false,
       "pushedAt": "2026-12-26T13:48:36Z"
-    },
-    {
-      "id": "github-repo:chrome-change-fonts",
-      "name": "chrome-change-fonts",
-      "fullName": "tbdavid2019/chrome-change-fonts",
-      "description": "Chrome Extension: Change the font family of any website. 用你喜歡的字體閱讀網站",
-      "url": "https://github.com/tbdavid2019/chrome-change-fonts",
-      "homepage": "https://chromewebstore.google.com/detail/website-font-changer-333/ilmdkfomedcdolkiiagifgmgohahlmoi?authuser=0&hl=zh-TW",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-26T13:48:35Z"
-    },
-    {
-      "id": "github-repo:ai-avatar-bot",
-      "name": "ai-avatar-bot",
-      "fullName": "tbdavid2019/ai-avatar-bot",
-      "description": "可一行嵌入任何網站的 Live2D 語音 AI 虛擬人元件 — 皮肉分離、零金鑰、神經語音可選",
-      "url": "https://github.com/tbdavid2019/ai-avatar-bot",
-      "homepage": "https://ai-avatar-bot-two.vercel.app",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-26T13:48:28Z"
-    },
-    {
-      "id": "github-repo:rag-chat-2025",
-      "name": "rag-chat-2025",
-      "fullName": "tbdavid2019/rag-chat-2025",
-      "description": "Google Gemini API 所推出的檔案檢索（File Search）功能，透過向量化與自動化RAG 流程，讓企業能更迅速地將非結構化資料轉化為可查詢的智慧資產。",
-      "url": "https://github.com/tbdavid2019/rag-chat-2025",
-      "homepage": "",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "featured": false,
-      "pushedAt": "2026-12-26T13:45:50Z"
     }
   ]
 }

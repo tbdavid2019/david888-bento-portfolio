@@ -1,7 +1,19 @@
 {
   "syncStatus": "ok",
-  "lastSyncedAt": "2026-12-28T08:13:46.463Z",
+  "lastSyncedAt": "2026-12-29T01:57:19.865Z",
   "blog": [
+    {
+      "id": "blog:https://blog.david888.com/yi-ke-jia-zhi-shu-shi-zhao-mei-yuan-jie-kai-fan-wu-zhi-wu-qiang-lao-long-yu-wu-li-jie-bai-nian-pian-ju/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "一克價值數十兆美元？揭開反物質「無牆牢籠」與物理界百年騙局",
+      "summary": "📌 一克價值數十兆美元？揭開反物質「無牆牢籠」與物理界百年騙局 ⓵ 【容易懂 Easy Know】 想像你手上有一顆極度危險的小滾珠，只要碰到任何東西（連裝它的盒子都算），就會瞬間化成一道強光爆炸消失！那我們要怎麼抓住它？科學家發現，根本不能用實體的盒子裝，而是要打造一個「沒有牆的隱形力場牢籠」。利用電場把小滾珠上下夾住，再用磁場讓它在中間像陀螺一樣高速繞圈圈，讓它永遠懸浮在半空中碰不到四周。這座看不見的牢籠，就是人類用來困住宇宙中最昂貴物質——「反物質」的超強陷阱！ ⓶ 【總結 Overall Summary】 反物質帶有與常規物質相反的電荷，兩者…",
+      "url": "https://blog.david888.com/yi-ke-jia-zhi-shu-shi-zhao-mei-yuan-jie-kai-fan-wu-zhi-wu-qiang-lao-long-yu-wu-li-jie-bai-nian-pian-ju/",
+      "publishedAt": "2026-12-28T10:31:17.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
     {
       "id": "blog:https://blog.david888.com/gao-sheng-kan-ren-zhi-shi-qian-zou-shi-dan-fo-jiao-shou-jing-bao-ai-ju-tou-de-zhong-ji-mu-biao-jing-shi-gai-zao-ren-lei-da-nao/",
       "source": "blog",
@@ -106,18 +118,6 @@
       "summary": "📌 螢幕對面根本不是人？AI垃圾吞噬社群真相，全球實名制真能拯救網路嗎 ⓵ 【容易懂 Easy Know】 想像你走進一間熱鬧的遊樂園，身邊有人在排隊聊天、有人在台上唱歌、有人熱心教你做點心。你覺得這裡好溫馨，但突然燈光一亮，你才發現除了你之外，台上的歌手、教做菜的老師，甚至身邊跟你聊得起勁的路人，全部都是背後貼著發條的「機器人假人」，只有老闆一個人躲在售票亭偷偷數錢。 這就是現在網際網路面臨的怪現象！大量由 AI 自動製造的假影片、假音樂和機器人留言塞滿了社群，讓我們再也分不清螢幕對面究竟是真人，還是電腦算出來的幻影。 ⓶ 【總結 Overall…",
       "url": "https://blog.david888.com/ying-mu-dui-mian-gen-ben-bu-shi-ren-aila-ji-tun-shi-she-qun-zhen-xiang-quan-qiu-shi-ming-zhi-zhen-neng-zheng-jiu-wang-lu-ma/",
       "publishedAt": "2026-12-27T10:46:11.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/tou-wen-zi-dsong-dou-fu-na-bei-shui-mei-sa-feng-tian-shi-ce-jie-kai-ae86yi-ruo-sheng-qiang-de-wu-li-zhen-xiang/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "頭文字D送豆腐那杯水沒灑？豐田實測揭開AE86以弱勝強的物理真相",
-      "summary": "📌 頭文字D送豆腐那杯水沒灑？豐田實測揭開AE86以弱勝強的物理真相 ⓵ 【容易懂 Easy Know】 想像你雙手端著一碗滿到邊緣的熱湯走路，如果走得快但腳步非常平穩，湯其實不會灑；但如果你走走停停、突然猛轉身，湯就會立刻濺出來。《頭文字D》裡拓海車上放的那杯水，父親並不是要他「開慢車」，而是逼他轉方向盤、踩煞車與油門時都要超級「平順」。 在多彎的下坡山路上，輪胎的抓地力就像每個月固定的零用錢，轉彎和加速都要從這裡扣。大馬力的跑車一踩油門，零用錢一下子就透支打滑；反而是馬力小的小車，能把抓地力一分不差地完全用在過彎上，這就是老舊小車能緊咬超級跑車的…",
-      "url": "https://blog.david888.com/tou-wen-zi-dsong-dou-fu-na-bei-shui-mei-sa-feng-tian-shi-ce-jie-kai-ae86yi-ruo-sheng-qiang-de-wu-li-zhen-xiang/",
-      "publishedAt": "2026-12-27T08:52:11.000Z",
       "tags": [
         "blog"
       ]
