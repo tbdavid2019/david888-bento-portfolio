@@ -1,8 +1,36 @@
 {
   "sourceUrl": "https://www.threads.com/@david888.chiang",
   "syncStatus": "ok",
-  "lastSyncedAt": "2026-12-29T08:22:42.276Z",
+  "lastSyncedAt": "2026-12-30T07:57:41.546Z",
   "entries": [
+    {
+      "id": "Dhjqr6vJVZB",
+      "url": "https://www.threads.com/@david888.chiang/post/Dhjqr6vJVZB",
+      "text": "只有 2.6 GB 的小模型，評測平均贏過 14.3 GB 的 24B 大模型，M4 Max 上每秒 114.9 詞元。零額外參數改 KV 快取就做到。大模型還值得堆嗎？ DAVID888 Daily 12/30 Translate Sorry, we're having trouble playing this video. Learn more",
+      "publishedAt": "2026-12-30T03:57:41.546Z",
+      "fetchedAt": "2026-12-30T07:57:41.546Z"
+    },
+    {
+      "id": "DhjqlFTpVJP",
+      "url": "https://www.threads.com/@david888.chiang/post/DhjqlFTpVJP",
+      "text": "一個匿名倉庫宣稱用 Lean 4 證出了朗蘭茲互反律與大黎曼猜想，三萬七千行程式碼一次打下九大難題。但編譯過關只能證明邏輯自洽，定義寫錯全盤皆空。你信嗎？ DAVID888 Daily 12/30 Translate Sorry, we're having trouble playing this video. Learn more",
+      "publishedAt": "2026-12-30T03:57:41.546Z",
+      "fetchedAt": "2026-12-30T07:57:41.546Z"
+    },
+    {
+      "id": "DhjqarAp96z",
+      "url": "https://www.threads.com/@david888.chiang/post/DhjqarAp96z",
+      "text": "不用密碼、只動一個環境變數，就能在主流 Linux 拿到 Root。glibc 這個潛伏 26 年的漏洞，Debian 12、Ubuntu 22.04 實測提權成功率高達二分之一。你的伺服器更新了嗎？ DAVID888 Daily 12/30 Translate Sorry, we're having trouble playing this video. Learn more",
+      "publishedAt": "2026-12-30T03:57:41.546Z",
+      "fetchedAt": "2026-12-30T07:57:41.546Z"
+    },
+    {
+      "id": "DhjYYNFk7OM",
+      "url": "https://www.threads.com/@david888.chiang/post/DhjYYNFk7OM",
+      "text": "太刺激了 Gemini 4 兩款模型程式碼遭竊 Translate",
+      "publishedAt": "2026-12-30T00:57:41.546Z",
+      "fetchedAt": "2026-12-30T07:57:41.546Z"
+    },
     {
       "id": "DhhK4SEpTK2",
       "url": "https://www.threads.com/@david888.chiang/post/DhhK4SEpTK2",
@@ -253,34 +281,6 @@
       "url": "https://www.threads.com/@david888.chiang/post/DhY99PSk77c",
       "text": "Fun elsonwei1439 哥布林",
       "publishedAt": "2026-12-26T00:19:16.203Z",
-      "fetchedAt": "2026-12-26T07:19:16.203Z"
-    },
-    {
-      "id": "DhY9FNwzxOw",
-      "url": "https://www.threads.com/@david888.chiang/post/DhY9FNwzxOw",
-      "text": "Shellvetica 把整個 Unix 終端塞進字型裡，用 OpenType calt 串接 14,000 條規則，荒謬的邊緣運算。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we're having trouble playing this video. Learn more",
-      "publishedAt": "2026-12-26T00:19:16.203Z",
-      "fetchedAt": "2026-12-26T07:19:16.203Z"
-    },
-    {
-      "id": "DhY8pMTT0t_",
-      "url": "https://www.threads.com/@david888.chiang/post/DhY8pMTT0t_",
-      "text": "社群讓原生 macOS 跑上 Arm，連 Apple 核心寫死的 64 核心上限都修補掉，硬核浪漫。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we're having trouble playing this video. Learn more",
-      "publishedAt": "2026-12-26T00:19:16.203Z",
-      "fetchedAt": "2026-12-26T07:19:16.203Z"
-    },
-    {
-      "id": "DhY8U6gTTZl",
-      "url": "https://www.threads.com/@david888.chiang/post/DhY8U6gTTZl",
-      "text": "Neutrino-2 把 26.4B 參數模型用次 2 位元量化壓到 4.8GB，推論極限的工程藝術。 DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we're having trouble playing this video. Learn more",
-      "publishedAt": "2026-12-26T00:19:16.203Z",
-      "fetchedAt": "2026-12-26T07:19:16.203Z"
-    },
-    {
-      "id": "DhY6JZFzZD7",
-      "url": "https://www.threads.com/@david888.chiang/post/DhY6JZFzZD7",
-      "text": "黃仁勳宣布輝達轉型為前沿 AI 模型公司，晶片改成「只租不賣」？ DAVID888 Daily 12/25 單點故事，完整版在 podcast.david888.com Translate Sorry, we're having trouble playing this video. Learn more",
-      "publishedAt": "2026-12-25T23:19:16.203Z",
       "fetchedAt": "2026-12-26T07:19:16.203Z"
     }
   ]
