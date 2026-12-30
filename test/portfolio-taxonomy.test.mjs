@@ -118,3 +118,9 @@ test('links Taiwan Tender to its live custom domain site', () => {
   assert.equal(tender?.repoUrl, 'https://github.com/tbdavid2019/taiwan-tender');
   assert.equal(tender?.hidden, undefined);
 });
+
+test('links 888travel to its live custom domain site', () => {
+  const travel = links.find((item) => item.repoUrl === 'https://github.com/tbdavid2019/888travel');
+  assert.equal(travel?.url, 'https://travel.david888.com/');
+  assert.equal(travel?.hidden, undefined);
+});
