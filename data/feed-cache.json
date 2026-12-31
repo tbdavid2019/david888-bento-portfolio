@@ -1,7 +1,19 @@
 {
   "syncStatus": "ok",
-  "lastSyncedAt": "2026-12-30T07:57:41.546Z",
+  "lastSyncedAt": "2026-12-31T07:58:43.417Z",
   "blog": [
+    {
+      "id": "blog:https://blog.david888.com/6ceng-yin-xing-zhu-dao-li/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "6層隱形主導力",
+      "summary": "L01 無聲定錨 他講話時你不要看眼睛，盯他的額頭三角區(Power Triangle) 1-2秒。對方會莫名感到壓力，覺得你是高位者。 L02 假話植入 / 缺陷錨定 真話裡摻一點點假，最容易讓人信。技巧是加一個防禦性細節，例如「那天我手心全是汗，杯子都打翻了」。 故意暴露小弱點，反而信任度暴增，別人就不會去安檢你的核心謊言。 L03 負面轉框架 犯錯別說「抱歉」。 把 遲到/犯錯/推遲 轉成 謝謝你願意等我，讓你受苦了。 這招叫 行為+品格分離：你等了 = 你是有耐心的人，他為了符合這個新身份，就會原諒並配合。 L04 決策解剖 / 內感受決策法…",
+      "url": "https://blog.david888.com/6ceng-yin-xing-zhu-dao-li/",
+      "publishedAt": "2026-12-31T04:22:47.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
     {
       "id": "blog:https://blog.david888.com/bai-yue-dan-gong-yue-qing-yue-hao-zi-shen-shan-you-jie-mi-bao-ming-qing-dan-wei-he-wo-fang-qi-yue-ye-bei-xin-huan-da-bao/",
       "source": "blog",
@@ -109,21 +121,21 @@
       "tags": [
         "blog"
       ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/nao-jing-pian-shou-shu-yi-ge-yue-tuo-xian-85-jie-kai-ma-si-ke-shou-wei-shou-shi-zhe-zhong-huo-xin-sheng-yu-guan-ji-wei-ji/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "腦晶片手術一個月脫線85%！揭開馬斯克首位受試者重獲新生與關機危機",
-      "summary": "📌 腦晶片手術一個月脫線85%！揭開馬斯克首位受試者重獲新生與關機危機 ⓵ 【容易懂 Easy Know】 想像你的大腦不是堅硬的電腦零件，而是一塊軟綿綿、像布丁一樣隨著心跳和呼吸不斷晃動的奇異果。馬斯克公司的機器人把幾十根細得像蜘蛛絲的電線插進全身癱瘓的諾蘭腦中，讓他能用意念打電動、滑滑鼠。但手術才一個月，大腦晃動就讓八成以上的電線滑脫了！醫生擔心再開一次刀太危險而拒絕重裝，工程師最後靠著修改電腦演算法，聽大腦神經的「大合唱」奇蹟救回游標控制。腦機科技雖然神奇，但面對人體結構與商業規範，仍有許多超乎想像的挑戰。 ⓶ 【總結 Overall Summ…",
-      "url": "https://blog.david888.com/nao-jing-pian-shou-shu-yi-ge-yue-tuo-xian-85-jie-kai-ma-si-ke-shou-wei-shou-shi-zhe-zhong-huo-xin-sheng-yu-guan-ji-wei-ji/",
-      "publishedAt": "2026-12-28T03:17:07.000Z",
-      "tags": [
-        "blog"
-      ]
     }
   ],
   "podcast": [
+    {
+      "id": "podcast:https://podcast.david888.com/post/2026-12-31",
+      "source": "podcast",
+      "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
+      "title": "2026-12-31 面試考題索取全磁碟權限引爆公憤、程式碼不靠神經網路擊敗 AlexNet",
+      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-31 HackerRank要求候選人開啟macOS全磁碟存取權限才能考九十分鐘程式測驗，在HN引爆資安與求職壓力的激烈交鋒；跨年期間全球一百四十個機構因網路威脅暫時關站，連終端機都能成指紋追蹤破口。另外，演算法代理不靠神經網路就在ImageNet擊敗AlexNet，形式化驗證編譯器Unute、Ladybird Windows版與開源語音模型VoxCPM2也同步登場。",
+      "url": "https://podcast.david888.com/post/2026-12-31",
+      "publishedAt": "2026-12-31T00:30:49.000Z",
+      "tags": [
+        "podcast"
+      ]
+    },
     {
       "id": "podcast:https://podcast.david888.com/post/2026-12-30",
       "source": "podcast",
@@ -228,18 +240,6 @@
       "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-21 今日科技圈火藥味十足！主打封鎖 Anthropic 流量的 GitHub 專案衝上熱榜卻突遭作者清空，惡搞拒答機器人 Claudn't 隨即爆紅；OpenAI 拋出近九百頁 BSD 猜想證明卻因缺乏 Lean 形式化驗證引爆激辯；TypeScript 7.1 推出全新 Content Mapper API 改寫靜態檢查架構，還有超低價 DeepSeek 代理與反指紋封鎖爭議，一起來聽兩位主持人的深度交鋒。",
       "url": "https://podcast.david888.com/post/2026-12-21",
       "publishedAt": "2026-12-21T00:30:48.000Z",
-      "tags": [
-        "podcast"
-      ]
-    },
-    {
-      "id": "podcast:https://podcast.david888.com/post/2026-12-20",
-      "source": "podcast",
-      "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
-      "title": "2026-12-20 Anthropic封鎖預訓練研究引爆科學自由論戰、Wix扣押網域再現數位主權危機",
-      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-20 Anthropic 宣布在公開模型封鎖大型語言模型預訓練研究並保留內部模型權限，點燃科學自由論戰與抵制授權潮；Opus 5.5 生物安全誤殺與 Rattle 驗證解析器漏洞也成焦點。此外，Wix 遭控退款鎖帳並扣押網域、GitLab 導入後量子 SSH、Linux 驅動讓 M5 Max 順跑《電馭叛客 2077》達 72 FPS，還有 Google 開源人體模型 GNM 與經典玩具 Bongo Cat 登場。",
-      "url": "https://podcast.david888.com/post/2026-12-20",
-      "publishedAt": "2026-12-20T00:30:48.000Z",
       "tags": [
         "podcast"
       ]
