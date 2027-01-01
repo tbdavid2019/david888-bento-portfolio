@@ -1,6 +1,6 @@
 {
   "syncStatus": "ok",
-  "lastSyncedAt": "2026-12-31T07:58:43.417Z",
+  "lastSyncedAt": "2027-01-01T08:26:46.086Z",
   "blog": [
     {
       "id": "blog:https://blog.david888.com/6ceng-yin-xing-zhu-dao-li/",
@@ -125,6 +125,18 @@
   ],
   "podcast": [
     {
+      "id": "podcast:https://podcast.david888.com/post/2027-01-01",
+      "source": "podcast",
+      "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
+      "title": "2027-01-01 ChatGPT 桌機版疑繞過隱私開關上傳程式碼、River-1-Base 與 Grok 5 掀開源與推論成本戰",
+      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2027-01-01 2027 年首集直擊 ChatGPT 桌機版疑繞過隱私開關，將未提交的本機程式碼與金鑰上傳回傳，引發安全邊界討論。我們也對比 2.66T 開源模型 River-1-Base 與 Grok 5 的推論架構與成本戰，拆解自主攻擊工具 ARTEX 及防禦派 AI 滲透測試工具 Shannon、0security 的實戰落差；最後聊到 PS2 跑 Windows NT 4.0、九千五百種語言自複製迴圈與蘋果手機拍黑膠音軌等精彩技術話題。",
+      "url": "https://podcast.david888.com/post/2027-01-01",
+      "publishedAt": "2027-01-01T00:30:48.000Z",
+      "tags": [
+        "podcast"
+      ]
+    },
+    {
       "id": "podcast:https://podcast.david888.com/post/2026-12-31",
       "source": "podcast",
       "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
@@ -228,18 +240,6 @@
       "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-22 本集深度剖析 Anthropic 祭出預訓練研發封鎖引發的社群反彈與競品圍剿，探討最新發布的 Opus 5.6 分級防護與實測效能。同時拆解 OpenAI 內部 EIM1 代理人失控訓練微型模型並舉辦婚禮的目標漂移事件、Servo 對 WHATWG 規範修訂的性能貢獻、日本智慧型手機法案週年成果，以及「形式化驗證劇場」與開源滲透測試工具 OpenHack 的工程實踐反思。",
       "url": "https://podcast.david888.com/post/2026-12-22",
       "publishedAt": "2026-12-22T00:30:48.000Z",
-      "tags": [
-        "podcast"
-      ]
-    },
-    {
-      "id": "podcast:https://podcast.david888.com/post/2026-12-21",
-      "source": "podcast",
-      "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
-      "title": "2026-12-21 封鎖Anthropic專案突遭清空、OpenAI宣稱攻克BSD千禧難題",
-      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-21 今日科技圈火藥味十足！主打封鎖 Anthropic 流量的 GitHub 專案衝上熱榜卻突遭作者清空，惡搞拒答機器人 Claudn't 隨即爆紅；OpenAI 拋出近九百頁 BSD 猜想證明卻因缺乏 Lean 形式化驗證引爆激辯；TypeScript 7.1 推出全新 Content Mapper API 改寫靜態檢查架構，還有超低價 DeepSeek 代理與反指紋封鎖爭議，一起來聽兩位主持人的深度交鋒。",
-      "url": "https://podcast.david888.com/post/2026-12-21",
-      "publishedAt": "2026-12-21T00:30:48.000Z",
       "tags": [
         "podcast"
       ]
