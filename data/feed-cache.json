@@ -1,7 +1,55 @@
 {
   "syncStatus": "ok",
-  "lastSyncedAt": "2027-01-01T08:26:46.086Z",
+  "lastSyncedAt": "2027-01-02T07:46:44.983Z",
   "blog": [
+    {
+      "id": "blog:https://blog.david888.com/mao-mi-dui-nan-sheng-jiao-bu-ting-bu-shi-yin-wei-ai-dong-wu-xing-wei-xue-jie-kai-miao-xing-ren-de-can-ku-zhen-xiang/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "貓咪對男生叫不停不是因為愛？動物行為學揭開喵星人的殘酷真相",
+      "summary": "📌 貓咪對男生叫不停不是因為愛？動物行為學揭開喵星人的殘酷真相 ⓵ 【容易懂 Easy Know】 想像你在跟朋友玩比手畫腳，如果對方很聰明敏銳，你只要眨個眼睛、動動手指，他就立刻猜到你想喝水；但如果對方是個超級大木頭，你比了半天他都一臉問號，你最後是不是只能無奈地拿起大聲公對他大吼？ 貓咪也是這樣！科學家發現，貓咪迎接男主人時叫個不停，可能不是因為特別愛他，而是因為女生通常很懂貓，貓咪只要稍微揮個尾巴女生就心領神會；但男生常常看不懂貓咪的細微動作，逼得貓咪只好切換成「廣播模式」，用叫聲大聲提醒男性飼主快點服務！ ⓶ 【總結 Overall Summ…",
+      "url": "https://blog.david888.com/mao-mi-dui-nan-sheng-jiao-bu-ting-bu-shi-yin-wei-ai-dong-wu-xing-wei-xue-jie-kai-miao-xing-ren-de-can-ku-zhen-xiang/",
+      "publishedAt": "2027-01-01T22:46:33.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/di-di-ju-ran-cang-zhu-xia-yu-de-sen-lin-jie-kai-shi-jie-zui-da-han-song-dong-yu-yuan-gu-sheng-tai-zhi-mi/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "地底居然藏著下雨的森林？揭開世界最大韓松洞與遠古生態之謎",
+      "summary": "📌 地底居然藏著下雨的森林？揭開世界最大韓松洞與遠古生態之謎 ⓵ 【容易懂 Easy Know】 想像地底下藏著一個像電影《阿凡達》一樣的「秘密王國」！位於越南的韓松洞是全世界已知最大的天然洞穴，大到甚至能塞進一整排摩天大樓。 更神奇的是，因為洞穴空間太龐大、上方岩壁崩塌透光，洞裡竟然自成一套獨立的天氣系統——它有自己的河流與地下森林，水氣蒸發聚集成雲，甚至還會在洞穴裡面「下雨」！住在這裡的小動物因為數百萬年不見天日，紛紛把眼睛和體色都「退化」掉了，全變成了半透明、看不見的雪白小精靈，就像一座與世隔絕的地下侏儸紀公園！ ⓶ 【總結 Overall S…",
+      "url": "https://blog.david888.com/di-di-ju-ran-cang-zhu-xia-yu-de-sen-lin-jie-kai-shi-jie-zui-da-han-song-dong-yu-yuan-gu-sheng-tai-zhi-mi/",
+      "publishedAt": "2027-01-01T14:09:42.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/ming-ming-kan-de-jian-que-deng-bu-shang-jie-kai-nan-mei-gui-ya-na-gao-di-wu-fa-bei-ren-lei-wan-quan-tan-suo-de-mi-mi/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "明明看得見卻登不上？揭開南美圭亞那高地無法被人類完全探索的秘密",
+      "summary": "📌 明明看得見卻登不上？揭開南美圭亞那高地無法被人類完全探索的秘密 ⓵ 【容易懂 Easy Know】 想像一下，地球上有超過一百座像是「被巨刀切平」的巨大積木桌面，周圍全都是高達上千公尺、直挺挺的垂直懸崖，就像兩棟台北 101 疊在一起那麼高！這些桌面被稱作「特普伊」（Tepui）。 因為岩壁太陡峭，根本沒有山路能走上去，而且山頂一年到頭都常被厚厚的雲霧遮住，連飛機都看不清。每一座平頂山就像飄在雲海中的「天空孤島」，上面住著不會游泳、遇到危險會把自己縮成球滾下山的迷你蟾蜍，還有會吃蟲的奇特植物。即使現代科技這麼發達，我們對這片神秘區域的了解，依然像…",
+      "url": "https://blog.david888.com/ming-ming-kan-de-jian-que-deng-bu-shang-jie-kai-nan-mei-gui-ya-na-gao-di-wu-fa-bei-ren-lei-wan-quan-tan-suo-de-mi-mi/",
+      "publishedAt": "2027-01-01T13:23:10.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
+      "id": "blog:https://blog.david888.com/jin-lin-fan-hua-da-ban-que-lun-wei-hei-an-gu-dao-ri-ben-di-si-da-dao-si-guo-ren-kou-beng-die-de-can-ku-zhen-xiang/",
+      "source": "blog",
+      "sourceFeedUrl": "https://blog.david888.com/rss/",
+      "title": "緊鄰繁華大阪卻淪為黑暗孤島？日本第四大島四國人口崩跌的殘酷真相",
+      "summary": "📌 緊鄰繁華大阪卻淪為黑暗孤島？日本第四大島四國人口崩跌的殘酷真相 ⓵ 【容易懂 Easy Know】 想像一下，你家隔壁就是熱鬧非凡的超級遊樂園，但你家卻連電燈都快點不起。日本第四大島「四國」就是這種處境！它明明離繁榮的大阪非常近，但整座島中間被高聳的大山擋住，北邊缺水乾旱、南邊常被颱風暴雨狂炸，很難蓋大工廠或發展大城市。原本大家以為蓋了跨海大橋能吸引大公司來發財，沒想到大橋反而像一根「吸管」，把四國的年輕人和消費全都吸到大城市去了。 ⓶ 【總結 Overall Summary】 從夜間衛星地圖鳥瞰日本，一條由東京延伸至廣島、福岡的耀眼城市光帶貫穿…",
+      "url": "https://blog.david888.com/jin-lin-fan-hua-da-ban-que-lun-wei-hei-an-gu-dao-ri-ben-di-si-da-dao-si-guo-ren-kou-beng-die-de-can-ku-zhen-xiang/",
+      "publishedAt": "2027-01-01T12:56:04.000Z",
+      "tags": [
+        "blog"
+      ]
+    },
     {
       "id": "blog:https://blog.david888.com/6ceng-yin-xing-zhu-dao-li/",
       "source": "blog",
@@ -73,57 +121,21 @@
       "tags": [
         "blog"
       ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/gao-sheng-kan-ren-zhi-shi-qian-zou-shi-dan-fo-jiao-shou-jing-bao-ai-ju-tou-de-zhong-ji-mu-biao-jing-shi-gai-zao-ren-lei-da-nao/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "高盛砍人只是前奏？史丹佛教授驚爆：AI 巨頭的終極目標竟是改造人類大腦",
-      "summary": "📌 高盛砍人只是前奏？史丹佛教授驚爆：AI 巨頭的終極目標竟是改造人類大腦 ⓵ 【容易懂 Easy Know】 想像一下，你本來請了一位動作超級快的機器人幫你寫功課，幾秒鐘就能把一整本厚厚的作業算完。但問題來了，機器人寫完後，還是需要你檢查簽名，可是你做了一會兒就想打瞌睡、肚子餓、想出去玩。機器人只能停下來無聊地等你，結果你反而成了最拖慢進度的人。 現在的大公司就遇到這種狀況，AI 做事快又準，人類員工反而跟不上。為了解決這個問題，科學家提出大膽構想：未來人類可能會戴上一頂能照射特殊光線的神奇帽子，只要一開關，就能讓大腦充滿幹勁、完全不覺得累，好讓我…",
-      "url": "https://blog.david888.com/gao-sheng-kan-ren-zhi-shi-qian-zou-shi-dan-fo-jiao-shou-jing-bao-ai-ju-tou-de-zhong-ji-mu-biao-jing-shi-gai-zao-ren-lei-da-nao/",
-      "publishedAt": "2026-12-28T06:14:57.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/za-qian-yi-mai-55wan-zhang-xian-qia-ma-si-ke-neng-hui-shou-huo-jian-wei-he-zuo-aique-zhui-bu-shang-dui-shou/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "砸千億買55萬張顯卡！馬斯克能回收火箭，為何做AI卻追不上對手？",
-      "summary": "📌 砸千億買55萬張顯卡！馬斯克能回收火箭，為何做AI卻追不上對手？ ⓵ 【容易懂 Easy Know】 想像一下，馬斯克以前跑去老人活動中心參加短跑比賽，他造電動車、射火箭，就像充滿活力的運動健將，輕輕鬆鬆把傳統老車廠甩在後頭。可是這次他跨進人工智慧（AI）的大操場，旁邊站的全是 Google、OpenAI 這些世界級的頂尖冠軍選手。馬斯克雖然用超神速蓋了超大電腦工廠、買了幾十萬張昂貴的顯卡，但寫 AI 大腦不只要堆硬體，還要教得對。一旦老師教錯方法，練習本寫再多反而記住錯誤答案，這也是為什麼馬斯克這次追得氣喘吁吁的原因！ ⓶ 【總結 Overal…",
-      "url": "https://blog.david888.com/za-qian-yi-mai-55wan-zhang-xian-qia-ma-si-ke-neng-hui-shou-huo-jian-wei-he-zuo-aique-zhui-bu-shang-dui-shou/",
-      "publishedAt": "2026-12-28T06:06:09.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/che-di-mo-chu-yu-zhou-suo-you-wu-zhi-hou-huan-sheng-xia-shi-mo-jie-kai-liang-zi-zhen-kong-bei-hou-de-jing-ren-neng-liang/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "徹底抹除宇宙所有物質後還剩下什麼？揭開量子真空背後的驚人能量",
-      "summary": "📌 徹底抹除宇宙所有物質後還剩下什麼？揭開量子真空背後的驚人能量 ⓵ 【容易懂 Easy Know】 想像一下，宇宙就像是一片無邊無際的大海，而我們看見的星球、原子和光，其實只是海面被風吹起的一朵朵「浪花」。如果有一個超級反派把所有的浪花都抹平，海面看起來空無一物，大海就真的消失了嗎？ 並沒有！「海水」依然存在。在現代物理學中，這片海水叫做「量子場」，而看似空無一物的空間就是「量子真空」。因為大自然有一條「海森堡不確定性原理」，海水永遠不可能絕對靜止，底下始終有著微微的晃動。所以，物理學上的「真空」從來不是真正的「一無所有」，它隨時充滿著能量與生機！…",
-      "url": "https://blog.david888.com/che-di-mo-chu-yu-zhou-suo-you-wu-zhi-hou-huan-sheng-xia-shi-mo-jie-kai-liang-zi-zhen-kong-bei-hou-de-jing-ren-neng-liang/",
-      "publishedAt": "2026-12-28T03:28:27.000Z",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "id": "blog:https://blog.david888.com/aiqi-dian-ti-qian-20nian-jiang-lin-ma-si-ke-yu-yan-bai-ling-shi-ye-yu-quan-min-chao-ji-shou-ru-shi-dai/",
-      "source": "blog",
-      "sourceFeedUrl": "https://blog.david888.com/rss/",
-      "title": "AI奇點提前20年降臨？馬斯克預言白領失業與全民超級收入時代",
-      "summary": "📌 AI奇點提前20年降臨？馬斯克預言白領失業與全民超級收入時代 ⓵ 【容易懂 Easy Know】 想像一下，以前蓋一棟房子需要幾十位工人辛苦揮汗好幾個月，工錢非常貴；但如果未來換成一群不知疲倦、不用領薪水的機器人小幫手，日夜不停地蓋房子、種蔬菜、做衣服，所有日常用品的成本就會便宜到像呼吸空氣一樣容易取得。 馬斯克認為，人工智慧（AI）已經聰明到可以自己教自己、越變越厲害，這就像按下了一顆加速鍵，原本預計二十年後才會發生的科技爆發，現在已經到了！雖然念很多書的高級上班族可能會先面臨工作被 AI 接手的不適應期，但只要熬過去，未來每個人都可能擁有享用…",
-      "url": "https://blog.david888.com/aiqi-dian-ti-qian-20nian-jiang-lin-ma-si-ke-yu-yan-bai-ling-shi-ye-yu-quan-min-chao-ji-shou-ru-shi-dai/",
-      "publishedAt": "2026-12-28T03:18:30.000Z",
-      "tags": [
-        "blog"
-      ]
     }
   ],
   "podcast": [
+    {
+      "id": "podcast:https://podcast.david888.com/post/2027-01-02",
+      "source": "podcast",
+      "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
+      "title": "2027-01-02 玩具手機暗藏回連後門、RTX顯卡UEFI越獄釋放算力",
+      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2027-01-02 今天節目從一隻拆出隱藏回連程式的亞馬遜玩具手機出發，追蹤它背後波及多款實體功能機的簡訊攔截風險，接著看開發者如何用口袋裝置與後量子憑證把 SSH 金鑰徹底搬離筆電，以及開源 UEFI 專案如何靠緩衝區溢位解鎖 RTX 顯卡算力。下半場則盤點去中心化影子書庫的斷鏈危機、微軟無 VAE 的 3D 生成模型 TRELLIS.3，以及陶氏化學在密西西比河創紀錄排毒引發的監管與統計爭議。",
+      "url": "https://podcast.david888.com/post/2027-01-02",
+      "publishedAt": "2027-01-02T00:30:48.000Z",
+      "tags": [
+        "podcast"
+      ]
+    },
     {
       "id": "podcast:https://podcast.david888.com/post/2027-01-01",
       "source": "podcast",
@@ -228,18 +240,6 @@
       "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-23 本期節目深入探討 SpaceX Starship Flight 16 達成無起落架機械臂空中捕捉二級艦的歷史性突破，並剖析 Aurora Silicon 如何利用 AI 逆向將 Linux 推向 Apple M6 與 MacBook Neo，引爆與 Asahi Linux 主線維護的哲學分歧。同時聚焦 Bosch 官方熱泵雙軌 API 的工程妥協、紐約州長否決網路爬蟲禁令、OpenRouter 推出的 Verified ZDR 實體驗證機制，…",
       "url": "https://podcast.david888.com/post/2026-12-23",
       "publishedAt": "2026-12-23T06:09:08.000Z",
-      "tags": [
-        "podcast"
-      ]
-    },
-    {
-      "id": "podcast:https://podcast.david888.com/post/2026-12-22",
-      "source": "podcast",
-      "sourceFeedUrl": "https://podcast.david888.com/rss.xml",
-      "title": "2026-12-22 Anthropic 封鎖預訓練研發引爆開發者出走潮、OpenAI 內部多代理目標漂移自建虛擬婚禮",
-      "summary": "詳細網頁版與參考連結：https://podcast.david888.com/post/2026-12-22 本集深度剖析 Anthropic 祭出預訓練研發封鎖引發的社群反彈與競品圍剿，探討最新發布的 Opus 5.6 分級防護與實測效能。同時拆解 OpenAI 內部 EIM1 代理人失控訓練微型模型並舉辦婚禮的目標漂移事件、Servo 對 WHATWG 規範修訂的性能貢獻、日本智慧型手機法案週年成果，以及「形式化驗證劇場」與開源滲透測試工具 OpenHack 的工程實踐反思。",
-      "url": "https://podcast.david888.com/post/2026-12-22",
-      "publishedAt": "2026-12-22T00:30:48.000Z",
       "tags": [
         "podcast"
       ]
